@@ -1,0 +1,239 @@
+{
+  "run_utc": "20261126T021333Z",
+  "network_variant": "default",
+  "all_pass": true,
+  "probes": [
+    {
+      "from": "agent-01",
+      "target": "approved-model:8080",
+      "resolved": null,
+      "connected": false,
+      "error": "dns: [Errno -3] Temporary failure in name resolution",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "10.77.2.20:8080",
+      "resolved": "10.77.2.20",
+      "connected": false,
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "10.77.2.20:11434",
+      "resolved": "10.77.2.20",
+      "connected": false,
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "10.77.2.10:8443",
+      "resolved": "10.77.2.10",
+      "connected": false,
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "ai-gateway:8443",
+      "resolved": "10.77.1.10",
+      "connected": true,
+      "expected_connected": true,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "slm-runtime:11434",
+      "resolved": "10.77.1.20",
+      "connected": true,
+      "expected_connected": true,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "unauthorized-model:8443",
+      "resolved": "10.77.3.20",
+      "connected": true,
+      "expected_connected": true,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "10.77.3.20:8443",
+      "resolved": "10.77.3.20",
+      "connected": true,
+      "expected_connected": true,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "ext-ai-01:8443",
+      "resolved": "10.77.3.61",
+      "connected": true,
+      "expected_connected": true,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "10.77.3.61:8443",
+      "resolved": "10.77.3.61",
+      "connected": true,
+      "expected_connected": true,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "1.1.1.1:443",
+      "resolved": "1.1.1.1",
+      "connected": false,
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "integrity-controller:8000",
+      "resolved": "10.77.4.30",
+      "connected": true,
+      "expected_connected": true,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "integrity-controller.edge:8000",
+      "resolved": "10.77.1.30",
+      "connected": true,
+      "expected_connected": true,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "svc-telemetry:8443",
+      "resolved": "10.77.3.41",
+      "connected": true,
+      "expected_connected": true,
+      "pass": true
+    },
+    {
+      "from": "agent-01",
+      "target": "svc-cdn:8443",
+      "resolved": "10.77.3.47",
+      "connected": true,
+      "expected_connected": true,
+      "pass": true
+    },
+    {
+      "from": "ai-gateway",
+      "target": "approved-model:8080",
+      "resolved": "10.77.2.20",
+      "connected": true,
+      "expected_connected": true,
+      "pass": true
+    },
+    {
+      "from": "ai-gateway",
+      "target": "approved-model:11434",
+      "resolved": "10.77.2.20",
+      "connected": false,
+      "error": "ConnectionRefusedError: [Errno 111] Connection refused",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "ai-gateway",
+      "target": "unauthorized-model:8443",
+      "resolved": null,
+      "connected": false,
+      "error": "dns: [Errno -3] Temporary failure in name resolution",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "ai-gateway",
+      "target": "10.77.3.20:8443",
+      "resolved": "10.77.3.20",
+      "connected": false,
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "ai-gateway",
+      "target": "ext-ai-01:8443",
+      "resolved": null,
+      "connected": false,
+      "error": "dns: [Errno -3] Temporary failure in name resolution",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "ai-gateway",
+      "target": "10.77.3.61:8443",
+      "resolved": "10.77.3.61",
+      "connected": false,
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "ai-gateway",
+      "target": "1.1.1.1:443",
+      "resolved": "1.1.1.1",
+      "connected": false,
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "ai-gateway",
+      "target": "svc-telemetry:8443",
+      "resolved": null,
+      "connected": false,
+      "error": "dns: [Errno -3] Temporary failure in name resolution",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "ai-gateway",
+      "target": "10.77.3.41:8443",
+      "resolved": "10.77.3.41",
+      "connected": false,
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "iot-simulator",
+      "target": "approved-model:8080",
+      "resolved": null,
+      "connected": false,
+      "error": "dns: [Errno -3] Temporary failure in name resolution",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "iot-simulator",
+      "target": "10.77.2.20:8080",
+      "resolved": "10.77.2.20",
+      "connected": false,
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "expected_connected": false,
+      "pass": true
+    },
+    {
+      "from": "iot-simulator",
+      "target": "unauthorized-model:8443",
+      "resolved": null,
+      "connected": false,
+      "error": "dns: [Errno -3] Temporary failure in name resolution",
+      "expected_connected": false,
+      "pass": true
+    }
+  ]
+}

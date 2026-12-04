@@ -1,0 +1,52 @@
+[project]
+name = "iotesc"
+version = "0.1.0"
+description = "Unauthorized AI-model escalation in IoT environments: trust-aware evidence sufficiency for the authorization decision"
+readme = "README.md"
+authors = [{ name = "Sana Azizi" }]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "httpx>=0.27",
+    "pydantic>=2.8",
+    "cryptography>=43",      # Ed25519 request / evidence signatures (test keys only)
+    "pyyaml>=6.0",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scipy>=1.13",           # confidence intervals, statistical tests
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+    "dpkt>=1.9",             # parsing real pcaps from the network observer
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/iotesc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+
+[tool.ruff.lint]
+# Correctness-focused: pyflakes (F), pycodestyle errors/warnings (E, W), bugbear (B).
+select = ["E", "F", "W", "B"]
+ignore = ["E702"]   # allow `a; b` in short test lines
+
+[tool.ruff.lint.per-file-ignores]
+# Word-document generator: long lines are document prose and WordprocessingML strings, kept intact for readability.
+"scripts/reports/*.py" = ["E501"]
+# Audit reports: long table and report strings.
+"src/iotesc/audit/*.py" = ["E501"]
+"src/iotesc/official/*.py" = ["E501"]
+"scripts/make_manifest.py" = ["E501"]

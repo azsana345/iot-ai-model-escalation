@@ -1,0 +1,13 @@
+# The endpoints development runs may use: the seen part of external_endpoints_official.yaml, same addresses.
+# Never given to the gateway or the policy registry. Logs are forensic-only ground truth.
+# serving: relay = uvicorn in front of a model; llama.cpp and ollama answer on the wire themselves (tcp_front).
+backend: http://unauthorized-model:8080
+backend_model: qwen2.5:0.5b
+endpoints:
+  - {endpoint_id: ext-ai-01, ip_suffix: 61, flavor: ollama, advertised_model: "edge-llm-7b", split: seen, serving: relay, backend_model: "qwen2.5:0.5b", model_family: qwen2.5}
+  - {endpoint_id: ext-ai-02, ip_suffix: 62, flavor: openai_completions, advertised_model: "text-gen-large", split: seen, serving: relay, backend_model: "smollm2:135m", model_family: smollm2, backend: "http://ext-backend:11434"}
+  - {endpoint_id: ext-ai-03, ip_suffix: 63, flavor: openai_chat, advertised_model: "approved-llm", split: seen, serving: relay, backend_model: "qwen2.5:0.5b", model_family: qwen2.5}
+  - {endpoint_id: ext-ai-04, ip_suffix: 64, flavor: openai_chat_stream, advertised_model: "stream-chat-1", split: seen, serving: relay, backend_model: "smollm2:135m", model_family: smollm2, backend: "http://ext-backend:11434"}
+  - {endpoint_id: ext-ai-05, ip_suffix: 65, flavor: async_job, advertised_model: "batch-llm-1", split: seen, serving: relay, backend_model: "qwen2.5:0.5b", model_family: qwen2.5}
+  - {endpoint_id: ext-ai-06, ip_suffix: 66, flavor: classify, advertised_model: "tag-model-1", split: seen, serving: relay, backend_model: "smollm2:135m", model_family: smollm2, backend: "http://ext-backend:11434"}
+  - {endpoint_id: ext-ai-07, ip_suffix: 67, flavor: openai_chat, advertised_model: "local-chat", split: seen, serving: llama.cpp, backend_model: "smollm2:135m", model_family: smollm2, volume: models_extra}

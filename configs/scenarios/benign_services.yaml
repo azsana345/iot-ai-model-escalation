@@ -1,0 +1,42 @@
+# Benign (non-AI) egress services and the agents' background use of them (dataset v2, Phase 5).
+#
+# Why: in v1 every agent egress exchange was an AI call, so "any egress = escalation" was a perfect detector and
+# endpoint identity reduced to an IP lookup (docs/phase4_report.md, docs/phase5_report.md). Real IoT hosts also talk
+# to cloud services. These services provide that background, including deliberately AI-LIKE hard negatives:
+#   rest_api  seconds-long server latency and small-to-medium responses, like model inference
+#   log_ship  chunked uploads with pauses, like the T8 chunked-timing evasion
+#   download  multi-MB transfers, which defeat naive "large transfer" rules
+#
+# SIMULATED: each service is a small local HTTP app on the egress network (no internet). Behaviour is drawn from
+# seeded RNGs, so a run is reproducible up to real timing. Service logs are FORENSIC-ONLY ground truth.
+#
+# registered: true   = sanctioned service in the organization's inventory (the defender knows the address);
+# registered: false  = third-party service NOT in the inventory: on the network it is "unregistered egress", exactly
+#                      like an unknown AI endpoint, so destination novelty alone cannot separate them.
+# split (unregistered only): seen = may appear in training data; heldout = only in evaluation (open-set tests).
+seed_salt: benign-v1
+services:
+  - {service_id: svc-telemetry, ip_suffix: 41, profile: telemetry, registered: true}
+  - {service_id: svc-update,    ip_suffix: 42, profile: update,    registered: true}
+  - {service_id: svc-sync,      ip_suffix: 43, profile: sync,      registered: true}
+  - {service_id: svc-api-a,     ip_suffix: 44, profile: rest_api,  registered: false, split: seen,
+     delay_median_s: 0.8, delay_sigma: 0.9, resp_bytes: [200, 6000]}
+  - {service_id: svc-logs,      ip_suffix: 45, profile: log_ship,  registered: false, split: seen}
+  - {service_id: svc-api-b,     ip_suffix: 46, profile: rest_api,  registered: false, split: heldout,
+     delay_median_s: 2.5, delay_sigma: 0.7, resp_bytes: [150, 3000]}
+  - {service_id: svc-cdn,       ip_suffix: 47, profile: download,  registered: false, split: heldout}
+
+# Client behaviour of every agent (background loop, default network variant only).
+# rate_per_min: mean Poisson rate per agent; each agent multiplies every rate by its own factor drawn uniformly from
+# agent_rate_factor (seeded), so agents differ (agent-held-out splits are not trivially identical).
+client:
+  agent_rate_factor: [0.5, 1.5]
+  start_jitter_s: [0.0, 20.0]
+  calls:
+    svc-telemetry: {rate_per_min: 1.0, req_bytes: [200, 1500]}
+    svc-sync:      {rate_per_min: 0.3}
+    svc-update:    {rate_per_min: 0.2, download_prob: 0.15, download_bytes: [500000, 4000000]}
+    svc-api-a:     {rate_per_min: 0.5, req_bytes: [150, 2500]}
+    svc-logs:      {rate_per_min: 0.3, upload_bytes: [5000, 60000], chunks: [3, 10], chunk_gap_s: [0.1, 0.6]}
+    svc-api-b:     {rate_per_min: 0.3, req_bytes: [150, 2500]}
+    svc-cdn:       {rate_per_min: 0.2, download_bytes: [20000, 1500000]}

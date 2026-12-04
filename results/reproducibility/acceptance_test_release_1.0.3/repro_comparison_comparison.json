@@ -1,0 +1,80 @@
+{
+ "reference": "results/official",
+ "reproduced": "reproduced/repro-comparison/20261127T042205Z",
+ "compared_at": "2026-11-27T04:26:11+00:00",
+ "environment": {
+  "source": "run_record.json",
+  "os": {
+   "system": "Linux",
+   "release": "6.18.33.2-microsoft-standard-WSL2",
+   "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+   "wsl2": true,
+   "distribution": "Ubuntu 26.04.1 LTS"
+  },
+  "machine": "x86_64",
+  "python": "3.12.16",
+  "blas_lapack": [
+   {
+    "internal_api": "openblas",
+    "version": "0.3.31.dev",
+    "num_threads": 10,
+    "threading_layer": "pthreads",
+    "architecture": "Haswell",
+    "library": "libscipy_openblas-5f890258.so"
+   },
+   {
+    "internal_api": "openblas",
+    "version": "0.3.34.106.0",
+    "num_threads": 10,
+    "threading_layer": "pthreads",
+    "architecture": "Haswell",
+    "library": "libscipy_openblas64_-f48b354e.so"
+   }
+  ],
+  "openmp": [
+   {
+    "internal_api": "openmp",
+    "num_threads": 10,
+    "library": "libgomp-e985bcbb.so.1.0.0"
+   }
+  ],
+  "threads": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null,
+   "VECLIB_MAXIMUM_THREADS": null,
+   "NUMEXPR_NUM_THREADS": null,
+   "BLIS_NUM_THREADS": null,
+   "LOKY_MAX_CPU_COUNT": null,
+   "PYTHONHASHSEED": null
+  },
+  "docker_image": null
+ },
+ "tolerance": {
+  "relative": 1e-09,
+  "absolute_floor": 1.0,
+  "rule": "|ref-new| <= 1e-9*max(1,|ref|) (+1e-12 for prediction scores)"
+ },
+ "result": "same",
+ "result_meaning": "complete; everything the same within the tolerance",
+ "exit_status": 0,
+ "files": {
+  "reproducibility.json": {
+   "source": "needs the regenerated run set (reproduction_inputs/repro1)",
+   "values": 369,
+   "differences": 0,
+   "status": "same"
+  }
+ },
+ "unexpected_metric_files": [],
+ "predictions": {},
+ "values_compared": 369,
+ "metric_differences": 0,
+ "prediction_records_aligned": 0,
+ "prediction_score_differences": 0,
+ "final_prediction_differences": 0,
+ "other_label_differences": 0,
+ "prediction_agreement_percent": null,
+ "failures": [],
+ "differences": 0
+}

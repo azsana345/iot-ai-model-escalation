@@ -1,0 +1,58 @@
+{
+ "checks": {
+  "features exclude identity, time, file, group and label columns": {
+   "pass": true,
+   "features": [
+    "log_duration",
+    "log_ttfr",
+    "log_tail",
+    "req_packets",
+    "resp_packets",
+    "log_req_bytes",
+    "log_resp_bytes",
+    "log_resp_req_ratio"
+   ]
+  },
+  "external prompt groups disjoint across train/validation/test": {
+   "pass": true,
+   "prompts": {
+    "train": 36,
+    "validation": 12,
+    "test": 12
+   }
+  },
+  "no capture file in more than one partition": {
+   "pass": true
+  },
+  "identical POST feature vectors in external train and test": {
+   "pass": true,
+   "shared_vectors": 0,
+   "test_rows_affected": 0
+  },
+  "original test runs are only ever used for testing": {
+   "pass": true,
+   "test_runs": [
+    "off-final1-http",
+    "off-final1-https",
+    "off-final2-http",
+    "off-final2-https",
+    "off-final3b-http",
+    "off-final3b-https"
+   ],
+   "note": "extension training sets are built from cross_run train/validation rows only (asserted again in experiments)"
+  },
+  "original split file unchanged": {
+   "pass": true,
+   "sha256": "adeded627f74a814f38bbda3d71d8f4eb485caa3e65b67558541194e80857020"
+  },
+  "no single feature determines the model identity (|r| < 0.99)": {
+   "pass": true,
+   "largest": "log_ttfr",
+   "value": 0.17085545280943637,
+   "constant_features_in_external_POST": [
+    "req_packets"
+   ]
+  }
+ },
+ "all_pass": true
+}

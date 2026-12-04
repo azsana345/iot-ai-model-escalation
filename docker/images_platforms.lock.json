@@ -1,0 +1,12 @@
+{
+    "note": "Platform check of every pinned image (docker buildx imagetools inspect, 25 Nov 2026). Ollama, Python and Alpine are pinned to multi-platform index digests, so Docker selects the right platform itself. The llama.cpp server was pinned to its linux/amd64 manifest; the arm64 manifest of the same build (b12679, same index) is listed here and used by scripts/testbed.sh on arm64 machines.",
+    "ollama": {"ref": "ollama/ollama:0.40.16@sha256:910d0d8107b538fb0894e63163eb195de0cc7aefcbc666dc62d3b18f71124592", "kind": "index", "platforms": ["linux/amd64", "linux/arm64"]},
+    "python": {"ref": "python:3.12-slim-trixie@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b", "kind": "index", "platforms": ["linux/amd64", "linux/arm64/v8"]},
+    "alpine": {"ref": "alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf", "kind": "index", "platforms": ["linux/amd64", "linux/arm64/v8"]},
+    "llama_cpp": {
+        "build": "b12679",
+        "index": "ghcr.io/ggml-org/llama.cpp:server-b12679@sha256:6fab63852916c294cc8a2f1515079c4ca40248193eea8868ae742134335b989b",
+        "linux/amd64": "ghcr.io/ggml-org/llama.cpp@sha256:9222db8bf58b508a36df219e16c9c9d6e2e15c6e0b80df03896bba09a14b8ccf",
+        "linux/arm64": "ghcr.io/ggml-org/llama.cpp@sha256:5a5dd7695f4d45ebbe3b7aa4e6c9501e45afd7ada1c3446b05e03c84284627b1"
+    }
+}

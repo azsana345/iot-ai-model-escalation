@@ -1,0 +1,17 @@
+{
+    "ollama": {
+        "tag": "ollama/ollama:0.40.16",
+        "ref": "ollama/ollama:0.40.16@sha256:910d0d8107b538fb0894e63163eb195de0cc7aefcbc666dc62d3b18f71124592",
+        "size_bytes": 3397620864
+    },
+    "python": {
+        "tag": "python:3.12-slim-trixie",
+        "ref": "python:3.12-slim-trixie@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+        "size_bytes": 43286505
+    },
+    "alpine": {
+        "tag": "alpine:3.24.4",
+        "ref": "alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
+        "size_bytes": 3864524
+    }
+}

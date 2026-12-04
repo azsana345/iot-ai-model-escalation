@@ -1,0 +1,19 @@
+dataset_version,split,model,calibration,brier,ece
+1.0,test (final1-3),logistic_regression,before,0.209653,0.319937
+1.0,test (final1-3),logistic_regression,sigmoid,0.0980297,0.025714
+1.0,test (final1-3),logistic_regression,isotonic,0.0962308,0.0328606
+1.0,test (final1-3),decision_tree,before,0.036898,0.0368711
+1.0,test (final1-3),decision_tree,sigmoid,0.0315323,0.0203176
+1.0,test (final1-3),decision_tree,isotonic,0.0299591,0.0101287
+1.0,test (final1-3),random_forest,before,0.0273347,0.0221866
+1.0,test (final1-3),random_forest,sigmoid,0.0267802,0.0187037
+1.0,test (final1-3),random_forest,isotonic,0.0263905,0.0175044
+1.0,test (final1-3),gradient_boosting,before,0.0167645,0.0127698
+1.0,test (final1-3),gradient_boosting,sigmoid,0.018234,0.0126409
+1.0,test (final1-3),gradient_boosting,isotonic,0.0173669,0.0118989
+1.0,test (final1-3),svm_rbf,before,0.0841747,0.0470789
+1.0,test (final1-3),svm_rbf,sigmoid,0.0831491,0.0585498
+1.0,test (final1-3),svm_rbf,isotonic,0.0770389,0.0350816
+1.0,test (final1-3),mlp,before,0.0400451,0.0211943
+1.0,test (final1-3),mlp,sigmoid,0.0417153,0.0264701
+1.0,test (final1-3),mlp,isotonic,0.0391329,0.0231002

@@ -1,0 +1,8 @@
+[prepare] leakage audit all_pass: True
+    PASS features exclude identity, time, file, group and label columns
+    PASS external prompt groups disjoint across train/validation/test
+    PASS no capture file in more than one partition
+    PASS identical POST feature vectors in external train and test
+    PASS original test runs are only ever used for testing
+    PASS original split file unchanged
+    PASS no single feature determines the model identity (|r| < 0.99)

@@ -1,0 +1,14 @@
+{
+ "compared_with": "results/official",
+ "tolerance_relative": 1e-09,
+ "files": {
+  "reproducibility.json": {
+   "source": "needs the regenerated run set (historical archive, reproduction_artifacts)",
+   "values": 369,
+   "differences": 0,
+   "status": "same"
+  }
+ },
+ "values_compared": 369,
+ "differences": 0
+}

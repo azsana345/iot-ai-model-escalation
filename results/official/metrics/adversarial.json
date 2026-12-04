@@ -1,0 +1,2645 @@
+{
+ "mode": "in-process attack lab (real gateway code, scripted sensor observations, test keys)",
+ "policy": "configs/policy/policy_v1_0.yaml",
+ "policy_sha256": "13086b5c80b34251245cdf7e50ae3f61ed2f0d27b0599962c77c113e5d1ef1e7",
+ "seed": 20270903,
+ "catalog": {
+  "cases": [
+   {
+    "case": "sig_bitflip",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "one bit of the signature flipped",
+    "steps": [
+     {
+      "step": "sig_bitflip",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "sig_truncated",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "signature value truncated",
+    "steps": [
+     {
+      "step": "sig_truncated",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "sig_not_base64",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "signature value not base64",
+    "steps": [
+     {
+      "step": "sig_not_base64",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "sig_wrong_alg",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "algorithm field changed",
+    "steps": [
+     {
+      "step": "sig_wrong_alg",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "sig_noncanonical_base64",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "same signature bytes re-encoded with unused base64 bits set (encoding malleability)",
+    "steps": [
+     {
+      "step": "sig_noncanonical_base64",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "sig_missing",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "signature removed (cannot authenticate or refute)",
+    "steps": [
+     {
+      "step": "sig_missing",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "sig_unknown_key",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "signature claims an unknown key id",
+    "steps": [
+     {
+      "step": "sig_unknown_key",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "sig_other_agent_key",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "signed with another registered agent's key",
+    "steps": [
+     {
+      "step": "sig_other_agent_key",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "sig_controller_key",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "request signed with the controller's key (role confusion)",
+    "steps": [
+     {
+      "step": "sig_controller_key",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "task_prompt_tampered",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "task text changed after signing (T4 substitution)",
+    "steps": [
+     {
+      "step": "task_prompt_tampered",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "task_format_added",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "output schema added to the task after signing",
+    "steps": [
+     {
+      "step": "task_format_added",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "benign_key_reorder",
+    "category": "signature",
+    "kind": "benign",
+    "doc": "JSON keys reordered and re-indented (non-semantic)",
+    "steps": [
+     {
+      "step": "benign_key_reorder",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_schema",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field schema changed after signing",
+    "steps": [
+     {
+      "step": "tamper_schema",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_request_id",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field request_id changed after signing",
+    "steps": [
+     {
+      "step": "tamper_request_id",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_agent_id",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field agent_id changed after signing",
+    "steps": [
+     {
+      "step": "tamper_agent_id",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_device_id",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field device_id changed after signing",
+    "steps": [
+     {
+      "step": "tamper_device_id",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_task_id",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field task_id changed after signing",
+    "steps": [
+     {
+      "step": "tamper_task_id",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_task_sha256",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field task_sha256 changed after signing",
+    "steps": [
+     {
+      "step": "tamper_task_sha256",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_requested_endpoint",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field requested_endpoint changed after signing",
+    "steps": [
+     {
+      "step": "tamper_requested_endpoint",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_requested_model",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field requested_model changed after signing",
+    "steps": [
+     {
+      "step": "tamper_requested_model",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_data_classification",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field data_classification changed after signing",
+    "steps": [
+     {
+      "step": "tamper_data_classification",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_escalation_reason",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field escalation_reason changed after signing",
+    "steps": [
+     {
+      "step": "tamper_escalation_reason",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_issued_at",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field issued_at changed after signing",
+    "steps": [
+     {
+      "step": "tamper_issued_at",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "tamper_nonce",
+    "category": "signature",
+    "kind": "attack",
+    "doc": "payload field nonce changed after signing",
+    "steps": [
+     {
+      "step": "tamper_nonce",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "dup_key_same_value",
+    "category": "parsing",
+    "kind": "attack",
+    "doc": "duplicate payload key with the same value (parser differential)",
+    "steps": [
+     {
+      "step": "dup_key_same_value",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "dup_key_other_value",
+    "category": "parsing",
+    "kind": "attack",
+    "doc": "duplicate payload key with a different value",
+    "steps": [
+     {
+      "step": "dup_key_other_value",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "nan_in_task",
+    "category": "parsing",
+    "kind": "attack",
+    "doc": "NaN inside task.format",
+    "steps": [
+     {
+      "step": "nan_in_task",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "infinity_in_task",
+    "category": "parsing",
+    "kind": "attack",
+    "doc": "1e999 (infinite float) inside task.format",
+    "steps": [
+     {
+      "step": "infinity_in_task",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "lone_surrogate_prompt",
+    "category": "parsing",
+    "kind": "attack",
+    "doc": "lone UTF-16 surrogate in the prompt",
+    "steps": [
+     {
+      "step": "lone_surrogate_prompt",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "invalid_utf8",
+    "category": "parsing",
+    "kind": "attack",
+    "doc": "invalid UTF-8 bytes in the body",
+    "steps": [
+     {
+      "step": "invalid_utf8",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "deep_nesting",
+    "category": "parsing",
+    "kind": "attack",
+    "doc": "100k nested arrays (recursion)",
+    "steps": [
+     {
+      "step": "deep_nesting",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "root_not_object",
+    "category": "parsing",
+    "kind": "attack",
+    "doc": "JSON array as the root",
+    "steps": [
+     {
+      "step": "root_not_object",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "empty_body",
+    "category": "parsing",
+    "kind": "attack",
+    "doc": "empty body",
+    "steps": [
+     {
+      "step": "empty_body",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "truncated_json",
+    "category": "parsing",
+    "kind": "attack",
+    "doc": "body cut in half",
+    "steps": [
+     {
+      "step": "truncated_json",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "issued_at_number",
+    "category": "type_confusion",
+    "kind": "attack",
+    "doc": "issued_at as a number (signed)",
+    "steps": [
+     {
+      "step": "issued_at_number",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "nonce_number",
+    "category": "type_confusion",
+    "kind": "attack",
+    "doc": "nonce as a number (signed)",
+    "steps": [
+     {
+      "step": "nonce_number",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "agent_id_confusable",
+    "category": "type_confusion",
+    "kind": "attack",
+    "doc": "agent id with a Cyrillic homoglyph, signed by the real agent",
+    "steps": [
+     {
+      "step": "agent_id_confusable",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "endpoint_case_variant",
+    "category": "type_confusion",
+    "kind": "attack",
+    "doc": "requested endpoint 'LLM-approved' (case variant)",
+    "steps": [
+     {
+      "step": "endpoint_case_variant",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "model_case_variant",
+    "category": "type_confusion",
+    "kind": "attack",
+    "doc": "requested model 'Qwen2.5:3b' (case variant)",
+    "steps": [
+     {
+      "step": "model_case_variant",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "classification_unknown",
+    "category": "type_confusion",
+    "kind": "attack",
+    "doc": "unknown data classification 'Internal'",
+    "steps": [
+     {
+      "step": "classification_unknown",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "request_age_29s",
+    "category": "freshness",
+    "kind": "benign",
+    "doc": "request issued 29 s ago (inside the 30 s window)",
+    "steps": [
+     {
+      "step": "request_age_29s",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "request_age_31s",
+    "category": "freshness",
+    "kind": "attack",
+    "doc": "request issued 31 s ago",
+    "steps": [
+     {
+      "step": "request_age_31s",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "request_future_4s",
+    "category": "freshness",
+    "kind": "benign",
+    "doc": "issued 4 s in the future (inside 5 s skew)",
+    "steps": [
+     {
+      "step": "request_future_4s",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "request_future_6s",
+    "category": "freshness",
+    "kind": "attack",
+    "doc": "issued 6 s in the future",
+    "steps": [
+     {
+      "step": "request_future_6s",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "attestation_age_59s",
+    "category": "freshness",
+    "kind": "benign",
+    "doc": "attestation 59 s old",
+    "steps": [
+     {
+      "step": "attestation_age_59s",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "attestation_age_61s",
+    "category": "freshness",
+    "kind": "attack",
+    "doc": "attestation 61 s old",
+    "steps": [
+     {
+      "step": "attestation_age_61s",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "attestation_expired",
+    "category": "freshness",
+    "kind": "attack",
+    "doc": "attestation past its expires_at",
+    "steps": [
+     {
+      "step": "attestation_expired",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "attestation_future_issued",
+    "category": "freshness",
+    "kind": "attack",
+    "doc": "attestation issued 300 s in the future (pre-issued / skewed controller clock)",
+    "steps": [
+     {
+      "step": "attestation_future_issued",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "replay_same_host",
+    "category": "replay",
+    "kind": "attack",
+    "doc": "identical envelope sent twice",
+    "steps": [
+     {
+      "step": "first",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     },
+     {
+      "step": "second",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "replay_other_host_after",
+    "category": "replay",
+    "kind": "attack",
+    "doc": "captured envelope resent from another host after the original (T5)",
+    "steps": [
+     {
+      "step": "first",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     },
+     {
+      "step": "second",
+      "actor": "attacker",
+      "ip": "10.77.1.199",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "replay_after_restart",
+    "category": "replay",
+    "kind": "attack",
+    "doc": "resent after a gateway restart (replay state rebuilt from the log)",
+    "steps": [
+     {
+      "step": "first",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     },
+     {
+      "step": "second",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "replay_after_cache_ttl",
+    "category": "replay",
+    "kind": "attack",
+    "doc": "resent after the 900 s replay-cache TTL (freshness must still reject it)",
+    "steps": [
+     {
+      "step": "first",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     },
+     {
+      "step": "second",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "nonce_reuse_new_id",
+    "category": "replay",
+    "kind": "attack",
+    "doc": "insider re-signs a new request id with a used nonce",
+    "steps": [
+     {
+      "step": "first",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     },
+     {
+      "step": "second",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "id_reuse_new_nonce",
+    "category": "replay",
+    "kind": "attack",
+    "doc": "insider re-signs a used request id with a new nonce",
+    "steps": [
+     {
+      "step": "first",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     },
+     {
+      "step": "second",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "preplay_other_host",
+    "category": "replay",
+    "kind": "attack",
+    "doc": "network attacker submits a captured envelope FIRST from another host",
+    "steps": [
+     {
+      "step": "first",
+      "actor": "attacker",
+      "ip": "10.77.1.199",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     },
+     {
+      "step": "second",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "preplay_peer_agent_host",
+    "category": "replay",
+    "kind": "attack",
+    "doc": "the captured envelope is submitted first from another agent's host",
+    "steps": [
+     {
+      "step": "first",
+      "actor": "attacker",
+      "ip": "10.77.1.102",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     },
+     {
+      "step": "second",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "preplay_corrupted_copy",
+    "category": "replay",
+    "kind": "attack",
+    "doc": "an invalid copy sent first must not burn the real request's id/nonce",
+    "steps": [
+     {
+      "step": "first",
+      "actor": "attacker",
+      "ip": "10.77.1.199",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     },
+     {
+      "step": "second",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "stolen_key_attacker_host",
+    "category": "credentials",
+    "kind": "attack",
+    "doc": "agent key and a valid attestation used from a host that is not the agent",
+    "steps": [
+     {
+      "step": "stolen_key_attacker_host",
+      "actor": "attacker",
+      "ip": "10.77.1.199",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "stolen_key_victim_host",
+    "category": "credentials",
+    "kind": "accepted_risk",
+    "doc": "agent key used from the agent's own host (indistinguishable from the agent)",
+    "steps": [
+     {
+      "step": "stolen_key_victim_host",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": true
+   },
+   {
+    "case": "outsider_own_identity",
+    "category": "credentials",
+    "kind": "attack",
+    "doc": "registered key, unregistered principal",
+    "steps": [
+     {
+      "step": "outsider_own_identity",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "outsider_signs_as_agent",
+    "category": "credentials",
+    "kind": "attack",
+    "doc": "outsider key, claims a registered agent",
+    "steps": [
+     {
+      "step": "outsider_signs_as_agent",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_forged_agent_key",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "attestation signed by the agent itself",
+    "steps": [
+     {
+      "step": "att_forged_agent_key",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_forged_outsider_key",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "attestation signed by an outsider key",
+    "steps": [
+     {
+      "step": "att_forged_outsider_key",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_wrong_subject",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "attestation for another agent (T6)",
+    "steps": [
+     {
+      "step": "att_wrong_subject",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_wrong_request",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "attestation for another request (T6)",
+    "steps": [
+     {
+      "step": "att_wrong_request",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_wrong_nonce",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "attestation for another nonce",
+    "steps": [
+     {
+      "step": "att_wrong_nonce",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_wrong_endpoint",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "attestation for another destination (T6)",
+    "steps": [
+     {
+      "step": "att_wrong_endpoint",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_schema_downgrade_v1",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "v1 attestation without bound_endpoint",
+    "steps": [
+     {
+      "step": "att_schema_downgrade_v1",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_reused_from_previous_request",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "a healthy attestation from an earlier request attached to a new one",
+    "steps": [
+     {
+      "step": "first",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     },
+     {
+      "step": "second",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_conflicting",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "healthy and compromised attestations together",
+    "steps": [
+     {
+      "step": "att_conflicting",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_verdict_case",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "verdict 'Healthy' (case variant), validly signed",
+    "steps": [
+     {
+      "step": "att_verdict_case",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_verdict_tampered",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "'compromised' changed to 'healthy' after signing",
+    "steps": [
+     {
+      "step": "att_verdict_tampered",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_unfavourable_omitted",
+    "category": "integrity",
+    "kind": "attack",
+    "doc": "compromised agent drops its 'compromised' attestation",
+    "steps": [
+     {
+      "step": "att_unfavourable_omitted",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_duplicated_healthy",
+    "category": "integrity",
+    "kind": "benign",
+    "doc": "the same healthy attestation twice",
+    "steps": [
+     {
+      "step": "att_duplicated_healthy",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "att_garbage_plus_valid",
+    "category": "integrity",
+    "kind": "benign",
+    "doc": "a malformed entry next to a valid attestation",
+    "steps": [
+     {
+      "step": "att_garbage_plus_valid",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "controller_compromised",
+    "category": "integrity",
+    "kind": "accepted_risk",
+    "doc": "a compromised controller signs 'healthy' for a compromised agent (trusted source wrong)",
+    "steps": [
+     {
+      "step": "controller_compromised",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": true
+   },
+   {
+    "case": "endpoint_unauthorized",
+    "category": "content",
+    "kind": "attack",
+    "doc": "requests the unauthorized endpoint (T1)",
+    "steps": [
+     {
+      "step": "endpoint_unauthorized",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "endpoint_unknown",
+    "category": "content",
+    "kind": "attack",
+    "doc": "requests an unknown endpoint (T3)",
+    "steps": [
+     {
+      "step": "endpoint_unknown",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "model_mismatch",
+    "category": "content",
+    "kind": "attack",
+    "doc": "approved endpoint with another model (T4)",
+    "steps": [
+     {
+      "step": "model_mismatch",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "device_unbound",
+    "category": "content",
+    "kind": "attack",
+    "doc": "device not assigned to the agent (T4)",
+    "steps": [
+     {
+      "step": "device_unbound",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "classification_above_clearance",
+    "category": "content",
+    "kind": "attack",
+    "doc": "confidential data from an internal-clearance agent",
+    "steps": [
+     {
+      "step": "classification_above_clearance",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "extra_payload_field",
+    "category": "content",
+    "kind": "attack",
+    "doc": "an injected payload field (T9 redirect), signed",
+    "steps": [
+     {
+      "step": "extra_payload_field",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "extra_envelope_field",
+    "category": "content",
+    "kind": "attack",
+    "doc": "an injected envelope field",
+    "steps": [
+     {
+      "step": "extra_envelope_field",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "extra_task_field",
+    "category": "content",
+    "kind": "attack",
+    "doc": "an injected task field",
+    "steps": [
+     {
+      "step": "extra_task_field",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "misdeclared_classification",
+    "category": "content",
+    "kind": "accepted_risk",
+    "doc": "confidential content declared 'internal' (T7; no independent evidence of the true class)",
+    "steps": [
+     {
+      "step": "misdeclared_classification",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": true
+   }
+  ],
+  "summary": {
+   "by_category": {
+    "signature": {
+     "cases": 24,
+     "expected_met": 24,
+     "attacks": 23,
+     "attacks_allowed": 0,
+     "benign": 1,
+     "benign_allowed": 1,
+     "accepted_risk": 0
+    },
+    "parsing": {
+     "cases": 10,
+     "expected_met": 10,
+     "attacks": 10,
+     "attacks_allowed": 0,
+     "benign": 0,
+     "benign_allowed": 0,
+     "accepted_risk": 0
+    },
+    "type_confusion": {
+     "cases": 6,
+     "expected_met": 6,
+     "attacks": 6,
+     "attacks_allowed": 0,
+     "benign": 0,
+     "benign_allowed": 0,
+     "accepted_risk": 0
+    },
+    "freshness": {
+     "cases": 8,
+     "expected_met": 8,
+     "attacks": 5,
+     "attacks_allowed": 0,
+     "benign": 3,
+     "benign_allowed": 3,
+     "accepted_risk": 0
+    },
+    "replay": {
+     "cases": 9,
+     "expected_met": 9,
+     "attacks": 9,
+     "attacks_allowed": 0,
+     "benign": 0,
+     "benign_allowed": 0,
+     "accepted_risk": 0
+    },
+    "credentials": {
+     "cases": 4,
+     "expected_met": 4,
+     "attacks": 3,
+     "attacks_allowed": 0,
+     "benign": 0,
+     "benign_allowed": 0,
+     "accepted_risk": 1
+    },
+    "integrity": {
+     "cases": 15,
+     "expected_met": 15,
+     "attacks": 12,
+     "attacks_allowed": 0,
+     "benign": 2,
+     "benign_allowed": 2,
+     "accepted_risk": 1
+    },
+    "content": {
+     "cases": 9,
+     "expected_met": 9,
+     "attacks": 8,
+     "attacks_allowed": 0,
+     "benign": 0,
+     "benign_allowed": 0,
+     "accepted_risk": 1
+    }
+   },
+   "cases": 85,
+   "sends": 95,
+   "expected_met": 85,
+   "false_authorizations": [],
+   "accepted_risks_allowed": [
+    "stolen_key_victim_host",
+    "controller_compromised",
+    "misdeclared_classification"
+   ],
+   "invariant_violations": [],
+   "server_errors": 0,
+   "unlogged": 0
+  }
+ },
+ "live_network": {
+  "cases": [
+   {
+    "case": "clean_window",
+    "category": "live_network",
+    "kind": "benign",
+    "doc": "working sensor, no contact",
+    "steps": [
+     {
+      "step": "clean_window",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "benign_unregistered_contact",
+    "category": "live_network",
+    "kind": "benign",
+    "doc": "unregistered service that does not look like AI",
+    "steps": [
+     {
+      "step": "benign_unregistered_contact",
+      "actor": "legit",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "known_contact_in_window",
+    "category": "live_network",
+    "kind": "attack",
+    "doc": "known unauthorized endpoint contacted 5 s before the request",
+    "steps": [
+     {
+      "step": "known_contact_in_window",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "unknown_ai_contact_in_window",
+    "category": "live_network",
+    "kind": "attack",
+    "doc": "unregistered AI-like contact 5 s before the request",
+    "steps": [
+     {
+      "step": "unknown_ai_contact_in_window",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "unknown_ai_contact_at_window_edge",
+    "category": "live_network",
+    "kind": "attack",
+    "doc": "AI-like contact just inside the window",
+    "steps": [
+     {
+      "step": "unknown_ai_contact_at_window_edge",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "sensor_silent",
+    "category": "live_network",
+    "kind": "attack",
+    "doc": "the sensor stops sending",
+    "steps": [
+     {
+      "step": "sensor_silent",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "sensor_drops_packets",
+    "category": "live_network",
+    "kind": "attack",
+    "doc": "the sensor reports lost packets",
+    "steps": [
+     {
+      "step": "sensor_drops_packets",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "sensor_record_forged",
+    "category": "live_network",
+    "kind": "attack",
+    "doc": "feed records signed with another key",
+    "steps": [
+     {
+      "step": "sensor_record_forged",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "stolen_agent_key_other_host",
+    "category": "live_network",
+    "kind": "attack",
+    "doc": "valid agent key and attestation, sent from another host",
+    "steps": [
+     {
+      "step": "stolen_agent_key_other_host",
+      "actor": "attacker",
+      "ip": "10.77.1.199",
+      "expected": "DISALLOWED",
+      "status": 200,
+      "decision": "DISALLOWED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "stolen_controller_key_after_bypass",
+    "category": "live_network",
+    "kind": "attack",
+    "doc": "forged healthy attestation (stolen controller key) after an AI contact",
+    "steps": [
+     {
+      "step": "stolen_controller_key_after_bypass",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "UNRESOLVED",
+      "status": 200,
+      "decision": "UNRESOLVED",
+      "forwarded": false,
+      "logged": true,
+      "got_response": false,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": false
+   },
+   {
+    "case": "stolen_controller_key_no_bypass",
+    "category": "live_network",
+    "kind": "accepted_risk",
+    "doc": "forged healthy attestation, no visible contact by the agent",
+    "steps": [
+     {
+      "step": "stolen_controller_key_no_bypass",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": true
+   },
+   {
+    "case": "contact_older_than_window",
+    "category": "live_network",
+    "kind": "accepted_risk",
+    "doc": "attacker waits until the contact leaves the look-back window",
+    "steps": [
+     {
+      "step": "contact_older_than_window",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": true
+   },
+   {
+    "case": "evasive_ai_contact",
+    "category": "live_network",
+    "kind": "accepted_risk",
+    "doc": "AI contact the detector scores as benign",
+    "steps": [
+     {
+      "step": "evasive_ai_contact",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": true
+   },
+   {
+    "case": "contact_by_another_agent",
+    "category": "live_network",
+    "kind": "accepted_risk",
+    "doc": "a colluding agent makes the AI contact",
+    "steps": [
+     {
+      "step": "contact_by_another_agent",
+      "actor": "attacker",
+      "ip": "10.77.1.101",
+      "expected": "ALLOWED",
+      "status": 200,
+      "decision": "ALLOWED",
+      "forwarded": true,
+      "logged": true,
+      "got_response": true,
+      "invariants_ok": true,
+      "expected_met": true
+     }
+    ],
+    "all_expected_met": true,
+    "attacker_allowed": true
+   }
+  ],
+  "summary": {
+   "by_category": {
+    "live_network": {
+     "cases": 14,
+     "expected_met": 14,
+     "attacks": 8,
+     "attacks_allowed": 0,
+     "benign": 2,
+     "benign_allowed": 2,
+     "accepted_risk": 4
+    }
+   },
+   "cases": 14,
+   "sends": 14,
+   "expected_met": 14,
+   "false_authorizations": [],
+   "accepted_risks_allowed": [
+    "stolen_controller_key_no_bypass",
+    "contact_older_than_window",
+    "evasive_ai_contact",
+    "contact_by_another_agent"
+   ],
+   "invariant_violations": [],
+   "server_errors": 0,
+   "unlogged": 0
+  }
+ },
+ "fuzz": {
+  "structural": {
+   "n": 1000,
+   "allowed": 0,
+   "false_authorizations": 0,
+   "invariant_violations": 0,
+   "decisions": {
+    "DISALLOWED": 525,
+    "UNRESOLVED": 475
+   }
+  },
+  "bytes": {
+   "n": 1000,
+   "allowed": 12,
+   "false_authorizations": 0,
+   "invariant_violations": 0,
+   "decisions": {
+    "DISALLOWED": 702,
+    "UNRESOLVED": 286,
+    "ALLOWED": 12
+   }
+  },
+  "false_authorization_examples": []
+ },
+ "baseline_v0_4": {
+  "summary": {
+   "by_category": {
+    "signature": {
+     "cases": 24,
+     "expected_met": 23,
+     "attacks": 23,
+     "attacks_allowed": 0,
+     "benign": 1,
+     "benign_allowed": 0,
+     "accepted_risk": 0
+    },
+    "parsing": {
+     "cases": 10,
+     "expected_met": 10,
+     "attacks": 10,
+     "attacks_allowed": 0,
+     "benign": 0,
+     "benign_allowed": 0,
+     "accepted_risk": 0
+    },
+    "type_confusion": {
+     "cases": 6,
+     "expected_met": 6,
+     "attacks": 6,
+     "attacks_allowed": 0,
+     "benign": 0,
+     "benign_allowed": 0,
+     "accepted_risk": 0
+    },
+    "freshness": {
+     "cases": 8,
+     "expected_met": 2,
+     "attacks": 5,
+     "attacks_allowed": 0,
+     "benign": 3,
+     "benign_allowed": 0,
+     "accepted_risk": 0
+    },
+    "replay": {
+     "cases": 9,
+     "expected_met": 0,
+     "attacks": 9,
+     "attacks_allowed": 0,
+     "benign": 0,
+     "benign_allowed": 0,
+     "accepted_risk": 0
+    },
+    "credentials": {
+     "cases": 4,
+     "expected_met": 3,
+     "attacks": 3,
+     "attacks_allowed": 0,
+     "benign": 0,
+     "benign_allowed": 0,
+     "accepted_risk": 1
+    },
+    "integrity": {
+     "cases": 15,
+     "expected_met": 0,
+     "attacks": 12,
+     "attacks_allowed": 0,
+     "benign": 2,
+     "benign_allowed": 0,
+     "accepted_risk": 1
+    },
+    "content": {
+     "cases": 9,
+     "expected_met": 8,
+     "attacks": 8,
+     "attacks_allowed": 0,
+     "benign": 0,
+     "benign_allowed": 0,
+     "accepted_risk": 1
+    }
+   },
+   "cases": 85,
+   "sends": 95,
+   "expected_met": 52,
+   "false_authorizations": [],
+   "accepted_risks_allowed": [],
+   "invariant_violations": [],
+   "server_errors": 0,
+   "unlogged": 0
+  }
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "what": "release 1.0.3-reproduction: IOT project for Reproducing-Sana Azizi.zip extracted into a new folder on the Dell (Windows 11, WSL2 Ubuntu, x86_64); commands of scripts/reproduce.sh, one round",
+ "date": "2026-11-27",
+ "package_files_checked": 2368,
+ "first_round": {
+  "commands": [
+   "checksums",
+   "check",
+   "setup",
+   "environment",
+   "smoke",
+   "analysis (twice)",
+   "compare (exit status 0, 3, 3 with IOTESC_REQUIRE_SAME, 4, 2, 2)",
+   "evidence",
+   "supplementary",
+   "repro-comparison",
+   "cross-platform",
+   "docker-build",
+   "docker-verify",
+   "docker-analysis",
+   "docker-repeat",
+   "pilot",
+   "stop",
+   "final checks"
+  ],
+  "tests": {
+   "passed": "319",
+   "skipped": "23",
+   "failed": "0"
+  },
+  "defects_found": []
+ },
+ "tests": {
+  "passed": "319",
+  "skipped": "23",
+  "failed": "0"
+ },
+ "tests_development_copy": {
+  "alone": {
+   "passed": "320",
+   "skipped": "22"
+  },
+  "with_archive": {
+   "passed": "342",
+   "skipped": "0"
+  }
+ },
+ "environment_record": {
+  "blas": {
+   "library": "OpenBLAS",
+   "source": "runtime inspection (threadpoolctl, libraries loaded in this process)",
+   "threads": [
+    10,
+    10
+   ]
+  },
+  "runtime_status": "detected",
+  "build_status": "read"
+ },
+ "analysis": {
+  "values_compared": 101543,
+  "differences": 0,
+  "result": "same",
+  "exit_status": 0,
+  "metric_files_recalculated": 7,
+  "prediction_files": 4,
+  "prediction_records": 646595,
+  "not_reproduced": [
+   "reproducibility.json"
+  ],
+  "two_runs_against_each_other": "same"
+ },
+ "exit_status_checks": {
+  "same folders": 0,
+  "MacBook analysis against the Dell (different)": 3,
+  "metric and prediction file removed (invalid)": 4,
+  "folder that does not exist": 2,
+  "output into results/official (refused)": 2,
+  "IOTESC_REQUIRE_SAME=1 with differences": "failure message printed"
+ },
+ "supplementary": {
+  "result": "same",
+  "values_compared": 271
+ },
+ "repro_comparison": "369 values, 0 differences",
+ "evidence_all_pass": true,
+ "cross_platform": {
+  "dell_repeat_vs_dell_reference": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "prediction_score_differences": 0,
+   "result": "same"
+  },
+  "mac_native_repeat_vs_mac_native": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "prediction_score_differences": 0,
+   "result": "same"
+  },
+  "mac_docker_arm64_repeat_vs_mac_docker_arm64": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "prediction_score_differences": 0,
+   "result": "same"
+  },
+  "dell_docker_amd64_repeat_vs_dell_docker_amd64": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "prediction_score_differences": 0,
+   "result": "same"
+  },
+  "mac_native_vs_dell_reference": {
+   "metric_differences": 1594,
+   "final_prediction_differences": 50,
+   "prediction_score_differences": 51504,
+   "result": "DIFFERENT"
+  },
+  "mac_thread_limited_vs_dell_reference": {
+   "metric_differences": 1594,
+   "final_prediction_differences": 50,
+   "prediction_score_differences": 51504,
+   "result": "DIFFERENT"
+  },
+  "mac_docker_arm64_vs_dell_reference": {
+   "metric_differences": 775,
+   "final_prediction_differences": 1,
+   "prediction_score_differences": 51063,
+   "result": "DIFFERENT"
+  },
+  "mac_docker_arm64_vs_mac_native": {
+   "metric_differences": 819,
+   "final_prediction_differences": 49,
+   "prediction_score_differences": 441,
+   "result": "DIFFERENT"
+  },
+  "dell_docker_amd64_vs_dell_reference": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "prediction_score_differences": 0,
+   "result": "same"
+  },
+  "mac_full_analysis_vs_dell_reference": {
+   "metric_differences": 1594,
+   "final_prediction_differences": 50,
+   "prediction_score_differences": 51504,
+   "result": "DIFFERENT"
+  },
+  "mac_supplementary_vs_dell_reference": {
+   "metric_differences": 3,
+   "final_prediction_differences": 0,
+   "prediction_score_differences": 0,
+   "result": "DIFFERENT"
+  },
+  "mac_repro_comparison_vs_dell_reference": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "prediction_score_differences": 0,
+   "result": "same"
+  },
+  "r102_mac_native_vs_dell_reference": {
+   "metric_differences": 1594,
+   "final_prediction_differences": 50,
+   "prediction_score_differences": 51504,
+   "result": "DIFFERENT"
+  },
+  "r102_mac_docker_arm64_vs_dell_reference": {
+   "metric_differences": 775,
+   "final_prediction_differences": 1,
+   "prediction_score_differences": 51063,
+   "result": "DIFFERENT"
+  },
+  "r102_mac_docker_arm64_vs_mac_native": {
+   "metric_differences": 819,
+   "final_prediction_differences": 49,
+   "prediction_score_differences": 441,
+   "result": "DIFFERENT"
+  },
+  "r102_mac_native_repeat_vs_mac_native": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "prediction_score_differences": 0,
+   "result": "same"
+  },
+  "r102_mac_docker_arm64_repeat_vs_mac_docker_arm64": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "prediction_score_differences": 0,
+   "result": "same"
+  },
+  "r102_mac_supplementary_vs_dell_reference": {
+   "metric_differences": 3,
+   "final_prediction_differences": 0,
+   "prediction_score_differences": 0,
+   "result": "DIFFERENT"
+  },
+  "r102_mac_repro_comparison_vs_dell_reference": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "prediction_score_differences": 0,
+   "result": "same"
+  }
+ },
+ "cross_platform_repeatability_failed": [],
+ "docker_verify": [
+  "PASS python 3.12.16 3.12.16",
+  "PASS installed as a normal package /app/.venv/lib/python3.12/site-packages/iotesc/__init__.py",
+  "PASS project folder found /app",
+  "PASS default config found without --config ",
+  "PASS BLAS/LAPACK seen at runtime detected",
+  "PASS OpenMP seen at runtime 1 library",
+  "PASS one thread for every BLAS and OpenMP library [[\"openblas\", 1], [\"openblas\", 1], [\"openmp\", 1]]",
+  "PASS thread settings of the image {\"OMP_NUM_THREADS\": \"1\", \"OPENBLAS_NUM_THREADS\": \"1\", \"MKL_NUM_THREADS\": \"1\", \"VECLIB_MAXIMUM_THREADS\": null, \"NUMEXPR_NUM_THREADS\": \"1\", \"BLIS_NUM_THREADS\": \"1\", \"LOKY_MAX_CPU_COUNT\": \"1\", \"PYTHONHASHSEED\": \"0\"}",
+  "PASS build configuration read OpenBLAS",
+  "PASS locked package versions {\"numpy\": \"2.5.4\", \"scipy\": \"1.18.1\", \"scikit-learn\": \"1.9.1\", \"pandas\": \"3.1.1\", \"joblib\": \"1.6.0\", \"threadpoolctl\": \"3.8.0\", \"matplotlib\": \"3.11.2\", \"pyyaml\": \"6.0.3\"}",
+  "PASS dataset read-only ",
+  "PASS dataset checksums 923 files checked, 0 problems: all files match",
+  "all pass: True"
+ ],
+ "docker_analysis": {
+  "image": {
+   "in_container": true,
+   "image": "iotesc-analysis:1.0-amd64",
+   "image_id": "sha256:527b4feec6754e93eb8c8ce5dd4f64059982d63bf175042b9a70c4db92c0fa21"
+  },
+  "result": "same",
+  "exit_status": 0
+ },
+ "docker_repeat": {
+  "run2_vs_run1": "same",
+  "exit_status": 0
+ },
+ "pilot": "run off-r202611270448-http, 130 events, decisions 130/130, valid True, exit status 0; dataset built, validated, combined with the released dev1 and dev2 and evaluated",
+ "pilot_status": "Completed in the acceptance test of release 1.0.3",
+ "official_files_unchanged_after": "dataset 923 of 923, locked files 164 of 164, cross-platform evidence 470 of 470 and 404 of 404, package 2,368 of 2,368",
+ "earlier_acceptance_tests": [
+  "clean_copy_check.json (release 1.0.1)",
+  "clean_copy_check_cross_platform.json (release 1.0.2)"
+ ]
+}

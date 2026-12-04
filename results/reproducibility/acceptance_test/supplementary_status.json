@@ -1,0 +1,26 @@
+{
+ "compared_with": "results/supplementary",
+ "tolerance_relative": 1e-09,
+ "files": {
+  "fresh.json": {
+   "source": "recalculated from the fresh run set (reproduction_inputs/fresh_gen1)",
+   "values": 87,
+   "differences": 0,
+   "status": "same"
+  },
+  "sensor.json": {
+   "source": "recalculated from the released pcap files",
+   "values": 33,
+   "differences": 0,
+   "status": "same"
+  },
+  "templates.json": {
+   "source": "recalculated from the official dataset",
+   "values": 151,
+   "differences": 0,
+   "status": "same"
+  }
+ },
+ "values_compared": 271,
+ "differences": 0
+}

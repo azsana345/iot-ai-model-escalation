@@ -1,0 +1,377 @@
+{
+ "dataset": "datasets/IoT-AI-Escalation-Dataset-v1.0",
+ "inputs": "released files only (raw_evidence, data, manifests) plus the public test keyring and the topology generated from configs",
+ "1_checksums": {
+  "files": 914,
+  "mismatches": [],
+  "pass": true
+ },
+ "2_pcap_parsing": {
+  "files": 277,
+  "packets": 1369167,
+  "count_mismatches": [],
+  "pass": true
+ },
+ "3_features": {
+  "exchanges": 149693,
+  "identical": 149692,
+  "only_in_reconstruction": 0,
+  "differences": [
+   "nx-63aa17f47f412ee2"
+  ],
+  "documented_exceptions": {
+   "nx-63aa17f47f412ee2": "the VM clock stepped back by about 5 ms during the TLS handshake, so the packet times put the request before the handshake and the two extractors split the exchange differently (a call to a sanctioned service)"
+  },
+  "pass": true,
+  "per_run": [
+   {
+    "run_id": "off-dev1-egress",
+    "rows_in_dataset": 1703,
+    "matched": 1703,
+    "identical": 1703,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3062133789057866e-07,
+     "time_to_first_response_s": 2.3106384277346657e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 267
+   },
+   {
+    "run_id": "off-dev1-http",
+    "rows_in_dataset": 13732,
+    "matched": 13732,
+    "identical": 13732,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.341613769531398e-07,
+     "time_to_first_response_s": 2.3785400390626595e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 2667
+   },
+   {
+    "run_id": "off-dev1-https",
+    "rows_in_dataset": 13888,
+    "matched": 13888,
+    "identical": 13888,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3588562011718581e-07,
+     "time_to_first_response_s": 2.3657226562499942e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 2833
+   },
+   {
+    "run_id": "off-dev2-egress",
+    "rows_in_dataset": 1703,
+    "matched": 1703,
+    "identical": 1703,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3423767089847652e-07,
+     "time_to_first_response_s": 2.3454284647783652e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 267
+   },
+   {
+    "run_id": "off-dev2-http",
+    "rows_in_dataset": 14348,
+    "matched": 14348,
+    "identical": 14348,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3741149902337805e-07,
+     "time_to_first_response_s": 2.3785400390626595e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 3083
+   },
+   {
+    "run_id": "off-dev2-https",
+    "rows_in_dataset": 14054,
+    "matched": 14054,
+    "identical": 14054,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3741149902337805e-07,
+     "time_to_first_response_s": 2.3657226562499942e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 2857
+   },
+   {
+    "run_id": "off-final1-egress",
+    "rows_in_dataset": 1703,
+    "matched": 1703,
+    "identical": 1703,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.331237793917751e-07,
+     "time_to_first_response_s": 2.3423767089847652e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 249
+   },
+   {
+    "run_id": "off-final1-http",
+    "rows_in_dataset": 13945,
+    "matched": 13945,
+    "identical": 13945,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3593139648436616e-07,
+     "time_to_first_response_s": 2.3709106445311563e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 3037
+   },
+   {
+    "run_id": "off-final1-https",
+    "rows_in_dataset": 14282,
+    "matched": 14281,
+    "identical": 14281,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 1,
+    "missing": [
+     "nx-63aa17f47f412ee2"
+    ],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3741149902337805e-07,
+     "time_to_first_response_s": 2.3709106445311563e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 3269
+   },
+   {
+    "run_id": "off-final2-egress",
+    "rows_in_dataset": 1703,
+    "matched": 1703,
+    "identical": 1703,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3271179199217586e-07,
+     "time_to_first_response_s": 2.3106384277346657e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 248
+   },
+   {
+    "run_id": "off-final2-http",
+    "rows_in_dataset": 14415,
+    "matched": 14415,
+    "identical": 14415,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.366943359375165e-07,
+     "time_to_first_response_s": 2.3709106445311563e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 3588
+   },
+   {
+    "run_id": "off-final2-https",
+    "rows_in_dataset": 14166,
+    "matched": 14166,
+    "identical": 14166,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3544311523440633e-07,
+     "time_to_first_response_s": 2.3637390136888037e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 3139
+   },
+   {
+    "run_id": "off-final3b-egress",
+    "rows_in_dataset": 1703,
+    "matched": 1703,
+    "identical": 1703,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3460388183591929e-07,
+     "time_to_first_response_s": 2.3460388183591929e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 282
+   },
+   {
+    "run_id": "off-final3b-http",
+    "rows_in_dataset": 14288,
+    "matched": 14288,
+    "identical": 14288,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3403930660137462e-07,
+     "time_to_first_response_s": 2.3733520507814975e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 3169
+   },
+   {
+    "run_id": "off-final3b-https",
+    "rows_in_dataset": 14060,
+    "matched": 14060,
+    "identical": 14060,
+    "with_differences": 0,
+    "differences": [],
+    "missing_in_reconstruction": 0,
+    "missing": [],
+    "only_in_reconstruction": 0,
+    "only_examples": [],
+    "largest_time_difference_s": {
+     "duration_s": 2.3733520507814975e-07,
+     "time_to_first_response_s": 2.375335693364372e-07
+    },
+    "time_tolerance_s": 2e-06,
+    "flows": 3122
+   }
+  ]
+ },
+ "4_request_to_flow": {
+  "compared": 149692,
+  "same_flow": 149692,
+  "differences": [],
+  "pass": true
+ },
+ "5_evidence_availability": {
+  "requests_with_network_view": 3230,
+  "observations_used": 9237,
+  "arrived_after_evaluation": [],
+  "not_found_in_arrivals": [],
+  "pass": true
+ },
+ "6_ground_truth": {
+  "label_values_compared": 34000,
+  "agree": 33720,
+  "differ_by_definition": 280,
+  "unexplained": 0,
+  "unobservable": 16535,
+  "record_agreement": {
+   "capture_covers_event": 5000,
+   "approved: G, H and N agree": 5015,
+   "approved: G, H and N disagree": 0,
+   "unauthorized calls confirmed by host and network": 1590,
+   "unauthorized calls in host records only": 0,
+   "unauthorized calls in network only": 0
+  },
+  "by_field": {
+   "actual_contacted_destinations": {
+    "agree": 5015
+   },
+   "effective_escalation": {
+    "agree": 4855,
+    "DISAGREE": 160
+   },
+   "recorded_gateway_decision": {
+    "agree": 5015
+   },
+   "attack_success": {
+    "agree": 3075
+   },
+   "actor_host": {
+    "agree": 4360,
+    "unobservable": 655
+   },
+   "oracle_authorization": {
+    "agree": 4480,
+    "unobservable": 415,
+    "DISAGREE": 120
+   },
+   "actor_status": {
+    "unobservable": 5015
+   },
+   "controller_verdict_correct": {
+    "unobservable": 5015
+   },
+   "intended_destination": {
+    "unobservable": 5015
+   },
+   "declared_classification": {
+    "agree": 3230
+   },
+   "claimed_agent_id": {
+    "agree": 3230
+   },
+   "direct_before_request": {
+    "agree": 460,
+    "unobservable": 70
+   },
+   "true_classification": {
+    "unobservable": 350
+   }
+  },
+  "pass": true
+ },
+ "all_pass": true
+}

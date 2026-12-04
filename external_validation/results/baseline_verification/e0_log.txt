@@ -1,0 +1,113 @@
+=== reproduce.sh setup
+[setup] WSL2 detected
+[setup] uv 0.13.7 (x86_64-unknown-linux-gnu) on Linux/x86_64
+Python 3.12 is already installed
+Using CPython 3.12.16
+Creating virtual environment at: .venv
+Resolved 47 packages in 2ms
+   Building iotesc @ file://<extension root>/experiments/E0_original_copy
+      Built iotesc @ file://<extension root>/experiments/E0_original_copy
+Prepared 1 package in 952ms
+Installed 46 packages in 148ms
+ + annotated-doc==0.0.6
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + certifi==2026.10.23
+ + cffi==2.1.1
+ + click==8.5.1
+ + cloudpickle==3.1.2
+ + contourpy==1.4.0
+ + cryptography==50.0.2
+ + cycler==0.12.1
+ + dpkt==1.9.8
+ + fastapi==0.162.5
+ + fonttools==4.68.0
+ + h11==0.16.0
+ + httpcore==1.0.9
+ + httpx==0.28.1
+ + idna==3.20
+ + iniconfig==2.3.1
+ + iotesc==0.1.0 (from file://<extension root>/experiments/E0_original_copy)
+ + joblib==1.6.0
+ + kiwisolver==1.5.1
+ + matplotlib==3.11.2
+ + narwhals==2.28.0
+ + numpy==2.5.4
+ + opentelemetry-api==1.45.2
+ + packaging==26.3
+ + pandas==3.1.1
+ + pillow==13.0.0
+ + pluggy==1.7.0
+ + pycparser==3.12
+ + pydantic==2.14.3
+ + pydantic-core==2.50.4
+ + pygments==2.21.0
+ + pyparsing==3.3.3
+ + pytest==9.2.0
+ + python-dateutil==4.0.0
+ + pyyaml==6.0.3
+ + ruff==0.17.4
+ + scikit-learn==1.9.1
+ + scipy==1.18.1
+ + starlette==1.10.0
+ + threadpoolctl==3.8.0
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + uvicorn==0.54.0
+[setup] environment ready: Python 3.12.16
+=== exit 0
+=== reproduce.sh analysis
+output: reproduced/analysis/20261203T014628Z
+== 1 checksums
+914 files checked, 0 problems: all files match
+== 2 validation (the stored report is not touched)
+PASS identifier uniqueness {} []
+PASS no identical rows {} []
+PASS row counts equal the manifest {} []
+PASS referential integrity {} []
+PASS labels and scenario consistency {'variants': 44} []
+PASS timestamp ordering {'clock_step_tolerance_s': 0.005, 'small_clock_steps_accepted': 0} []
+PASS pre-execution evidence eligibility {'items': 16758, 'used': 15597, 'post_execution_items': 1161} []
+PASS ground truth separated from evidence {} []
+PASS decisions and actual model invocation agree {'allowed': 1161, 'completed_approved_inferences': 1161} []
+PASS raw captures present and unchanged {'files': 277, 'packets': 1369167, 'bytes': 147732340} []
+PASS capture completeness {} []
+PASS network features reconstructed from the captures {'documented_exceptions': {'nx-63aa17f47f412ee2': 'the VM clock stepped back by about 5 ms during the TLS handshake, so the packet times put the request before the handshake and the two extractors split the exchange differently (a call to a sanctioned service)'}, 'exchanges': 149693, 'identical': 149692} []
+PASS splits follow the run roles {} []
+PASS held-out model families never in training {} []
+PASS no private keys, personal paths or addresses {} []
+PASS independent ground-truth audit {'compared': 34000, 'agree': 33720, 'differ_by_definition': 280, 'unobservable': 16535} []
+all pass: True
+== 3 authorization
+== 4 detection, open set, calibration, learning curves, leakage
+[ml] detection 190 s
+[ml] openset 18 s
+[ml] identification 7 s
+[ml] learning_curve 61 s
+[ml] leakage_audit 0 s
+== 5 attack lab
+catalog 85 cases, expected met 85 false authorizations [] accepted risks allowed ['stolen_key_victim_host', 'controller_compromised', 'misdeclared_classification'] invariant violations [] server errors 0
+   not as expected: []
+live_network 14 cases, expected met 14 false authorizations [] accepted risks allowed ['stolen_controller_key_no_bypass', 'contact_older_than_window', 'evasive_ai_contact', 'contact_by_another_agent'] invariant violations [] server errors 0
+   not as expected: []
+== 6 tables and figures
+F35 not drawn: reproducibility.json needs the regenerated run set (reproduce.sh repro-comparison)
+35 figures
+== 7 comparison with results/official
+adversarial.json: same, 1951 values, 0 differences
+authorization.json: same, 5512 values, 0 differences
+detection.json: same, 40097 values, 0 differences
+identification.json: same, 297 values, 0 differences
+leakage_audit.json: same, 50 values, 0 differences
+learning_curve.json: same, 1893 values, 0 differences
+openset.json: same, 51743 values, 0 differences
+reproducibility.json: not reproduced (expected)
+detection_predictions.csv.gz: 527320 records, 0 score differences, 0 final predictions changed (100.0% agree)
+identification_predictions.csv.gz: 64002 records, 0 score differences, 0 final predictions changed (100.0% agree)
+openset_predictions.csv.gz: 53335 records, 0 score differences, 0 final predictions changed (100.0% agree)
+authorization_decisions.csv.gz: 1938 records, 0 score differences, 0 final predictions changed (100.0% agree)
+101543 values compared, 0 metric differences; 0 final predictions changed of 646595; 0 score differences; result same (complete; everything the same within the tolerance)
+report: <extension root>/experiments/E0_original_copy/reproduced/analysis/20261203T014628Z/comparison_vs_results_official.md
+comparison with results/official: complete, the same within the tolerance
+=== exit 0

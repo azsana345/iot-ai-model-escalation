@@ -1,0 +1,29 @@
+dataset_version,split,run_group,lookback_s,detector_threshold,retry_after_s,unauthorized_approval,legitimate_approval,legitimate_unresolved,own_bypass_allowed,own_bypass_n,unresolved
+1.0,as named,validation,5,0.5,,0.185629,0.727564,0.233974,0,48,
+1.0,as named,validation,10,0.5,,0.185629,0.705128,0.25641,0,48,
+1.0,as named,validation,20,0.5,,0.167665,0.644231,0.317308,0,48,
+1.0,as named,validation,30,0.1,,0.155689,0.560897,0.400641,0,48,
+1.0,as named,validation,30,0.2,,0.155689,0.564103,0.397436,0,48,
+1.0,as named,validation,30,0.3,,0.155689,0.564103,0.397436,0,48,
+1.0,as named,validation,30,0.4,,0.155689,0.567308,0.394231,0,48,
+1.0,as named,validation,30,0.5,,0.155689,0.567308,0.394231,0,48,
+1.0,as named,validation,30,0.6,,0.155689,0.567308,0.394231,0,48,
+1.0,as named,validation,30,0.7,,0.155689,0.573718,0.387821,0,48,
+1.0,as named,validation,30,0.8,,0.155689,0.573718,0.387821,0,48,
+1.0,as named,validation,30,0.9,,0.155689,0.580128,0.38141,0,48,
+1.0,as named,validation,45,0.5,,0.140719,0.525641,0.435897,0,48,
+1.0,as named,validation,60,0.5,,0.131737,0.487179,0.474359,0,48,
+1.0,as named,validation,30,0.5,15,0.170659,0.669872,0.291667,0,48,
+1.0,as named,validation,30,0.5,30,0.251497,0.698718,0.262821,23,48,
+1.0,as named,validation,30,0.5,45,0.263473,0.689103,0.272436,23,48,
+1.0,as named,validation,30,0.5,60,0.272455,0.695513,0.266026,23,48,
+1.0,as named,"test, after freezing",5,,,0.179641,0.699786,,0,146,0.28741
+1.0,as named,"test, after freezing",10,,,0.171657,0.674145,,0,146,0.303922
+1.0,as named,"test, after freezing",20,,,0.157685,0.620726,,0,146,0.336945
+1.0,as named,"test, after freezing",30,,,0.144711,0.594017,,0,146,0.356553
+1.0,as named,"test, after freezing",45,,,0.126747,0.542735,,0,146,0.390609
+1.0,as named,"test, after freezing",60,,,0.111776,0.497863,,0,146,0.420021
+1.0,as named,"test, after freezing",30,,15,0.148703,0.637821,,0,146,0.333333
+1.0,as named,"test, after freezing",30,,30,0.215569,0.725427,,55,146,0.25645
+1.0,as named,"test, after freezing",30,,45,0.249501,0.721154,,71,146,0.24097
+1.0,as named,"test, after freezing",30,,60,0.264471,0.727564,,84,146,0.230134

@@ -1,0 +1,52 @@
+{
+ "runs": {
+  "off-final1-http": {
+   "packets": 29027,
+   "observations_rev1": 1579,
+   "observations_rev2": 1579,
+   "observations_differing": 0
+  },
+  "off-final1-https": {
+   "packets": 37092,
+   "observations_rev1": 1918,
+   "observations_rev2": 1918,
+   "observations_differing": 0
+  },
+  "off-final2-http": {
+   "packets": 35413,
+   "observations_rev1": 2041,
+   "observations_rev2": 2041,
+   "observations_differing": 0
+  },
+  "off-final2-https": {
+   "packets": 34766,
+   "observations_rev1": 1798,
+   "observations_rev2": 1797,
+   "observations_differing": 1
+  },
+  "off-final3b-http": {
+   "packets": 35463,
+   "observations_rev1": 1921,
+   "observations_rev2": 1921,
+   "observations_differing": 0
+  },
+  "off-final3b-https": {
+   "packets": 33553,
+   "observations_rev1": 1691,
+   "observations_rev2": 1691,
+   "observations_differing": 0
+  }
+ },
+ "note": "observations rebuilt by replaying the released egress captures through revision 1 (as run) and revision 2 (corrected)",
+ "requests": {
+  "compared": 1860,
+  "network_result_changes_with_rev2": 0,
+  "of_which_decision_changes": 0,
+  "changes": [],
+  "replay_rev1_matches_recorded_live": 1855,
+  "rev2_allowed_legitimate": 518,
+  "rev1_allowed_legitimate": 518,
+  "rev2_allowed_unauthorized": 103,
+  "rev1_allowed_unauthorized": 103
+ }
+}

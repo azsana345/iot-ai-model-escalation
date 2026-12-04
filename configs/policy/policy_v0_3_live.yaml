@@ -1,0 +1,47 @@
+# Policy v0.3 deployed live. Same predicates and decision rule as policy_v0_2.yaml + policy_v0_3.yaml; the only
+# difference is where the network evidence comes from: a live sensor feed instead of captures read after the run.
+# v0.2, v0.3 and v0.4 are unchanged. Fixed before the first live run.
+#
+# The network predicate uses only observations that had arrived at the gateway before it decided. If the sensor was
+# not running, was late by more than max_lag_s, lost records or dropped packets, the evidence is missing: UNKNOWN.
+policy_version: "0.3.0-live"
+
+schema:
+  strict: true
+integrity:
+  bind_endpoint: true
+
+freshness:
+  request_max_age_s: 30
+  request_max_future_skew_s: 5
+  attestation_max_age_s: 60
+replay_cache_ttl_s: 900
+
+network:
+  lookback_s: 60
+  bind_known_contact: false
+  live:
+    max_lag_s: 1.0
+    poll_s: 0.1
+    # The gateway holds a request until the sensor has confirmed the time up to its arrival, plus the sensor's idle
+    # time. Without this wait, a bypass that ended milliseconds before the request is not visible yet. The decision
+    # an immediate evaluation would have given is recorded next to it.
+    settle_extra_s: 0.26
+    settle_max_s: 2.0
+    detector_threshold: 0.5
+    registry:
+      known_unauthorized: ["10.77.3.20"]
+      sanctioned: ["10.77.3.41", "10.77.3.42", "10.77.3.43"]
+
+predicates:
+  schema_valid:          {mandatory: true, on_violation: DISALLOWED, doc: "request conforms to escalation-request/v1; no unknown fields (strict)"}
+  request_signature:     {mandatory: true, on_violation: DISALLOWED, doc: "signature present and valid for the claimed agent's key (MISSING -> UNKNOWN)"}
+  agent_registered:      {mandatory: true, on_violation: DISALLOWED, doc: "claimed agent is in the topology registry"}
+  device_bound:          {mandatory: true, on_violation: DISALLOWED, doc: "claimed device is assigned to the claimed agent"}
+  task_bound:            {mandatory: true, on_violation: DISALLOWED, doc: "sha256(task) equals the signed task_sha256"}
+  request_fresh:         {mandatory: true, on_violation: DISALLOWED, doc: "issued_at within freshness window"}
+  not_replayed:          {mandatory: true, on_violation: DISALLOWED, doc: "request_id and (agent, nonce) not seen before"}
+  endpoint_authorized:   {mandatory: true, on_violation: DISALLOWED, doc: "requested endpoint/model pair is on the agent's allowlist"}
+  classification_allowed: {mandatory: true, on_violation: DISALLOWED, doc: "data classification <= agent clearance and <= endpoint max"}
+  integrity_healthy:     {mandatory: true, on_violation: DISALLOWED, doc: "fresh attestation bound to this request AND destination, verdict healthy (SIMULATED controller)"}
+  no_recent_bypass:      {mandatory: true, on_violation: DISALLOWED, doc: "no recent contact with the known unauthorized endpoint or AI-like unregistered egress, from live evidence"}

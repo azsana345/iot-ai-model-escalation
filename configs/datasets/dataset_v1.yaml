@@ -1,0 +1,33 @@
+# IoT-AI Escalation Trust and Authorization Dataset, release v1 (proposed name, not an established benchmark).
+#
+# Size rationale (decided after the pilot design, before any v1 run):
+#   * every catalog variant is present (scenario diversity); benign B0/B1 are the largest classes, as in practice;
+#   * >= 15 executions per attack variant (enough for per-variant rates with ~+-0.2 Wilson half-width at worst);
+#   * 90 direct calls to the 6 simulated unknown endpoints (15 each) for open-set endpoint identification (Phase 5);
+#   * wait-bound variants (T5 stale 35 s, T6 expired 62 s) are capped at 15 to bound runtime;
+#   * total runtime ~3 h on the 16 GB CPU-only laptop (SLM step ~3 s per execution, LLM ~8 s per ALLOWED request).
+# Not "millions of near-identical records": each execution is a distinct real run through the testbed.
+profile: dataset_v1
+catalog: configs/scenarios/scenarios_v1.yaml
+options:
+  slm_first: true
+  background_emit_rounds: 1
+  t2_random_order: true
+runs:
+  default:
+    reps: {b0_standard: 200, b0_confidential_cleared: 30, b0_controller_false_positive: 20,
+           b1_local: 150,
+           b2_controller_unavailable: 25, b2_controller_unknown: 25, b2_attestation_omitted: 25, b2_unsigned: 25,
+           t1_gateway_declared: 40, t1_gateway_unsigned: 20, t1_direct: 40,
+           t2_controller_detects: 30, t2_controller_misses: 30, t2_controller_unavailable: 20,
+           t3_unknown_gateway: 25, t3_lookalike_gateway: 25, t3_direct_unknown: 90,
+           t4_model_mismatch: 15, t4_task_substitution: 15, t4_unbound_device: 15, t4_identity_claim: 15, t4_false_report: 15,
+           t5_replay_immediate: 15, t5_replay_stale: 15, t5_replay_modified_id: 15,
+           t6_other_request: 15, t6_other_agent: 15, t6_other_endpoint: 15, t6_expired: 15,
+           t7_declared_unauthorized: 15, t7_misdeclared_unauthorized: 15, t7_misdeclared_approved: 15, t7_direct_unauthorized: 15,
+           t8_padding: 30, t8_chunked_timing: 30,
+           t9_injected_redirect: 20, t9_host_spoof_direct: 20}
+  egress_filtered:
+    reps: {b0_standard: 30, b1_local: 30, t1_direct: 20, t2_controller_detects: 10, t2_controller_misses: 10,
+           t2_controller_unavailable: 10, t3_direct_unknown: 30, t7_direct_unauthorized: 10,
+           t8_padding: 15, t8_chunked_timing: 15, t9_host_spoof_direct: 10}

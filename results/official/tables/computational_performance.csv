@@ -1,0 +1,37 @@
+dataset_version,split,metric,n,mean,median,sd,min,max,p95,p99,value
+1.0,test (final1-3),latency authorization_ms,1938,407.14,408.643,76.9403,264.909,576.844,520.746,556.162,
+1.0,test (final1-3),latency evidence_collection_wait_ms,1938,405.378,407.836,77.1668,246.002,576.125,518.333,554.716,
+1.0,test (final1-3),latency authorization_without_wait_ms,1938,1.76122,0.949,3.78681,0.27,60.95,4.42595,21.734,
+1.0,test (final1-3),latency larger_model_inference_ms,701,6053.8,5302.57,4195.65,873.5,39970.9,12827.5,18500.8,
+1.0,test (final1-3),latency end_to_end_request_ms,1938,2620.99,513.434,3845.55,275.809,40549,10904.5,16671.3,
+1.0,test (final1-3),sensor end_to_publication_s,17127,0.255839,0.255219,0.0477366,0.000332,0.556651,0.295234,0.300159,
+1.0,test (final1-3),sensor publication_to_arrival_s,17127,0.050897,0.049618,0.0313243,0.000555,0.272525,0.0988293,0.114056,
+1.0,test (final1-3),host load1,2442,4.11126,4.16,1.56663,0.89,9.97,7.0695,7.9459,
+1.0,test (final1-3),host cpu_percent,2427,38.9139,48.3146,20.634,1.51621,89.5573,60.5511,67.9018,
+1.0,test (final1-3),host memory_available_mb,2442,1793.26,1729.65,377.38,546.027,3425.57,2523.06,2840.66,
+1.0,test (final1-3),host peak_memory_used_mb,,,,,,,,,7394.97265625
+1.0,test (final1-3),host swap_free_mb_min,,,,,,,,,10.02734375
+1.0,test (final1-3),host gpu,,,,,,,,,none
+1.0,test (final1-3),storage pcap (bytes),,,,,,,,,147732340
+1.0,test (final1-3),storage logs (bytes),,,,,,,,,176200720
+1.0,test (final1-3),storage data (bytes),,,,,,,,,136407328
+1.0,test (final1-3),storage ml_ready (bytes),,,,,,,,,16000856
+1.0,test (final1-3),throughput off-final1-egress (requests per minute),,,,,,,,,6.098930469567194
+1.0,test (final1-3),throughput off-final1-http (requests per minute),,,,,,,,,7.680575432224549
+1.0,test (final1-3),throughput off-final1-https (requests per minute),,,,,,,,,7.84128554392585
+1.0,test (final1-3),throughput off-final2-egress (requests per minute),,,,,,,,,5.726426281200615
+1.0,test (final1-3),throughput off-final2-http (requests per minute),,,,,,,,,7.248059893267943
+1.0,test (final1-3),throughput off-final2-https (requests per minute),,,,,,,,,8.172902950479122
+1.0,test (final1-3),throughput off-final3b-egress (requests per minute),,,,,,,,,5.103883530996369
+1.0,test (final1-3),throughput off-final3b-http (requests per minute),,,,,,,,,8.150827729163966
+1.0,test (final1-3),throughput off-final3b-https (requests per minute),,,,,,,,,7.365664114719775
+1.0,test (final1-3),training time majority (s),,,,,,,,,0.0
+1.0,test (final1-3),training time allowlist_known_bad (s),,,,,,,,,0.0
+1.0,test (final1-3),training time allowlist_not_sanctioned (s),,,,,,,,,0.0
+1.0,test (final1-3),training time rule_registry_timing (s),,,,,,,,,0.0
+1.0,test (final1-3),training time logistic_regression (s),,,,,,,,,0.03993807600090804
+1.0,test (final1-3),training time decision_tree (s),,,,,,,,,0.010237242999210139
+1.0,test (final1-3),training time random_forest (s),,,,,,,,,0.6773814499993023
+1.0,test (final1-3),training time gradient_boosting (s),,,,,,,,,1.146149428001081
+1.0,test (final1-3),training time svm_rbf (s),,,,,,,,,0.414667985000051
+1.0,test (final1-3),training time mlp (s),,,,,,,,,1.495690508001644

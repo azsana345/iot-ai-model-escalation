@@ -1,0 +1,9 @@
+*
+!extension/env/pyproject.toml
+!extension/env/uv.lock
+!extension/env/README.md
+!extension/env/src/
+!extension/src/
+!extension/configs/
+**/__pycache__
+**/*.pyc

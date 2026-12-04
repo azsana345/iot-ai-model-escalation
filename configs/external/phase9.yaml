@@ -1,0 +1,36 @@
+# Phase 9: TON_IoT external telemetry evaluation. Fixed BEFORE any Phase 9 experiment ran (after a descriptive profile
+# of the files: shapes, label counts, column names). TON_IoT has NO AI-model or authorization labels; none are created.
+ton_iot_dir: datasets/external/ton_iot/2024-02-08
+ton_iot_manifest: configs/external/ton_iot_subset.json
+release: datasets/releases/v2
+phase5_config: configs/ml/phase5.yaml
+
+# Documented counts (Description_stats PDFs) used for the compatibility audit.
+documented_train_test_counts:
+  network: {normal: 300000, backdoor: 20000, ddos: 20000, dos: 20000, injection: 20000, mitm: 1043, password: 20000,
+            ransomware: 20000, scanning: 20000, xss: 20000}
+  iot_normal_per_device: 35000
+
+# E9.2: our network detector on external non-AI traffic.
+# Assumption (stated, not verified): the 2019 TON_IoT testbed contains no AI-inference traffic, so every flag is a
+# false positive with respect to "AI inference". Only features both datasets measure are used:
+#   duration <- duration, req bytes <- src_bytes, resp bytes <- dst_bytes, req packets <- src_pkts, resp packets <- dst_pkts
+# (time-to-first-response and tail time do not exist in Zeek conn records).
+network_transfer:
+  common_features: [log_duration, req_packets, resp_packets, log_req_bytes, log_resp_bytes, log_resp_req_ratio]
+  detectors:
+    - {model: gradient_boosting, feature_set: common}
+    - {model: logistic_regression, feature_set: common}
+    - {model: duration_rule, feature_set: common}     # flag iff duration >= tau, tau learned on v2 unregistered egress
+  seed: 0
+  comparable_subset: "proto == 'tcp' and conn_state == 'SF' and src_bytes > 0 and dst_bytes > 0"
+  duration_tau_grid_s: [0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 6.0, 8.0]
+
+# E9.3: does TON_IoT telemetry support meaningful anomaly detection, and is it leakage-prone?
+telemetry:
+  model: {max_iter: 200, learning_rate: 0.1, max_leaf_nodes: 31}
+  feature_sets: [sensor_only, time_only, sensor_and_time]
+  splits:
+    random_stratified: {test_fraction: 0.3, seed: 0}      # the split commonly used with this data
+    date_grouped: {folds: 5}                              # whole calendar dates held out (leakage-controlled)
+  seed: 0

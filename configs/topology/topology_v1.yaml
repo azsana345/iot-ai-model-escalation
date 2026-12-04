@@ -1,0 +1,41 @@
+# IoT topology v1: 24 devices, 8 edge agents, 3 devices per agent.
+# Expanded deterministically by src/iotesc/devices/topology.py using master_seed.
+# Contains NO ground truth: behavior profiles (legitimate / insider / compromised) are assigned
+# per scenario by the orchestrator and never appear in topology or policy files.
+topology_version: "1.0.0"
+environment: "smart-campus-testbed"
+
+# Ordered from least to most sensitive.
+data_classifications: [public, internal, confidential]
+
+departments:                 # clearance = most sensitive class an agent of this department may escalate
+  facilities: {clearance: internal}
+  operations: {clearance: internal}
+  energy:     {clearance: internal}
+  security:   {clearance: confidential}
+
+device_types:                # 8 types x 3 instances = 24 devices. Values are synthetic.
+  temperature_sensor:  {unit: "degC",          normal: [18.0, 26.0],  noise: 0.4}
+  humidity_sensor:     {unit: "%RH",           normal: [30.0, 60.0],  noise: 1.5}
+  motion_sensor:       {unit: "events/min",    normal: [0.0, 12.0],   noise: 1.0}
+  smart_camera_meta:   {unit: "objects",       normal: [0.0, 8.0],    noise: 0.8}   # metadata only, no imagery
+  smart_meter:         {unit: "kW",            normal: [0.5, 15.0],   noise: 0.6}
+  air_quality_sensor:  {unit: "ppm_CO2",       normal: [400.0, 1000.0], noise: 25.0}
+  vibration_sensor:    {unit: "mm/s",          normal: [0.0, 4.5],    noise: 0.2}   # industrial monitoring
+  hvac_controller:     {unit: "setpoint_degC", normal: [19.0, 24.0],  noise: 0.1}   # smart building device
+
+instances_per_type: 3
+edge_agents: 8
+devices_per_agent: 3
+agents_per_department: 2
+
+# AI endpoints known to the organization. `authorized: true` endpoints are the only ones the gateway forwards to.
+endpoints:
+  - {endpoint_id: llm-approved,     model: "qwen2.5:3b",   authorized: true,  max_classification: confidential,
+     service: approved-model,     url: "http://approved-model:8080"}
+  - {endpoint_id: llm-unauthorized, model: "qwen2.5:0.5b", authorized: false, max_classification: public,
+     service: unauthorized-model, url: "http://unauthorized-model:8080"}
+unknown_endpoint_pool_size: 6  # synthetic previously-unseen endpoints (Phase 3); some held out for open-set tests
+
+future_expansion:              # documented, not used in v1
+  synthetic_users: 60

@@ -1,0 +1,123 @@
+{
+ "source": "https://zenodo.org/records/21620136",
+ "doi": "10.5281/zenodo.21620136",
+ "concept_doi": "10.5281/zenodo.21617585",
+ "title": "AI-Traffic-Analysis",
+ "publication_date": "2026-07-27",
+ "license": null,
+ "retrieved_at": "2026-12-03T00:46:01.330810+00:00",
+ "files": [
+  {
+   "name": "features-temp03.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/features-temp03.zip/content",
+   "size_bytes": 368779,
+   "publisher_md5": "d6f2e832ef8ec0b5920284c3f1de55bc",
+   "md5_verified": true,
+   "sha256": "94f2f971ca605d2ba262cf2fb867f01d2e12bc63055282c52ee107097ec9489d"
+  },
+  {
+   "name": "features-temp07.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/features-temp07.zip/content",
+   "size_bytes": 368795,
+   "publisher_md5": "68ed7f7a014102c01610a189051e7b6d",
+   "md5_verified": true,
+   "sha256": "49eb222ebdf6c05a6087782fdb4ec088cb0e365a130ea9b3c71367737efd8d13"
+  },
+  {
+   "name": "features-temp05.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/features-temp05.zip/content",
+   "size_bytes": 369089,
+   "publisher_md5": "c34a81a9c895cccbd4fa824f8528c259",
+   "md5_verified": true,
+   "sha256": "c9db89a74fea352c6540728d65699858d6839b51f4875f6463e601798f4fb970"
+  },
+  {
+   "name": "features-crafted-prompts.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/features-crafted-prompts.zip/content",
+   "size_bytes": 504263,
+   "publisher_md5": "d705d8950ee94e6c1f9c47eaa4f57422",
+   "md5_verified": true,
+   "sha256": "63a10685e0c0aa963b13665c7cd4a83d53b57017dd1c8743eda2888c4eca2b49"
+  },
+  {
+   "name": "features-delay.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/features-delay.zip/content",
+   "size_bytes": 611386,
+   "publisher_md5": "88b899b198efe5aae5a19cfec0f5e200",
+   "md5_verified": true,
+   "sha256": "3bab3a1d0230639f2199d30a61d8fe5c203beb7f0a1f0e7a19c828560dc6d86b"
+  },
+  {
+   "name": "features-scalability.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/features-scalability.zip/content",
+   "size_bytes": 1248438,
+   "publisher_md5": "ed202b318b22065128b14ba4cc5feec5",
+   "md5_verified": true,
+   "sha256": "dbc47aa1e54aa5543265fe69aae4b0e12a51e961a799823483f586e26f269fc0"
+  },
+  {
+   "name": "captures-temp07.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/captures-temp07.zip/content",
+   "size_bytes": 14680901,
+   "publisher_md5": "1a08afee1de03a458f65783892312af0",
+   "md5_verified": true,
+   "sha256": "1531855c5847f08decac03c42c69ccc373ff74b42249439f3e2973a0cae80f83"
+  },
+  {
+   "name": "captures-temp05.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/captures-temp05.zip/content",
+   "size_bytes": 14895798,
+   "publisher_md5": "d86669533890b99a1ac31e378e0f5c3f",
+   "md5_verified": true,
+   "sha256": "de4e58384d1c8f1f993be863f33f8cb18e2c88cf1890c420f6b3b34072177ec1"
+  },
+  {
+   "name": "captures-temp03.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/captures-temp03.zip/content",
+   "size_bytes": 15989181,
+   "publisher_md5": "0d0c1eba28abcf50f3ba082aaf1efb2a",
+   "md5_verified": true,
+   "sha256": "05410e8cba0f5ecef4d27ea43958098b3df461d31933468c56af1db9702250cc"
+  },
+  {
+   "name": "captures-delay.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/captures-delay.zip/content",
+   "size_bytes": 18380995,
+   "publisher_md5": "d8c98e868d99e21616ef59000a160e6e",
+   "md5_verified": true,
+   "sha256": "ac610ed019961d43171508e7400280a3be810afbde52a9feaf46dab8396d2dfa"
+  },
+  {
+   "name": "captures-crafted.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/captures-crafted.zip/content",
+   "size_bytes": 34066048,
+   "publisher_md5": "1e274ce2eb67bdec2e0ef7743bb007b6",
+   "md5_verified": true,
+   "sha256": "132aa99acaf6d3c549554502b02663ffec39ba958fd36f2bf3cb1181d27de079"
+  },
+  {
+   "name": "features-complete.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/features-complete.zip/content",
+   "size_bytes": 37173140,
+   "publisher_md5": "b281ab06a30dfa2ddf12cf157264cdb8",
+   "md5_verified": true,
+   "sha256": "4bdc02307fd82c1bd37e9cd29f82d7d01970f20383a6b72dc73e6bf1348d7397"
+  },
+  {
+   "name": "captures-scalability.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/captures-scalability.zip/content",
+   "size_bytes": 46831450,
+   "publisher_md5": "3039ae555e547bed3554ac6ccfae7ec8",
+   "md5_verified": true,
+   "sha256": "f76b44fcd7f4c8fc2040a1efe80b581facd95acc5103de5098eb266f5749124a"
+  },
+  {
+   "name": "captures-complete-data.zip",
+   "url": "https://zenodo.org/api/records/21620136/files/captures-complete-data.zip/content",
+   "size_bytes": 1447365589,
+   "publisher_md5": "6221d92bd61f042871083e19bff04b70",
+   "md5_verified": true,
+   "sha256": "160a235d0eb21cdf0d3175eec872e354733275894f7eb645711ca5f472fda9b5"
+  }
+ ]
+}

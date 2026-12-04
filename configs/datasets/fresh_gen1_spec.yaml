@@ -1,0 +1,13 @@
+# The fresh run set gen1 (seed 20270201), run after everything was frozen (experiments/official/freeze_3_before_fresh_set.json).
+# Assembled with the development runs only so that the views and splits exist; it is a separate test set, never part of v1.0.
+version: fresh-gen1
+out: datasets/reproduction/gen1
+external_endpoints: configs/scenarios/external_endpoints_official.yaml
+experiments:
+  dev1: [off-dev1-http, off-dev1-https, off-dev1-egress]
+  dev2: [off-dev2-http, off-dev2-https, off-dev2-egress]
+  gen1: [off-gen1-http, off-gen1-https, off-gen1-egress]
+split_roles: {dev1: train, dev2: validation, gen1: test}
+heldout_agents: [agent-04, agent-08]
+heldout: {model_family: [granite4, llama], api_flavor: [ollama_stream], serving: [ollama]}
+config_files: [configs/scenarios/scenarios_v2.yaml, configs/policy/policy_v1_0.yaml]

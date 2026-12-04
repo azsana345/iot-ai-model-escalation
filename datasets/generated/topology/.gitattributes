@@ -1,0 +1,2 @@
+# keep the released bytes (CRLF) so that CHECKSUMS.sha256 verifies after a clone
+topology.csv -text

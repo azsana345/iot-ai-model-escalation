@@ -1,0 +1,447 @@
+{
+ "note": "each condition evaluated separately; 'unseen prompts' keeps only prompts that are in the main test partition or not in the main set (prompts seen in training or validation are excluded for trained models)",
+ "conditions": {
+  "reference_main_test": {
+   "n": 12000,
+   "n_unseen_prompts": 12000,
+   "prompt_partition": {
+    "test": 12
+   },
+   "E1_frozen_gradient_boosting_recall": {
+    "n": 12000,
+    "k": 939,
+    "rate": 0.07825,
+    "ci95": [
+     0.04607708333333333,
+     0.12067083333333331
+    ]
+   },
+   "E4_B_combined_gradient_boosting_recall": {
+    "per_seed": [
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     }
+    ],
+    "mean_all": 1.0,
+    "mean_unseen_prompts": 1.0
+   },
+   "E2_identification_accuracy_unseen_prompts_known_models": {
+    "per_seed": [
+     0.43025,
+     0.42441666666666666,
+     0.41941666666666666,
+     0.41133333333333333,
+     0.4255833333333333
+    ],
+    "mean": 0.4222,
+    "n": 12000
+   },
+   "feature_medians": {
+    "log_duration": 2.761421535,
+    "log_ttfr": 0.0081863998,
+    "log_tail": 2.76092569,
+    "req_packets": 2.0,
+    "resp_packets": 257.0,
+    "log_req_bytes": 5.84354442,
+    "log_resp_bytes": 10.11277555,
+    "log_resp_req_ratio": 4.08760262
+   }
+  },
+  "temp03": {
+   "n": 599,
+   "n_unseen_prompts": 120,
+   "prompt_partition": {
+    "train": 36,
+    "test": 12,
+    "validation": 12
+   },
+   "E1_frozen_gradient_boosting_recall": {
+    "n": 599,
+    "k": 39,
+    "rate": 0.0651085141903172,
+    "ci95": [
+     0.045,
+     0.08848080133555926
+    ]
+   },
+   "E4_B_combined_gradient_boosting_recall": {
+    "per_seed": [
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     }
+    ],
+    "mean_all": 1.0,
+    "mean_unseen_prompts": 1.0
+   },
+   "E2_identification_accuracy_unseen_prompts_known_models": {
+    "per_seed": [
+     0.25833333333333336,
+     0.225,
+     0.25,
+     0.25833333333333336,
+     0.23333333333333334
+    ],
+    "mean": 0.24500000000000002,
+    "n": 120
+   },
+   "feature_medians": {
+    "log_duration": 3.21786588,
+    "log_ttfr": 0.0107173633,
+    "log_tail": 3.21746483,
+    "req_packets": 2.0,
+    "resp_packets": 271.0,
+    "log_req_bytes": 5.84354442,
+    "log_resp_bytes": 10.1585173,
+    "log_resp_req_ratio": 4.10776886
+   }
+  },
+  "temp05": {
+   "n": 600,
+   "n_unseen_prompts": 120,
+   "prompt_partition": {
+    "train": 36,
+    "test": 12,
+    "validation": 12
+   },
+   "E1_frozen_gradient_boosting_recall": {
+    "n": 600,
+    "k": 49,
+    "rate": 0.08166666666666667,
+    "ci95": [
+     0.06,
+     0.105
+    ]
+   },
+   "E4_B_combined_gradient_boosting_recall": {
+    "per_seed": [
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     }
+    ],
+    "mean_all": 1.0,
+    "mean_unseen_prompts": 1.0
+   },
+   "E2_identification_accuracy_unseen_prompts_known_models": {
+    "per_seed": [
+     0.375,
+     0.39166666666666666,
+     0.35833333333333334,
+     0.38333333333333336,
+     0.4
+    ],
+    "mean": 0.38166666666666665,
+    "n": 120
+   },
+   "feature_medians": {
+    "log_duration": 2.90133054,
+    "log_ttfr": 0.008380287100000001,
+    "log_tail": 2.90090039,
+    "req_packets": 2.0,
+    "resp_packets": 285.5,
+    "log_req_bytes": 5.8449916,
+    "log_resp_bytes": 10.22166815,
+    "log_resp_req_ratio": 4.211481
+   }
+  },
+  "temp07": {
+   "n": 600,
+   "n_unseen_prompts": 120,
+   "prompt_partition": {
+    "train": 36,
+    "test": 12,
+    "validation": 12
+   },
+   "E1_frozen_gradient_boosting_recall": {
+    "n": 600,
+    "k": 43,
+    "rate": 0.07166666666666667,
+    "ci95": [
+     0.051666666666666666,
+     0.095
+    ]
+   },
+   "E4_B_combined_gradient_boosting_recall": {
+    "per_seed": [
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     }
+    ],
+    "mean_all": 1.0,
+    "mean_unseen_prompts": 1.0
+   },
+   "E2_identification_accuracy_unseen_prompts_known_models": {
+    "per_seed": [
+     0.24166666666666667,
+     0.25833333333333336,
+     0.26666666666666666,
+     0.225,
+     0.25833333333333336
+    ],
+    "mean": 0.25,
+    "n": 120
+   },
+   "feature_medians": {
+    "log_duration": 3.077431205,
+    "log_ttfr": 0.0101503109,
+    "log_tail": 3.076803865,
+    "req_packets": 2.0,
+    "resp_packets": 265.5,
+    "log_req_bytes": 5.8449916,
+    "log_resp_bytes": 10.14653175,
+    "log_resp_req_ratio": 4.16998783
+   }
+  },
+  "delay": {
+   "n": 1000,
+   "n_unseen_prompts": 200,
+   "prompt_partition": {
+    "train": 6,
+    "test": 2,
+    "validation": 2
+   },
+   "E1_frozen_gradient_boosting_recall": {
+    "n": 1000,
+    "k": 32,
+    "rate": 0.032,
+    "ci95": [
+     0.0,
+     0.084
+    ]
+   },
+   "E4_B_combined_gradient_boosting_recall": {
+    "per_seed": [
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     }
+    ],
+    "mean_all": 1.0,
+    "mean_unseen_prompts": 1.0
+   },
+   "E2_identification_accuracy_unseen_prompts_known_models": {
+    "per_seed": [
+     0.605,
+     0.525,
+     0.545,
+     0.565,
+     0.51
+    ],
+    "mean": 0.55,
+    "n": 200
+   },
+   "feature_medians": {
+    "log_duration": 3.198482415,
+    "log_ttfr": 0.413514292,
+    "log_tail": 3.17509784,
+    "req_packets": 2.0,
+    "resp_packets": 213.5,
+    "log_req_bytes": 6.189289765,
+    "log_resp_bytes": 10.435761450000001,
+    "log_resp_req_ratio": 4.266657205
+   }
+  },
+  "crafted": {
+   "n": 999,
+   "n_unseen_prompts": 200,
+   "prompt_partition": {
+    "train": 6,
+    "test": 2,
+    "validation": 2
+   },
+   "E1_frozen_gradient_boosting_recall": {
+    "n": 999,
+    "k": 40,
+    "rate": 0.04004004004004004,
+    "ci95": [
+     0.013975325325325328,
+     0.07114228456913828
+    ]
+   },
+   "E4_B_combined_gradient_boosting_recall": {
+    "per_seed": [
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     }
+    ],
+    "mean_all": 1.0,
+    "mean_unseen_prompts": 1.0
+   },
+   "E2_identification_accuracy_unseen_prompts_known_models": {
+    "per_seed": [
+     0.24,
+     0.255,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "mean": 0.24900000000000003,
+    "n": 200
+   },
+   "feature_medians": {
+    "log_duration": 3.92171669,
+    "log_ttfr": 0.0100582458,
+    "log_tail": 3.92156949,
+    "req_packets": 2.0,
+    "resp_packets": 368.0,
+    "log_req_bytes": 6.30261898,
+    "log_resp_bytes": 10.4713266,
+    "log_resp_req_ratio": 4.24515993
+   }
+  },
+  "scalability_new_models": {
+   "n": 1000,
+   "n_unseen_prompts": 200,
+   "prompt_partition": {
+    "train": 6,
+    "test": 2,
+    "validation": 2
+   },
+   "E1_frozen_gradient_boosting_recall": {
+    "n": 1000,
+    "k": 111,
+    "rate": 0.111,
+    "ci95": [
+     0.101,
+     0.122
+    ]
+   },
+   "E4_B_combined_gradient_boosting_recall": {
+    "per_seed": [
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     },
+     {
+      "all": 1.0,
+      "unseen_prompts": 1.0
+     }
+    ],
+    "mean_all": 1.0,
+    "mean_unseen_prompts": 1.0
+   },
+   "feature_medians": {
+    "log_duration": 3.133321005,
+    "log_ttfr": 0.0087848004,
+    "log_tail": 3.1327528,
+    "req_packets": 2.0,
+    "resp_packets": 213.0,
+    "log_req_bytes": 5.80211838,
+    "log_resp_bytes": 9.915144345,
+    "log_resp_req_ratio": 4.09336293
+   }
+  }
+ }
+}

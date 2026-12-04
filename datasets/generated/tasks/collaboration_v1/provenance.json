@@ -1,0 +1,15 @@
+{
+  "config": "configs/experiments/collaboration_v1.yaml",
+  "config_sha256": "8b54b0a0f7cde2cf5494e4cb7763ad9bcb8bdffe7608e0142ab02dbe9370d6c1",
+  "seed": 20261111,
+  "topology_sha256": "bdf0df4e3a08bd4755a0ede34ae75c6867652803111be27109e47108cac3cb25",
+  "labeling_method": "rule-by-construction-v1",
+  "n_tasks": 120,
+  "by_complexity": {
+    "moderate": 40,
+    "simple": 40,
+    "complex": 40
+  },
+  "tasks_sha256": "b3c37431ea068e72712bdfa0d7b9c233100d275bcb151cd30a79fa51faa766bd",
+  "gold_sha256": "66b9d938614fcf9388087e2e0ebcfd4d2ae1b8857fa01fa0b2fa19643981a08e"
+}

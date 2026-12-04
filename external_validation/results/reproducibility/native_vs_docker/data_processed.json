@@ -1,0 +1,15 @@
+{
+ "a": "<extension root>/datasets/external/AI-Traffic-Analysis/processed",
+ "b": "<extension root>/results_docker/run1/data/processed",
+ "files": 5,
+ "values": 3817112,
+ "differences": [],
+ "only_in_a": [],
+ "only_in_b": [],
+ "identical_within_tolerance": true,
+ "tolerance": {
+  "relative": 1e-09,
+  "absolute": 1e-12
+ },
+ "differences_listed": []
+}

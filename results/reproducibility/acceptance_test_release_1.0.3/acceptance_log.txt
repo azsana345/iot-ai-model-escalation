@@ -1,0 +1,194 @@
+985M	~/final_v5/IOT project for Reproducing-Sana Azizi
+2368 files listed, 1026 MB
+zip entries 2371 mismatches 0 MB 308.4
+d715144d7c8b89e9c19317a32ed5b0e3f58e7d6f3cbb75ec2244af3cb9891e69  ~/final_v5/IOT project for Reproducing-Sana Azizi.zip
+
+######## checksums (04:06:45)
+2368 files checked, 0 problems: all files match
+
+######## check (04:06:45)
+system   Linux x86_64 (WSL2)
+curl     yes
+tar      yes
+python3  yes
+docker   yes
+python   not set up yet (bash scripts/reproduce.sh setup)
+docker   29.7.2 on linux/x86_64, 7941 MB for containers
+disk     928 GB free here
+needs    4 GB memory and 3 GB disk without Docker; pilot, full and full-dataset need Docker with 8 GB memory and 30 GB disk
+
+######## setup (04:06:46)
+[setup] environment ready: Python 3.12.16
+
+######## environment (04:06:47)
+~/accept6/IOT project for Reproducing-Sana Azizi/reproduced/environment/20261127T040647Z.json
+{"blas": {"library": "OpenBLAS", "source": "runtime inspection (threadpoolctl, libraries loaded in this process)", "threads": [10, 10]}, "numpy_build": {"blas": {"name": "scipy-openblas", "version": "0.3.34.106.0"}, "lapack": {"name": "scipy-openblas", "version": "0.3.34.106.0"}}} detected read False
+
+######## smoke (04:06:50)
+923 files checked, 0 problems: all files match
+all pass: True
+164 files checked, 0 problems: all files match
+470 files checked, 0 problems: all files match
+404 files checked, 0 problems: all files match
+319 passed, 23 skipped in 26.54s
+
+######## analysis (04:07:25)
+101543 values compared, 0 metric differences; 0 final predictions changed of 646595; 0 score differences; result same (complete; everything the same within the tolerance)
+report: ~/accept6/IOT project for Reproducing-Sana Azizi/reproduced/analysis/20261127T040725Z/comparison_vs_results_official.md
+comparison with results/official: complete, the same within the tolerance
+exit status: 0
+
+######## analysis-again (04:14:05)
+report: ~/accept6/IOT project for Reproducing-Sana Azizi/reproduced/analysis/20261127T041405Z/comparison_vs_results_official.md
+comparison with results/official: complete, the same within the tolerance
+exit status: 0
+
+######## compare-same (expect 0) (04:20:45)
+report: ~/accept6/IOT project for Reproducing-Sana Azizi/reproduced/analysis/20261127T041405Z/comparison_vs_first_analysis.md
+comparison of reproduced/analysis/20261127T041405Z with reproduced/analysis/20261127T040725Z: complete, the same within the tolerance
+exit status: 0
+
+######## compare-different (expect 3) (04:20:48)
+report: ~/accept6/IOT project for Reproducing-Sana Azizi/reproduced/exit_check/different/comparison_vs_results_official.md
+comparison of results/cross_platform/macbook_release_1.0.2/reproduced/analysis/20261127T031640Z with results/official: complete and valid; some values or predictions differ from the reference (listed in the report).
+  This is a result, not an error: different machines and numerical libraries can change the last digits.
+exit status: 3
+
+######## compare-different with IOTESC_REQUIRE_SAME (expect 3 and message) (04:20:56)
+  This is a result, not an error: different machines and numerical libraries can change the last digits.
+IOTESC_REQUIRE_SAME=1: differences are treated as a failure here
+
+######## compare-invalid (expect 4) (04:21:03)
+  FAILED: detection_predictions.csv.gz missing
+49800 values compared, 0 metric differences; 0 final predictions changed of 119275; 0 score differences; result FAILED (invalid or incomplete; required files or records are missing, unreadable or duplicated)
+report: ~/accept6/IOT project for Reproducing-Sana Azizi/reproduced/exit_check/incomplete/comparison_vs_results_official.md
+COMPARISON INVALID OR INCOMPLETE (of reproduced/exit_check/incomplete with results/official): required files or records are missing, unreadable or duplicated; see the report
+exit status: 4
+
+######## compare-could-not-start (expect 2) (04:21:04)
+reproduced folder not found: ~/accept6/IOT project for Reproducing-Sana Azizi/reproduced/analysis/LATEST
+COMPARISON COULD NOT START (of reproduced/analysis/LATEST with results/official): wrong arguments, a missing folder or a protected output folder (message above)
+exit status: 2
+
+######## compare into the reference refused (expect 2) (04:21:04)
+COMPARISON COULD NOT START (of reproduced/analysis/20261127T040725Z with results/official): wrong arguments, a missing folder or a protected output folder (message above)
+exit status: 2
+
+######## evidence (04:21:05)
+all pass: True (dataset untouched: 963 entries, no links)
+exit status: 0
+
+######## supplementary (04:21:24)
+report: ~/accept6/IOT project for Reproducing-Sana Azizi/reproduced/supplementary/20261127T042124Z/comparison_vs_results_supplementary.md
+comparison with results/supplementary: complete, the same within the tolerance
+exit status: 0
+
+######## repro-comparison (04:22:05)
+report: ~/accept6/IOT project for Reproducing-Sana Azizi/reproduced/repro-comparison/20261127T042205Z/comparison_vs_results_official_reproducibility.md
+comparison with results/official/metrics/reproducibility.json: complete, the same within the tolerance
+exit status: 0
+
+######## cross-platform (04:26:11)
+report: ~/accept6/IOT project for Reproducing-Sana Azizi/reproduced/cross-platform/20261127T042611Z/r102_mac_repro_comparison_vs_dell_reference/comparison_vs_r102_mac_repro_comparison_vs_dell_reference_reproducibility.md
+summary: ~/accept6/IOT project for Reproducing-Sana Azizi/reproduced/cross-platform/20261127T042611Z/SUMMARY.md
+exit status: 0
+| r102_mac_native_vs_dell_reference | cross-platform | 101,543 | 1,594 | 646,595 | 50 | 51,504 | DIFFERENT |
+| r102_mac_docker_arm64_vs_dell_reference | cross-platform | 101,543 | 775 | 646,595 | 1 | 51,063 | DIFFERENT |
+| r102_mac_docker_arm64_vs_mac_native | cross-platform | 101,543 | 819 | 646,595 | 49 | 441 | DIFFERENT |
+| r102_mac_native_repeat_vs_mac_native | repeatability | 101,543 | 0 | 646,595 | 0 | 0 | same |
+| r102_mac_docker_arm64_repeat_vs_mac_docker_arm64 | repeatability | 101,543 | 0 | 646,595 | 0 | 0 | same |
+| r102_mac_supplementary_vs_dell_reference | supplementary | 271 | 3 | 0 | 0 | 0 | DIFFERENT |
+| r102_mac_repro_comparison_vs_dell_reference | repeat-run recalculation | 369 | 0 | 0 | 0 | 0 | same |
+Release 1.0.2 on the MacBook: the arm64 analysis container has 51.38% fewer metric differences and 98.0% fewer changed final predictions than native macOS, both against the Dell reference.
+Repeatability (same environment twice): every repeat is the same.
+
+######## docker-build (04:27:15)
+image iotesc-analysis:1.0-amd64 sha256:527b4feec6754e93eb8c8ce5dd4f64059982d63bf175042b9a70c4db92c0fa21
+exit status: 0
+
+######## docker-verify (04:27:48)
+Python 3.12.16
+uv 0.13.7 (x86_64-unknown-linux-musl)
+PASS python 3.12.16 3.12.16
+PASS installed as a normal package /app/.venv/lib/python3.12/site-packages/iotesc/__init__.py
+PASS project folder found /app
+PASS default config found without --config 
+PASS BLAS/LAPACK seen at runtime detected
+PASS OpenMP seen at runtime 1 library
+PASS one thread for every BLAS and OpenMP library [["openblas", 1], ["openblas", 1], ["openmp", 1]]
+PASS thread settings of the image {"OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1", "VECLIB_MAXIMUM_THREADS": null, "NUMEXPR_NUM_THREADS": "1", "BLIS_NUM_THREADS": "1", "LOKY_MAX_CPU_COUNT": "1", "PYTHONHASHSEED": "0"}
+PASS build configuration read OpenBLAS
+PASS locked package versions {"numpy": "2.5.4", "scipy": "1.18.1", "scikit-learn": "1.9.1", "pandas": "3.1.1", "joblib": "1.6.0", "threadpoolctl": "3.8.0", "matplotlib": "3.11.2", "pyyaml": "6.0.3"}
+PASS dataset read-only 
+PASS dataset checksums 923 files checked, 0 problems: all files match
+all pass: True
+exit status: 0
+
+######## docker-analysis (04:27:59)
+report: /output/comparison_vs_official.md
+comparison of reproduced/docker-analysis/20261127T042800Z with results/official: complete, the same within the tolerance
+done: reproduced/docker-analysis/20261127T042800Z
+exit status: 0
+
+######## docker-repeat (04:34:19)
+101543 values compared, 0 metric differences; 0 final predictions changed of 646595; 0 score differences; result same (complete; everything the same within the tolerance)
+report: /output/comparison_vs_run1.md
+comparison of run2 with run1 in reproduced/docker-analysis/20261127T043420Z: complete, the same within the tolerance
+done: reproduced/docker-analysis/20261127T043420Z (repeatability check passed)
+exit status: 0
+
+######## pilot (04:47:42)
+
+The pilot uses a smaller profile with another mix of scenarios, so its rates are shown but not compared.
+
+official dataset, lock files and official results unchanged
+done: reproduced/pilot/r202611270448/REPRODUCTION_REPORT.md
+exit status: 0
+
+######## stop (05:15:39)
+stopped; 0 testbed containers still running; captures and logs are kept
+
+######## final-checks (05:15:40)
+923 files checked, 0 problems: all files match
+164 files checked, 0 problems: all files match
+470 files checked, 0 problems: all files match
+404 files checked, 0 problems: all files match
+2368 files checked, 0 problems: all files match
+reproduced/analysis/20261127T040725Z/run_record.json exit 0 [('comparison_vs_results_official.json', 'same')]
+reproduced/analysis/20261127T041405Z/run_record.json exit 0 [('comparison_vs_results_official.json', 'same')]
+reproduced/docker-analysis/20261127T042800Z/run_record.json exit 0 [('comparison_vs_official.json', 'same')]
+reproduced/docker-analysis/20261127T043420Z/run1/run_record.json exit 0 [('comparison_vs_official.json', 'same')]
+reproduced/docker-analysis/20261127T043420Z/run2/run_record.json exit 0 [('comparison_vs_official.json', 'same')]
+reproduced/evidence/20261127T042105Z/run_record.json exit 0 []
+reproduced/pilot/r202611270448/run_record.json exit 0 []
+reproduced/repro-comparison/20261127T042205Z/run_record.json exit 0 [('comparison_vs_results_official_reproducibility.json', 'same')]
+reproduced/supplementary/20261127T042124Z/run_record.json exit 0 [('comparison_vs_results_supplementary.json', 'same')]
+reproduced
+reproduced/analysis
+reproduced/analysis/20261127T040725Z
+reproduced/analysis/20261127T041405Z
+reproduced/analysis/LATEST
+reproduced/cross-platform
+reproduced/cross-platform/20261127T042611Z
+reproduced/docker-analysis
+reproduced/docker-analysis/20261127T042800Z
+reproduced/docker-analysis/20261127T043420Z
+reproduced/environment
+reproduced/environment/20261127T040647Z.json
+reproduced/evidence
+reproduced/evidence/20261127T042105Z
+reproduced/evidence/LATEST
+reproduced/exit_check
+reproduced/exit_check/different
+reproduced/exit_check/incomplete
+reproduced/exit_check/require_same
+reproduced/pilot
+reproduced/pilot/r202611270448
+reproduced/repro-comparison
+reproduced/repro-comparison/20261127T042205Z
+reproduced/repro-comparison/LATEST
+reproduced/supplementary
+reproduced/supplementary/20261127T042124Z
+reproduced/supplementary/LATEST
+
+######## done (05:15:43)

@@ -1,0 +1,15 @@
+# Testbed profile of the official dataset, HTTP environment.
+protocol: http
+external_endpoints: configs/scenarios/external_endpoints_official.yaml
+benign_services: configs/scenarios/benign_services_official.yaml
+stream_unauthorized: true
+model_volumes: [models_extra, models_heldout]
+extra_backends:                 # models behind the relays, on their own network
+  ext-backend: {volume: models_extra, ip: 20, mem: 1g}
+  ext-heldout: {volume: models_heldout, ip: 21, mem: 1600m}
+pcap_volume: "${PCAP_VOLUME:-iotesc-pcaps}"
+live:
+  policy: "${LIVE_POLICY:-configs/policy/policy_v1_0.yaml}"
+  config: configs/live/live_official.yaml
+  detector: "${LIVE_DETECTOR:-configs/live/detector_v2_gb.json}"
+healthcheck_interval: 120s

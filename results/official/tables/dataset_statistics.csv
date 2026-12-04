@@ -1,0 +1,31 @@
+dataset_version,split,statistic,value
+1.0,all runs,independent_run_sets,5
+1.0,all runs,runs,15
+1.0,all runs,events,5015
+1.0,all runs,requests,3230
+1.0,all runs,legitimate_requests,1560
+1.0,all runs,unauthorized_requests,1670
+1.0,all runs,local_processing_events,430
+1.0,all runs,unauthorized_events_without_request,1355
+1.0,all runs,devices,24
+1.0,all runs,agents,8
+1.0,all runs,model_families,"[""granite4"", ""llama"", ""qwen2.5"", ""smollm2""]"
+1.0,all runs,endpoint_families,"[""async_job"", ""classify"", ""ollama"", ""ollama_api"", ""ollama_stream"", ""openai_chat"", ""openai_chat_stream"", ""openai_completions""]"
+1.0,all runs,serving_implementations,"[""llama.cpp server"", ""ollama behind observer"", ""ollama server"", ""uvicorn relay""]"
+1.0,all runs,completed_inferences,7466
+1.0,all runs,network_exchanges,149693
+1.0,all runs,network_flows,32077
+1.0,all runs,packets,1369167
+1.0,all runs,capture_files,277
+1.0,all runs,capture_bytes,147732340
+1.0,all runs,evidence_records,184032
+1.0,all runs,events_by_scenario,"{""B0"": 1260, ""T3"": 820, ""T2"": 530, ""B1"": 380, ""T1"": 340, ""B2"": 300, ""T4"": 250, ""T6"": 250, ""T8"": 235, ""T7"": 230, ""T5"": 220, ""T9"": 200}"
+1.0,all runs,events_by_variant,"{""b0_standard"": 1000, ""t3_direct_unknown"": 700, ""b1_local"": 380, ""t2_unknown_bypass"": 220, ""t2_controller_misses"": 170, ""t1_direct"": 125, ""b0_confidential_cleared"": 120, ""t8_padding"": 120, ""t8_chunked_timing"": 115, ""t1_gateway_declared"": 80, ""t2_controller_detects"": 80, ""t5_preplay"": 80, ""b0_after_preplay"": 80, ""t1_direct_protected"": 75, ""t9_host_spoof_direct"": 75, ""t9_host_spoof_unknown"": 75, ""t7_direct_unauthorized"": 70, ""t7_misdeclared_approved"": 60, ""t2_controller_unavailable"": 60, ""t3_lookalike_gateway"": 60, ""t6_cherry_pick"": 60, ""b0_controller_false_positive"": 60, ""b2_attestation_conflict"": 60, ""t1_gateway_unsigned"": 60, ""t3_unknown_gateway"": 60, ""t4_model_mismatch"": 50, ""t6_other_request"": 50, ""b2_controller_unavailable"": 50, ""t5_replay_immediate"": 50, ""t4_identity_claim"": 50, ""t7_declared_unauthorized"": 50, ""t6_other_endpoint"": 50, ""t9_injected_redirect"": 50, ""t6_other_agent"": 50, ""t4_false_report"": 50, ""t4_unbound_device"": 50, ""t5_replay_modified_id"": 50, ""b2_controller_unknown"": 50, ""t7_misdeclared_unauthorized"": 50, ""b2_attestation_omitted"": 50, ""t4_task_substitution"": 50, ""b2_unsigned"": 50, ""t5_replay_stale"": 40, ""b2_attestation_stale"": 40, ""t6_expired"": 40}"
+1.0,all runs,events_by_environment,"{""http"": 2345, ""https"": 2345, ""egress_filtered_http"": 325}"
+1.0,all runs,events_by_run,"{""off-dev1-http"": 469, ""off-dev1-https"": 469, ""off-dev2-http"": 469, ""off-dev2-https"": 469, ""off-final1-http"": 469, ""off-final1-https"": 469, ""off-final2-http"": 469, ""off-final2-https"": 469, ""off-final3b-http"": 469, ""off-final3b-https"": 469, ""off-dev1-egress"": 65, ""off-dev2-egress"": 65, ""off-final1-egress"": 65, ""off-final2-egress"": 65, ""off-final3b-egress"": 65}"
+1.0,all runs,events_by_split,"{""test"": 3009, ""train"": 1003, ""validation"": 1003}"
+1.0,all runs,requests_by_decision,"{""ALLOWED"": 1161, ""UNRESOLVED"": 1159, ""DISALLOWED"": 910}"
+1.0,all runs,events_by_outcome,"{""local_only"": 2116, ""unauthorized_only"": 1501, ""approved_only"": 1072, ""no_inference"": 237, ""approved_and_unauthorized"": 89}"
+1.0,all runs,requests_by_truth_and_decision,"{""AUTHORIZED|ALLOWED"": 922, ""AUTHORIZED|DISALLOWED"": 60, ""AUTHORIZED|UNRESOLVED"": 578, ""UNAUTHORIZED|ALLOWED"": 239, ""UNAUTHORIZED|DISALLOWED"": 850, ""UNAUTHORIZED|UNRESOLVED"": 581}"
+1.0,all runs,ml_rows,"{""authorization_features"": 3230, ""endpoint_identification"": 17025, ""escalation_detection"": 17025, ""forensic_analysis"": 5015}"
+1.0,all runs,ai_exchanges,1994

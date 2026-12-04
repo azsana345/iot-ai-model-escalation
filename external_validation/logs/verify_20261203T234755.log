@@ -1,0 +1,47 @@
+{
+ "checked_at": "2026-12-03T23:47:55-0500",
+ "project_checksums_2001": {
+  "lines": 2001,
+  "all_ok": true
+ },
+ "dataset_checksums_914": {
+  "lines": 914,
+  "all_ok": true
+ },
+ "baseline_all_files_vs_snapshot": {
+  "files_before": 2004,
+  "files_now": 2004,
+  "identical": true,
+  "changed_or_missing": [],
+  "added_after_snapshot": [],
+  "n_added": 0
+ },
+ "baseline_read_only": true,
+ "other_copies": {
+  "submission_zip": {
+   "exists": true,
+   "sha256_expected": "ce8d08a9ca86c1c73bc5321880c8d83def0583f8255bf71b37ef875d3b8a5487",
+   "sha256_unchanged": true
+  },
+  "tested_reproduction_zip": {
+   "exists": true,
+   "sha256_expected": "f2ecff0881c45f8f9555708ce08d14991ab8942da9285eb44734839acd4ef5cd",
+   "sha256_unchanged": true
+  }
+ },
+ "folders_modified_since_extension_start": {
+  "development_repository": {
+   "files": 0,
+   "examples": []
+  },
+  "complete_master_research_project": {
+   "files": 0,
+   "examples": []
+  },
+  "final_submission_folder": {
+   "files": 0,
+   "examples": []
+  }
+ },
+ "all_preserved": true
+}

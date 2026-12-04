@@ -1,0 +1,24 @@
+# Global runtime configuration (versioned). Every experiment records the hash of this file.
+config_version: "0.1.0"
+master_seed: 20261111
+
+models:
+  runtime: ollama
+  ollama_image: "ollama/ollama"     # exact tag + digest pinned in docker/ once pulled (Phase 1)
+  slm: "qwen2.5:0.5b"               # Apache-2.0
+  llm: "qwen2.5:3b"                 # Qwen Research License: publish outputs only, never weights
+  unauthorized: "qwen2.5:0.5b"      # served by a separate, distinctly-identified endpoint
+  inference:
+    temperature: 0.0                # deterministic decoding for reproducibility
+    seed: 20261111
+    num_ctx: 2048
+    max_tokens: 256
+
+resources:
+  wsl_memory_gb: 8
+  wsl_swap_gb: 4
+  max_parallel_inference: 1         # sequential LLM calls on a 16 GB CPU-only laptop
+
+clock:
+  freshness_window_s: 30            # evidence older than this at decision time is stale
+  replay_cache_ttl_s: 600

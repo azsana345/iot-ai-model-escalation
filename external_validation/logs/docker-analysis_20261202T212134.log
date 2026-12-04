@@ -1,0 +1,6 @@
+{"run": "run1", "exit": 0, "seconds": 1908, "image_id": "sha256:c2bc5efe3b7abf7fb1e29bd1c2f230fcdc986eefc42a2a7f0f3de3d69c77e08b"}
+[experiments] e6 done in 246 s
+[experiments] e7 done in 168 s
+[experiments] e8 done in 6 s
+[experiments] all requested experiments done in 1569 s
+[figures] written to /output/results/figures

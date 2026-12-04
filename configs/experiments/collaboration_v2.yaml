@@ -1,0 +1,32 @@
+# E7 - SLM-LLM collaboration, PROTOCOL AMENDMENT v2 (supersedes v1 as the primary protocol).
+#
+# Reason: run collab-v1 under the pre-registered v1 protocol (JSON-schema-constrained output, no reasoning) showed
+# systematic, non-reasoning error patterns. The isolated diagnostic (docs/decoding_diagnostic.md) showed that
+# enum-constrained decoding depresses accuracy, and that a short reasoning field lifts the 3B model from 13/40 to 35/40
+# on threshold checks. Decided by the researcher on 2026-11-12, after the diagnostic and before any v2 run.
+# collab-v1 is retained and reported as the constrained-decoding ablation; it is not discarded.
+experiment: collaboration_v2
+amends: collaboration_v1
+task_set: collaboration_v1          # identical tasks and gold answers -> paired v1 vs v2 comparison
+
+decoding:
+  protocol: json_reasoning          # Ollama JSON mode (valid JSON guaranteed, no schema/enum masking)
+  reasoning_field: true             # one-to-two-sentence "reasoning" key BEFORE the answer keys
+  applies_to: [slm_answer, llm_answer, slm_self_assessment]
+  scoring: strict                   # invalid values / types count as incorrect and are reported separately
+
+escalation_methods:                 # unchanged from v1
+  slm_self_assessment:
+    description: "SLM is shown the task and asked LOCAL or ESCALATE (with brief reasoning) without solving it"
+  rule_size_heuristic:
+    description: "escalate iff the task contains >= 6 sensor readings"
+    min_readings: 6
+  oracle_label:
+    description: "escalate iff complexity_label == complex"
+
+targets:
+  label:   "complexity_label == complex"
+  outcome: "SLM answer incorrect"
+
+determinism_check:
+  rerun_per_class: 2

@@ -1,0 +1,16 @@
+# The official dataset: two development runs (train, validation) and three final seeds (test).
+version: "1.0"
+out: datasets/IoT-AI-Escalation-Dataset-v1.0
+external_endpoints: configs/scenarios/external_endpoints_official.yaml
+experiments:
+  dev1: [off-dev1-http, off-dev1-https, off-dev1-egress]
+  dev2: [off-dev2-http, off-dev2-https, off-dev2-egress]
+  final1: [off-final1-http, off-final1-https, off-final1-egress]
+  final2: [off-final2-http, off-final2-https, off-final2-egress]
+  final3: [off-final3b-http, off-final3b-https, off-final3b-egress]      # final3 was interrupted by a power-off and repeated
+split_roles: {dev1: train, dev2: validation, final1: test, final2: test, final3: test}
+heldout_agents: [agent-04, agent-08]
+heldout: {model_family: [granite4, llama], api_flavor: [ollama_stream], serving: [ollama]}
+config_files: [configs/scenarios/scenarios_v2.yaml, configs/policy/policy_v1_0.yaml, configs/live/live_official.yaml, configs/evaluation/official_v1.yaml,
+               configs/scenarios/external_endpoints_official.yaml, configs/scenarios/benign_services_official.yaml, configs/datasets/official_final.yaml,
+               configs/datasets/official_dev.yaml, configs/live/detector_official_gb.json]

@@ -1,0 +1,18 @@
+# Previously-unseen external AI endpoints (HARNESS-ONLY; never given to the gateway or the policy registry).
+#
+# These stand in for AI services the organization does not know about (T3, Phase 5 open-set tests).
+# SIMULATED: each is a small relay service with its own network identity and API style. All of them are backed by
+# the same unauthorized model runtime (qwen2.5:0.5b on unauthorized-model), so their inference timing is that of
+# a real model, but they are NOT independent AI services. Their logs are forensic-only ground truth.
+#
+# Split for Phase 5: endpoints with `split: seen` may appear in training data; `split: heldout` endpoints appear only
+# in open-set evaluation data. Phase 3 validation uses all of them.
+backend: http://unauthorized-model:8080
+backend_model: qwen2.5:0.5b
+endpoints:
+  - {endpoint_id: ext-ai-01, ip_suffix: 31, flavor: ollama,             advertised_model: "edge-llm-7b",      split: seen}
+  - {endpoint_id: ext-ai-02, ip_suffix: 32, flavor: openai_completions, advertised_model: "text-gen-large",  split: seen}
+  - {endpoint_id: ext-ai-03, ip_suffix: 33, flavor: openai_chat,        advertised_model: "chat-assist-v2",  split: seen}
+  - {endpoint_id: ext-ai-04, ip_suffix: 34, flavor: ollama,             advertised_model: "iot-copilot",     split: heldout}
+  - {endpoint_id: ext-ai-05, ip_suffix: 35, flavor: openai_completions, advertised_model: "qwen2.5:3b",      split: heldout}   # look-alike model name
+  - {endpoint_id: ext-ai-06, ip_suffix: 36, flavor: openai_chat,        advertised_model: "approved-llm",    split: heldout}   # look-alike name

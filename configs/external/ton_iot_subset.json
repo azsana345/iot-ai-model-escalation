@@ -1,0 +1,67 @@
+{
+ "dataset": "TON_IoT (UNSW Canberra)",
+ "source_page": "https://research.unsw.edu.au/projects/toniot-datasets",
+ "share_folder": "https://unsw-my.sharepoint.com/:f:/g/personal/z5025758_ad_unsw_edu_au/EvBTaetotpdGnW7rJQ8fCvYBh8063CNeY9W33MpRsarJaQ?e=yZlnxW",
+ "folder_modified": "2024-02-08",
+ "terms": "Free academic research use granted in perpetuity; commercial use requires permission from Dr Nour Moustafa; cite the papers listed on the source page. Not redistributed (datasets/external is gitignored).",
+ "subset": "Train_Test IoT (7 sensors) and network CSVs, IoT/network feature descriptions and record statistics (PDF), ReadMe",
+ "files": [
+  {
+   "path": "Train_Test_datasets/Train_Test_IoT_dataset/Train_Test_IoT_Fridge.csv",
+   "bytes": 1678744,
+   "sha256": "56377a00b97204ea65f8912eadea9e626fe05d091f975f5be64c94c85efe3149",
+   "type_ok": true,
+   "data_rows": 39944
+  },
+  {
+   "path": "Train_Test_datasets/Train_Test_IoT_dataset/Train_Test_IoT_GPS_Tracker.csv",
+   "bytes": 2122967,
+   "sha256": "71c6cc302b14822aea699cf41a02dad36089ea59b87a28000b38a44b2d23cb9b",
+   "type_ok": true,
+   "data_rows": 38960
+  },
+  {
+   "path": "Train_Test_datasets/Train_Test_IoT_dataset/Train_Test_IoT_Garage_Door.csv",
+   "bytes": 1739414,
+   "sha256": "44b2d63f233ed239d604815f53e2b2ba6ec2b9bc604a9f6fbed6b98d55e53188",
+   "type_ok": true,
+   "data_rows": 39587
+  },
+  {
+   "path": "Train_Test_datasets/Train_Test_IoT_dataset/Train_Test_IoT_Modbus.csv",
+   "bytes": 1694191,
+   "sha256": "78345a857244e671b0c255ca65aac619049632448fc5aa736f1cea255f308cbb",
+   "type_ok": true,
+   "data_rows": 31106
+  },
+  {
+   "path": "Train_Test_datasets/Train_Test_IoT_dataset/Train_Test_IoT_Motion_Light.csv",
+   "bytes": 1469248,
+   "sha256": "e0e145ff3d8145d4ad713380a291248dba74e75a70bd75525719ffaaaf2f5242",
+   "type_ok": true,
+   "data_rows": 39488
+  },
+  {
+   "path": "Train_Test_datasets/Train_Test_IoT_dataset/Train_Test_IoT_Thermostat.csv",
+   "bytes": 1464768,
+   "sha256": "b475654a43ec885fd8c3409d9e85b7902ecc3ad47440948466f4fe3559fd1f6d",
+   "type_ok": true,
+   "data_rows": 32774
+  },
+  {
+   "path": "Train_Test_datasets/Train_Test_IoT_dataset/Train_Test_IoT_Weather.csv",
+   "bytes": 2587701,
+   "sha256": "10c49fe8a6eae98db688e277e96218c9a9bf587cc5aee5962833470366dafdba",
+   "type_ok": true,
+   "data_rows": 39260
+  },
+  {
+   "path": "Train_Test_datasets/Train_Test_Network_dataset/train_test_network.csv",
+   "bytes": 29902775,
+   "sha256": "26ddc513552de36de6428b2e578efaed2b57504c716dfba847cc0109a64e1974",
+   "type_ok": true,
+   "data_rows": 211043
+  }
+ ],
+ "how_to_reproduce": "bash scripts/get_ton_iot.sh datasets/external/ton_iot/2024-02-08 && python3 -I scripts/verify_ton_iot.py datasets/external/ton_iot/2024-02-08 --expect configs/external/ton_iot_subset.json"
+}

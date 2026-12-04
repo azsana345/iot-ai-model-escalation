@@ -1,0 +1,54 @@
+{
+ "rows": 131612,
+ "conditions": {
+  "main": {
+   "exchanges": 120005,
+   "by_method": {
+    "GET": 60006,
+    "POST": 59999
+   }
+  },
+  "temp03": {
+   "exchanges": 1198,
+   "by_method": {
+    "GET": 599,
+    "POST": 599
+   }
+  },
+  "temp05": {
+   "exchanges": 1200,
+   "by_method": {
+    "GET": 600,
+    "POST": 600
+   }
+  },
+  "temp07": {
+   "exchanges": 1200,
+   "by_method": {
+    "GET": 600,
+    "POST": 600
+   }
+  },
+  "delay": {
+   "exchanges": 2000,
+   "by_method": {
+    "GET": 1000,
+    "POST": 1000
+   }
+  },
+  "crafted": {
+   "exchanges": 1998,
+   "by_method": {
+    "GET": 999,
+    "POST": 999
+   }
+  },
+  "scalability": {
+   "exchanges": 4011,
+   "by_method": {
+    "GET": 2009,
+    "POST": 2002
+   }
+  }
+ }
+}

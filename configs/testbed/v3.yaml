@@ -1,0 +1,9 @@
+# Testbed profile for dataset v3: live network sensor, the v0.3 policy enforced live, more AI and benign service styles.
+external_endpoints: configs/scenarios/external_endpoints_v3.yaml
+benign_services: configs/scenarios/benign_services_v3.yaml
+stream_unauthorized: true
+live:
+  policy: configs/policy/policy_v0_3_live.yaml
+  config: configs/live/live_v3.yaml
+  detector: configs/live/detector_v2_gb.json
+healthcheck_interval: 120s

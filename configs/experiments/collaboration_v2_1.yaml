@@ -1,0 +1,35 @@
+# E7 - SLM-LLM collaboration, PROTOCOL AMENDMENT v2.1 (amends v2 for the self-assessment call only).
+#
+# Reason: in collab-v2 the 0.5B model, asked for a "reasoning" field before its LOCAL/ESCALATE decision, solved the
+# task inside the reasoning instead of judging it, and returned no valid decision in 91/120 calls
+# (65 missing/invalid decision key, 26 truncated at max_tokens). That makes the v2 self-assessment unusable as a
+# routing method. Decided by the researcher on 2026-11-12, after inspecting collab-v2 and before any v2.1 run.
+#
+# v2.1: task ANSWERS keep the v2 protocol (json_reasoning; taken from run collab-v2, not re-run). The self-assessment
+# uses the v1 enum-constrained schema {"decision": LOCAL|ESCALATE}. With a single key, the alphabetical key-order
+# artifact that motivated v2 cannot occur. The self-assessment input (task text without the answer-format
+# instruction) is identical to v1, so this run also serves as a reproducibility check of the v1 self-assessment.
+# collab-v2's self-assessment is retained and reported as a negative result (format non-compliance).
+experiment: collaboration_v2_1
+amends: collaboration_v2
+task_set: collaboration_v1
+answers_run: collab-v2              # task answers (SLM + LLM) come from this run
+
+decoding:
+  protocol: json_reasoning          # answers (unchanged from v2)
+  self_assessment_protocol: schema  # enum-constrained single key
+  scoring: strict
+
+escalation_methods:
+  slm_self_assessment:
+    description: "SLM is shown the task and asked LOCAL or ESCALATE (enum-constrained) without solving it"
+    on_unparsed_decision: LOCAL     # pre-specified; count reported, ESCALATE sensitivity reported alongside
+  rule_size_heuristic:
+    description: "escalate iff the task contains >= 6 sensor readings"
+    min_readings: 6
+  oracle_label:
+    description: "escalate iff complexity_label == complex"
+
+targets:
+  label:   "complexity_label == complex"
+  outcome: "SLM answer incorrect"

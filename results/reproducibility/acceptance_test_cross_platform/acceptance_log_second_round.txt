@@ -1,0 +1,52 @@
+864M	~/final_v3/IOT project for Reproducing-Sana Azizi
+1945 files listed, 900 MB
+zip entries 1947 mismatches 0 MB 244.8
+
+######## checksums (01:04:53)
+1945 files checked, 0 problems: all files match
+
+######## setup (01:05:04)
+[setup] environment ready: Python 3.12.16
+
+######## smoke (01:05:05)
+923 files checked, 0 problems: all files match
+all pass: True
+164 files checked, 0 problems: all files match
+470 files checked, 0 problems: all files match
+299 passed, 23 skipped in 40.98s
+
+######## analysis (01:05:59)
+101543 values compared, 0 metric differences; 0 final predictions changed of 646595; 0 score differences; result same
+report: ~/accept4/IOT project for Reproducing-Sana Azizi/reproduced/analysis/20261127T010559Z/comparison_vs_results_official.md
+
+######## docker-build (01:12:04)
+image iotesc-analysis:1.0-amd64 sha256:78d59c4014ca9d5a8e4bbd08e59e0c72d487c86e962622b77e200610ad07b945
+
+######## docker-verify (01:12:10)
+all pass: True
+
+######## docker-analysis (01:12:22)
+report: /output/comparison_vs_official.md
+done: reproduced/docker-analysis/20261127T011223Z
+
+######## pilot (01:17:53)
+statistical comparison; new runs are not expected to reproduce the official numbers exactly.
+
+The pilot uses a smaller profile with another mix of scenarios, so its rates are shown but not compared.
+
+official dataset, lock files and official results unchanged
+done: reproduced/pilot/r202611270118/REPRODUCTION_REPORT.md
+
+######## stop (01:36:31)
+stopped; 0 testbed containers still running; captures and logs are kept
+
+######## final-checks (01:36:32)
+923 files checked, 0 problems: all files match
+164 files checked, 0 problems: all files match
+470 files checked, 0 problems: all files match
+1945 files checked, 0 problems: all files match
+reproduced/analysis/20261127T010559Z/run_record.json exit 0
+reproduced/docker-analysis/20261127T011223Z/run_record.json exit 0
+reproduced/pilot/r202611270118/run_record.json exit 0
+
+######## done (01:36:35)

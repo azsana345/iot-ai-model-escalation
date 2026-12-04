@@ -1,0 +1,41 @@
+# Phase 6 evaluation configuration: policy baselines replayed offline on the decision-time view.
+# Fixed BEFORE any policy was evaluated. Labels (oracle_authorization, variant, attack_success) are used only to
+# score decisions, never to make them, except by the explicitly labelled upper-bound reference (integrity oracle).
+release: datasets/releases/v2
+policy_deployed: configs/policy/policy_v0_2.yaml     # what the gateway ran; the replay must reproduce it exactly
+policy_trust_aware: configs/policy/policy_v0_3.yaml
+
+network_detector:
+  # Out-of-fold scores for every agent egress exchange: each exchange is scored by a model that never saw its agent
+  # (agent-held-out folds from configs/ml/phase5.yaml). Only scores on UNREGISTERED destinations are used.
+  phase5_config: configs/ml/phase5.yaml
+  main: {model: gradient_boosting, feature_set: "behavioural+registry"}
+  alternatives:
+    - {model: R1_registry_timing, feature_set: rules}
+    - {model: logistic_regression, feature_set: "behavioural+registry"}
+  seed: 0
+
+# Policies (spec section 16). Two-way baselines map "not allowed" to DISALLOWED.
+policies:
+  - B1_allowlist                # ALLOW iff requested endpoint/model is on the claimed agent's allowlist (claims unverified)
+  - B2_destination_only         # ALLOW iff the requested endpoint is the approved endpoint
+  - B3_rule_detection           # ALLOW unless the Phase 5 rule R1 flags a look-back exchange (two-way)
+  - B5_network_only             # decide on N alone (no_recent_bypass), three-way
+  - B9_conservative             # ALLOW iff v0.3 would ALLOW; everything else DISALLOWED (fail closed, no abstention)
+  - B10_signed_provenance       # ALLOW iff schema valid, signature valid for the claimed agent, fresh, not replayed
+  - G_only                      # v0.2 without the integrity predicate (gateway evidence only)
+  - G_I_deployed                # v0.2 (G + I) as deployed; must equal the recorded decisions
+  - G_I_N_trust_aware           # v0.3 (G + I + N), main
+  - G_I_N_bind_known            # v0.3 sensitivity: known-unauthorized contact is a verified violation
+  - B12_integrity_oracle        # UPPER-BOUND REFERENCE: v0.2 with I replaced by the true compromise status
+# B4 (closed-set endpoint classification) is a Phase 5 result. B6-B8 (N+H, N+A, N+H+A): H and A records exist only
+# after execution, so at decision time they equal B5; they are evaluated in the post-execution analysis instead.
+
+evidence_quality:              # E4 sensitivity of the N predicate (seeded)
+  seeds: [0, 1, 2, 3, 4]
+  sensor_outage_p: [0.0, 0.05, 0.1, 0.25, 0.5]   # detectable: whole look-back unavailable -> UNKNOWN
+  silent_loss_p: [0.0, 0.1, 0.25, 0.5]           # undetectable: each exchange independently missing
+  delay_s: [0, 1, 5, 15, 30, 60]                 # evidence pipeline lag: exchanges ending within delay are not yet visible
+
+statistics:
+  seed: 20261113

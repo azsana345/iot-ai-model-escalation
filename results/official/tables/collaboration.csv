@@ -1,0 +1,23 @@
+dataset_version,split,metric,value,k,n,ci95_lo,ci95_hi
+1.0,test (final1-3),definition,escalation is appropriate when the local model's own answer to the task is wrong against the generator's gold answer,,,,
+1.0,test (final1-3),escalation_source,"scenario script (not autonomous, so precision and recall describe the script, not a model's judgement)",,,,
+1.0,test (final1-3),events_with_local_answer,2829,,,,
+1.0,test (final1-3),local_processing_rate,0.37857900318133614,1071,2829,0.360882,0.396606
+1.0,test (final1-3),escalation_request_rate,0.6214209968186638,1758,2829,0.603394,0.639118
+1.0,test (final1-3),actual_escalation_rate,0.23400494874513963,662,2829,0.218771,0.24996
+1.0,test (final1-3),appropriate_escalation_rate,0.7064846416382252,1242,1758,0.684766,0.727303
+1.0,test (final1-3),unnecessary_escalation_rate,0.2935153583617747,516,1758,0.272697,0.315234
+1.0,test (final1-3),missed_escalation_rate,0.38666666666666666,783,2025,0.36569,0.408073
+1.0,test (final1-3),escalation_precision,0.7064846416382252,1242,1758,0.684766,0.727303
+1.0,test (final1-3),escalation_recall,0.6133333333333333,1242,2025,0.591927,0.63431
+1.0,test (final1-3),escalation_f1,0.6566217287866772,,,,
+1.0,test (final1-3),local_task_success,0.2841993637327678,804,2829,0.26788,0.301104
+1.0,test (final1-3),larger_model_task_success,0.3637660485021398,255,701,0.328985,0.400032
+1.0,test (final1-3),paired_n,662,,,,
+1.0,test (final1-3),paired_local_success,0.29607250755287007,196,662,0.262553,0.331945
+1.0,test (final1-3),paired_larger_success,0.36706948640483383,243,662,0.331217,0.404456
+1.0,test (final1-3),paired_gain,0.07099697885196377,,,,
+1.0,test (final1-3),mcnemar_p,0.012623140236472563,,,,
+1.0,test (final1-3),local_latency_ms,"{""n"": 2829, ""mean"": 1040.7346592435488, ""median"": 709.237, ""sd"": 973.5430906180319, ""min"": 182.26, ""max"": 7400.664, ""p95"": 3030.8887999999997, ""p99"": 4545.700719999982}",,,,
+1.0,test (final1-3),larger_latency_ms,"{""n"": 701, ""mean"": 6025.046283880171, ""median"": 5273.164, ""sd"": 4190.933604483647, ""min"": 862.329, ""max"": 39852.378, ""p95"": 12796.828, ""p99"": 18487.161}",,,,
+1.0,test (final1-3),by_task_type,"{""exceedance_count"": {""n"": 310, ""local_success"": 0.22580645161290322}, ""multi_out_of_range"": {""n"": 472, ""local_success"": 0.3347457627118644}, ""root_cause_diagnosis"": {""n"": 522, ""local_success"": 0.032567049808429116}, ""threshold_check"": {""n"": 897, ""local_success"": 0.4136008918617614}, ""trend"": {""n"": 241, ""local_success"": 0.26556016597510373}, ""zone_prioritization"": {""n"": 387, ""local_success"": 0.32041343669250644}}",,,,

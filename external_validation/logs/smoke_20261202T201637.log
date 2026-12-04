@@ -1,0 +1,37 @@
+[extract] main: cached (exchanges_main_smoke600.csv.gz)
+[extract] temp03: cached (exchanges_temp03_smoke600.csv.gz)
+[extract] temp05: cached (exchanges_temp05_smoke600.csv.gz)
+[extract] temp07: cached (exchanges_temp07_smoke600.csv.gz)
+[extract] delay: cached (exchanges_delay_smoke600.csv.gz)
+[extract] crafted: cached (exchanges_crafted_smoke600.csv.gz)
+[extract] scalability: cached (exchanges_scalability_smoke600.csv.gz)
+[extract] done 8394 exchanges
+[prepare] leakage audit all_pass: True
+    PASS features exclude identity, time, file, group and label columns
+    PASS external prompt groups disjoint across train/validation/test
+    PASS no capture file in more than one partition
+    PASS identical POST feature vectors in external train and test
+    PASS original test runs are only ever used for testing
+    PASS original split file unchanged
+    PASS no single feature determines the model identity (|r| < 0.99)
+[experiments] data: original train/val/test 2789/3569/10667, external POST train/val/test 360/119/120
+[experiments] e1 done in 1 s
+<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1500) reached and the optimization hasn't converged yet.
+  warnings.warn(
+[experiments] e2 done in 4 s
+<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+[experiments] e4 done in 27 s
+[experiments] e5 done in 20 s
+[experiments] e6 done in 15 s
+[experiments] e7 done in 70 s
+[experiments] e8 done in 0 s
+[experiments] all requested experiments done in 138 s

@@ -1,0 +1,15 @@
+{
+ "copy_checksums_ok_before_run": true,
+ "analysis_run": "20261203T014628Z",
+ "minutes": 6.3,
+ "comparison": {
+  "result": "same",
+  "result_meaning": "complete; everything the same within the tolerance",
+  "values_compared": 101543,
+  "metric_differences": 0,
+  "prediction_records_aligned": 646595,
+  "prediction_score_differences": 0,
+  "final_prediction_differences": 0,
+  "differences": 0
+ }
+}

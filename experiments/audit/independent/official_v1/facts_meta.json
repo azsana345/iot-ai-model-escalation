@@ -1,0 +1,336 @@
+{
+  "runs": [
+    {
+      "run": "off-dev1-http",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T005442Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 469
+    },
+    {
+      "run": "off-dev1-https",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T013328Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 469
+    },
+    {
+      "run": "off-dev1-egress",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T014045Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 65
+    },
+    {
+      "run": "off-dev2-http",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T021958Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 469
+    },
+    {
+      "run": "off-dev2-https",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T025752Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 469
+    },
+    {
+      "run": "off-dev2-egress",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T030506Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 65
+    },
+    {
+      "run": "off-final1-http",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T040241Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 469
+    },
+    {
+      "run": "off-final1-https",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T044456Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 469
+    },
+    {
+      "run": "off-final1-egress",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T045156Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 65
+    },
+    {
+      "run": "off-final2-http",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T053710Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 469
+    },
+    {
+      "run": "off-final2-https",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T061743Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 469
+    },
+    {
+      "run": "off-final2-egress",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T062457Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 65
+    },
+    {
+      "run": "off-final3b-http",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T191224Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 469
+    },
+    {
+      "run": "off-final3b-https",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T195733Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 469
+    },
+    {
+      "run": "off-final3b-egress",
+      "bad_signatures": {
+        "approved_host": 0,
+        "unauthorized_host": 0,
+        "agent_report": 0
+      },
+      "pcap_dir": "20261125T200521Z",
+      "inputs_opened": [
+        "executions.jsonl (times only)",
+        "plan_manifest.json (endpoint config path only)",
+        "validation_summary.json (pcap path only)",
+        "gateway_evidence.jsonl",
+        "host_evidence.jsonl x2",
+        "external_endpoint_log.jsonl",
+        "agent_reports.jsonl",
+        "raw pcaps",
+        "topology.json",
+        "keyring.json"
+      ],
+      "events": 65
+    }
+  ],
+  "facts_sha256": "56770080886117f860b51b5825a7c887bdda6eebc321a9c66b633407a41c0282",
+  "code_sha256": "dd0341ad12bfee35cbe897b2caef8ce15a9de465fd86ce6a5889e0a3e2e18318"
+}

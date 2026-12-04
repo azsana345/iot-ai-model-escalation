@@ -1,0 +1,13 @@
+part,method,reproduces_official,original_unknown_recall,external_post_rejected,external_post_ci,external_get_rejected,unknown_recall,unknown_precision,known_false_rejection,auroc,known_accuracy
+a_original_method,gradient_boosting_msp,1.0,0.5839112343966713,0.8272637877297955,"[0.7301853644832587, 0.907618536641005]",0.0,,,,,
+a_original_method,random_forest_msp,1.0,0.4119278779472954,0.07340122335372257,"[0.05626362316649117, 0.09278160665671216]",0.0,,,,,
+a_original_method,logistic_regression_msp,1.0,0.0,0.0,"[0.0, 0.0]",0.0,,,,,
+a_original_method,knn_distance,1.0,0.3606102635228849,1.0,"[1.0, 1.0]",0.00014998500149985002,,,,,
+b_new_models_same_category,gradient_boosting_msp,,,,,,0.065,0.5241935483870968,0.0295,0.4197035,0.487
+b_new_models_same_category,random_forest_msp,,,,,,0.088,0.4631578947368421,0.051,0.65407675,0.443
+b_new_models_same_category,logistic_regression_msp,,,,,,0.01,0.13157894736842105,0.033,0.634702,0.424
+b_new_models_same_category,knn_distance,,,,,,0.132,0.5258964143426295,0.0595,0.6862725,0.3805
+b_new_models_all_categories,gradient_boosting_msp,,,,,,0.065,0.13402061855670103,0.035,0.5319704166666667,0.42125
+b_new_models_all_categories,random_forest_msp,,,,,,0.088,0.11398963730569948,0.057,0.6627188749999999,0.5755
+b_new_models_all_categories,logistic_regression_msp,,,,,,0.01,0.01584786053882726,0.05175,0.5848899166666668,0.48125
+b_new_models_all_categories,knn_distance,,,,,,0.132,0.18776671408250356,0.04758333333333333,0.7459769166666667,0.5200833333333333

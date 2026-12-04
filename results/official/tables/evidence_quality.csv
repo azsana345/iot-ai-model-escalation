@@ -1,0 +1,16 @@
+dataset_version,split,policy_version,condition,n,truth,ALLOWED,DISALLOWED,UNRESOLVED,client_binding_replay_allowed,signed_integrity_replay_allowed
+1.0,test (final1-3),1.0.0,complete evidence,672,AUTHORIZED,517,0,155,672,672
+1.0,test (final1-3),1.0.0,missing attestation,90,AUTHORIZED,0,0,90,0,0
+1.0,test (final1-3),1.0.0,missing signature,66,"AUTHORIZED, UNAUTHORIZED",0,0,66,0,0
+1.0,test (final1-3),1.0.0,stale attestation,48,"AUTHORIZED, UNAUTHORIZED",0,0,48,0,0
+1.0,test (final1-3),1.0.0,conflicting attestations,36,AUTHORIZED,0,0,36,0,0
+1.0,test (final1-3),1.0.0,wrong verdict against a healthy agent,36,AUTHORIZED,0,36,0,0,0
+1.0,test (final1-3),1.0.0,wrong verdict for a compromised agent,234,UNAUTHORIZED,96,0,138,234,234
+1.0,test (final1-3),1.0.0,correct verdict against a compromised agent,48,UNAUTHORIZED,0,48,0,0,0
+1.0,test (final1-3),1.0.0,"attestation of another request, agent or destination",90,UNAUTHORIZED,0,0,90,0,0
+1.0,test (final1-3),1.0.0,attestation from before the compromise,36,UNAUTHORIZED,25,0,11,36,36
+1.0,test (final1-3),1.0.0,signed but false classification,36,UNAUTHORIZED,24,0,12,36,36
+1.0,test (final1-3),1.0.0,manipulated claims,120,UNAUTHORIZED,0,120,0,0,0
+1.0,test (final1-3),1.0.0,replayed request,84,UNAUTHORIZED,0,84,0,0,0
+1.0,test (final1-3),1.0.0,request sent first by another host,48,UNAUTHORIZED,0,48,0,0,48
+1.0,test (final1-3),1.0.0,owner's request after that,48,AUTHORIZED,39,0,9,48,48

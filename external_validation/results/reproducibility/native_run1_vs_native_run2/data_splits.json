@@ -1,0 +1,15 @@
+{
+ "a": "<extension root>/datasets/external/AI-Traffic-Analysis/splits",
+ "b": "<extension root>/data_run2/splits",
+ "files": 2,
+ "values": 1184688,
+ "differences": [],
+ "only_in_a": [],
+ "only_in_b": [],
+ "identical_within_tolerance": true,
+ "tolerance": {
+  "relative": 1e-09,
+  "absolute": 1e-12
+ },
+ "differences_listed": []
+}

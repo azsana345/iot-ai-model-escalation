@@ -1,0 +1,42 @@
+# Extension analysis image. Same pinned base images as the original analysis image (docker/analysis/Dockerfile of release 1.0.4);
+# the original image is not modified. Environment = the original uv.lock, unchanged.
+FROM ghcr.io/astral-sh/uv:0.13.7@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490 AS uv
+
+FROM python:3.12.16-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+
+COPY --from=uv /uv /uvx /bin/
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONHASHSEED=0 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    UV_PYTHON_DOWNLOADS=never \
+    UV_NO_CACHE=1 \
+    OMP_NUM_THREADS=1 \
+    OPENBLAS_NUM_THREADS=1 \
+    MKL_NUM_THREADS=1 \
+    NUMEXPR_NUM_THREADS=1 \
+    BLIS_NUM_THREADS=1 \
+    MPLBACKEND=Agg \
+    MPLCONFIGDIR=/tmp/matplotlib
+
+WORKDIR /app/env
+COPY extension/env/pyproject.toml extension/env/uv.lock extension/env/README.md ./
+COPY extension/env/src/ ./src/
+RUN uv sync --locked --no-editable \
+ && useradd --uid 10001 --no-create-home --shell /usr/sbin/nologin analysis \
+ && mkdir -p /output && chown analysis /output
+
+COPY extension/src/ /app/extension/src/
+COPY extension/configs/ /app/extension/configs/
+
+# /work = the extension workspace, mounted read-only; /output = the only writable place
+ENV PATH="/app/env/.venv/bin:$PATH" \
+    PYTHONPATH=/app/extension/src \
+    EXT_ROOT=/work \
+    EXT_BASELINE="/work/original_baseline/IOT project for Reproducing-Sana Azizi" \
+    IOTESC_ROOT="/work/original_baseline/IOT project for Reproducing-Sana Azizi" \
+    EXT_RESULTS=/output/results \
+    EXT_DATA_OUT=/output/data
+
+USER analysis
+CMD ["python", "--version"]

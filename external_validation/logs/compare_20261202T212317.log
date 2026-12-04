@@ -1,0 +1,2 @@
+[compare] 9 files, 1,352 values, 1 differences, only-in-a 0, only-in-b 0 -> DIFFERENT
+    T2_E2_model_identification.csv:train_s_seed1: 6 rows differ

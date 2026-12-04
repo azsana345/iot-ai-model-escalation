@@ -1,0 +1,35 @@
+{
+ "command": "experiments e4",
+ "started_at": "2026-12-02T20:36:32-0500",
+ "python": "3.12.16",
+ "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+ "machine": "x86_64",
+ "cpu_count": 10,
+ "packages": {
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1"
+ },
+ "blas": [
+  {
+   "internal_api": "openblas",
+   "version": "0.3.31.dev",
+   "num_threads": 10
+  },
+  {
+   "internal_api": "openblas",
+   "version": "0.3.34.106.0",
+   "num_threads": 10
+  },
+  {
+   "internal_api": "openmp",
+   "version": null,
+   "num_threads": 10
+  }
+ ],
+ "config_sha256": "09bd67bd498ae19ae056305c8ab52d63e8d376a7bbac6ae22d3a24665097eaab",
+ "original_config_sha256": "ea768e5dac4d2d8954333738ad83310a0db340e60b84b3b2a538ee34ea88e27b",
+ "in_docker": false,
+ "git": null
+}

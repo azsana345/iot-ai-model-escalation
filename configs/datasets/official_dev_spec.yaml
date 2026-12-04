@@ -1,0 +1,11 @@
+# Assembles the two development runs, used to train the detector and to choose settings.
+version: dev
+out: datasets/staging/dev
+external_endpoints: configs/scenarios/external_endpoints_official.yaml
+experiments:
+  dev1: [off-dev1-http, off-dev1-https, off-dev1-egress]
+  dev2: [off-dev2-http, off-dev2-https, off-dev2-egress]
+split_roles: {dev1: train, dev2: validation}
+heldout_agents: [agent-04, agent-08]
+heldout: {model_family: [granite4, llama], api_flavor: [ollama_stream], serving: [ollama]}
+config_files: [configs/scenarios/scenarios_v2.yaml, configs/policy/policy_v1_0.yaml]

@@ -1,0 +1,42 @@
+{
+ "checked_at": "2026-12-02T21:24:16-0500",
+ "project_checksums_2001": {
+  "lines": 2001,
+  "all_ok": true
+ },
+ "dataset_checksums_914": {
+  "lines": 914,
+  "all_ok": true
+ },
+ "baseline_all_files_vs_snapshot": {
+  "files_before": 2004,
+  "files_now": 2004,
+  "identical": true
+ },
+ "baseline_read_only": true,
+ "submission_zip": {
+  "path": "<Windows user folder>/Desktop/Final Project- Sana Azizi/IOT project for Reproducing-Sana Azizi.zip",
+  "exists": true,
+  "sha256_unchanged": true
+ },
+ "tested_reproduction_zip": {
+  "path": "<Windows user folder>/Desktop/Complete Master Research Project/04_Reproduction_Package/IOT project for Reproducing-Sana Azizi.zip",
+  "exists": true,
+  "sha256_unchanged": true
+ },
+ "folders_modified_since_extension_start": {
+  "~/unauthorized-ai-model-escalation-iot": {
+   "files": 0,
+   "examples": []
+  },
+  "<Windows user folder>/Desktop/Complete Master Research Project": {
+   "files": 0,
+   "examples": []
+  },
+  "<Windows user folder>/Desktop/Final Project- Sana Azizi": {
+   "files": 0,
+   "examples": []
+  }
+ },
+ "all_preserved": true
+}

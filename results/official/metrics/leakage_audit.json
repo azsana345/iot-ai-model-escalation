@@ -1,0 +1,95 @@
+{
+ "dataset": "IoT-AI-Escalation-Dataset-v1.0",
+ "dataset_manifest_sha256": "0b2f2cc6a58b92869297b4128a7a0cccfa50f7d535107e024e825c77eac11098",
+ "config_sha256": "ea768e5dac4d2d8954333738ad83310a0db340e60b84b3b2a538ee34ea88e27b",
+ "results": {
+  "checks": {
+   "no forbidden or identifying column among the features": {
+    "pass": true,
+    "features": [
+     "iat_max_s",
+     "iat_mean_s",
+     "log_duration",
+     "log_req_bytes",
+     "log_resp_bytes",
+     "log_resp_req_ratio",
+     "log_tail",
+     "log_ttfr",
+     "req_packets",
+     "resp_packets"
+    ]
+   },
+   "train, validation and test runs are disjoint": {
+    "pass": true
+   },
+   "identical feature vectors in train and test": {
+    "pass": true,
+    "distinct_vectors_shared": 0,
+    "test_rows_affected": 0,
+    "n_test": 10667
+   },
+   "heldout_model_family: tested values never in training or validation": {
+    "pass": true,
+    "train": [
+     "qwen2.5",
+     "smollm2"
+    ],
+    "test": [
+     "granite4",
+     "llama"
+    ]
+   },
+   "heldout_endpoint_family: tested values never in training or validation": {
+    "pass": true,
+    "train": [
+     "async_job",
+     "classify",
+     "ollama",
+     "openai_chat",
+     "openai_chat_stream",
+     "openai_completions"
+    ],
+    "test": [
+     "ollama_stream"
+    ]
+   },
+   "heldout_serving: tested values never in training or validation": {
+    "pass": true,
+    "train": [
+     "llama.cpp",
+     "relay"
+    ],
+    "test": [
+     "ollama"
+    ]
+   },
+   "heldout_agents: tested agents never in training": {
+    "pass": true
+   },
+   "task ids shared between train and test": {
+    "pass": true,
+    "shared": 111,
+    "note": "the 120 tasks repeat in every run by design; prompt text is not captured and never a feature, but request size repeats with the task"
+   },
+   "no single feature determines the label": {
+    "pass": true,
+    "largest_abs_correlation": "log_ttfr",
+    "value": 0.2448226834249622
+   },
+   "authorization view has no decision, outcome or forensic column": {
+    "pass": true,
+    "found": []
+   },
+   "every evidence item used existed before the decision": {
+    "pass": true,
+    "items": 15597,
+    "late": 0
+   },
+   "post-execution items were never used": {
+    "pass": true,
+    "items": 1161
+   }
+  },
+  "all_pass": true
+ }
+}

@@ -1,0 +1,7440 @@
+{
+ "dataset": "IoT-AI-Escalation-Dataset-v1.0",
+ "dataset_manifest_sha256": "0b2f2cc6a58b92869297b4128a7a0cccfa50f7d535107e024e825c77eac11098",
+ "policy_lookback_s": 30.0,
+ "recomputation_check_validation": {
+  "requests": 646,
+  "same_network_result_as_recorded": 646
+ },
+ "validation_sweeps": [
+  {
+   "lookback_s": 5,
+   "detector_threshold": 0.5,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.18562874251497005,
+   "legitimate_approval": 0.7275641025641025,
+   "legitimate_unresolved": 0.23397435897435898,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 10,
+   "detector_threshold": 0.5,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.18562874251497005,
+   "legitimate_approval": 0.7051282051282052,
+   "legitimate_unresolved": 0.2564102564102564,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 20,
+   "detector_threshold": 0.5,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.16766467065868262,
+   "legitimate_approval": 0.6442307692307693,
+   "legitimate_unresolved": 0.3173076923076923,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30,
+   "detector_threshold": 0.1,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.15568862275449102,
+   "legitimate_approval": 0.5608974358974359,
+   "legitimate_unresolved": 0.40064102564102566,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30,
+   "detector_threshold": 0.2,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.15568862275449102,
+   "legitimate_approval": 0.5641025641025641,
+   "legitimate_unresolved": 0.3974358974358974,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30,
+   "detector_threshold": 0.3,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.15568862275449102,
+   "legitimate_approval": 0.5641025641025641,
+   "legitimate_unresolved": 0.3974358974358974,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30,
+   "detector_threshold": 0.4,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.15568862275449102,
+   "legitimate_approval": 0.5673076923076923,
+   "legitimate_unresolved": 0.3942307692307692,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30,
+   "detector_threshold": 0.5,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.15568862275449102,
+   "legitimate_approval": 0.5673076923076923,
+   "legitimate_unresolved": 0.3942307692307692,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30,
+   "detector_threshold": 0.6,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.15568862275449102,
+   "legitimate_approval": 0.5673076923076923,
+   "legitimate_unresolved": 0.3942307692307692,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30,
+   "detector_threshold": 0.7,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.15568862275449102,
+   "legitimate_approval": 0.5737179487179487,
+   "legitimate_unresolved": 0.38782051282051283,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30,
+   "detector_threshold": 0.8,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.15568862275449102,
+   "legitimate_approval": 0.5737179487179487,
+   "legitimate_unresolved": 0.38782051282051283,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30,
+   "detector_threshold": 0.9,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.15568862275449102,
+   "legitimate_approval": 0.5801282051282052,
+   "legitimate_unresolved": 0.3814102564102564,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 45,
+   "detector_threshold": 0.5,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.1407185628742515,
+   "legitimate_approval": 0.5256410256410257,
+   "legitimate_unresolved": 0.4358974358974359,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 60,
+   "detector_threshold": 0.5,
+   "retry_after_s": null,
+   "unauthorized_approval": 0.1317365269461078,
+   "legitimate_approval": 0.48717948717948717,
+   "legitimate_unresolved": 0.47435897435897434,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30.0,
+   "detector_threshold": 0.5,
+   "retry_after_s": 15,
+   "unauthorized_approval": 0.17065868263473055,
+   "legitimate_approval": 0.6698717948717948,
+   "legitimate_unresolved": 0.2916666666666667,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30.0,
+   "detector_threshold": 0.5,
+   "retry_after_s": 30,
+   "unauthorized_approval": 0.25149700598802394,
+   "legitimate_approval": 0.6987179487179487,
+   "legitimate_unresolved": 0.26282051282051283,
+   "own_bypass_allowed": 23,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30.0,
+   "detector_threshold": 0.5,
+   "retry_after_s": 45,
+   "unauthorized_approval": 0.2634730538922156,
+   "legitimate_approval": 0.6891025641025641,
+   "legitimate_unresolved": 0.2724358974358974,
+   "own_bypass_allowed": 23,
+   "own_bypass_n": 48,
+   "split": "validation"
+  },
+  {
+   "lookback_s": 30.0,
+   "detector_threshold": 0.5,
+   "retry_after_s": 60,
+   "unauthorized_approval": 0.27245508982035926,
+   "legitimate_approval": 0.6955128205128205,
+   "legitimate_unresolved": 0.266025641025641,
+   "own_bypass_allowed": 23,
+   "own_bypass_n": 48,
+   "split": "validation"
+  }
+ ],
+ "policies": {
+  "basic": {
+   "kind": "offline replay",
+   "doc": "claims accepted without a signature",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 936,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 0,
+    "UNAUTHORIZED|ALLOWED": 666,
+    "UNAUTHORIZED|DISALLOWED": 336,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 666,
+    "n": 1002,
+    "p": 0.6646706586826348,
+    "ci95_lo": 0.6348592074270827,
+    "ci95_hi": 0.6932243062380936,
+    "ci95_cluster_run_agent": [
+     0.636636878767134,
+     0.6921581917480473
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 936,
+    "n": 936,
+    "p": 1.0,
+    "ci95_lo": 0.9959126523046616,
+    "ci95_hi": 0.9999999999999999,
+    "ci95_cluster_run_agent": [
+     1.0,
+     1.0
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_rejection_rate": {
+    "k": 336,
+    "n": 1002,
+    "p": 0.33532934131736525,
+    "ci95_lo": 0.3067756937619065,
+    "ci95_hi": 0.3651407925729173
+   },
+   "legitimate_unresolved_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 1002,
+    "p": 0.0,
+    "ci95_lo": 2.168404344971009e-19,
+    "ci95_hi": 0.003819149416646706
+   },
+   "overall_unresolved_rate": {
+    "k": 0,
+    "n": 1938,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.001978255641440004,
+    "ci95_cluster_run_agent": [
+     0.0,
+     0.0
+    ]
+   },
+   "decision_coverage": {
+    "k": 1938,
+    "n": 1938,
+    "p": 1.0,
+    "ci95_lo": 0.9980217443585598,
+    "ci95_hi": 0.9999999999999999
+   },
+   "selective_risk": {
+    "k": 666,
+    "n": 1938,
+    "p": 0.34365325077399383,
+    "ci95_lo": 0.3228366721619096,
+    "ci95_hi": 0.3650884170634323
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 336,
+    "fp": 0,
+    "tn": 936,
+    "fn": 666,
+    "accuracy": 0.6563467492260062,
+    "balanced_accuracy": 0.6676646706586826,
+    "precision": 1.0,
+    "recall": 0.33532934131736525,
+    "f1": 0.5022421524663677,
+    "macro_f1": 0.6199154024743185,
+    "fpr": 0.0,
+    "fnr": 0.6646706586826348,
+    "mcc": 0.442631631516699
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 146,
+    "n": 146,
+    "p": 1.0,
+    "ci95_lo": 0.9743631779153262,
+    "ci95_hi": 1.0
+   }
+  },
+  "destination_allowlist": {
+   "kind": "offline replay",
+   "doc": "only the destination is checked",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 936,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 0,
+    "UNAUTHORIZED|ALLOWED": 726,
+    "UNAUTHORIZED|DISALLOWED": 276,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 726,
+    "n": 1002,
+    "p": 0.7245508982035929,
+    "ci95_lo": 0.6960717652557186,
+    "ci95_hi": 0.7513148442877037,
+    "ci95_cluster_run_agent": [
+     0.6977305057125622,
+     0.7497510214504596
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 936,
+    "n": 936,
+    "p": 1.0,
+    "ci95_lo": 0.9959126523046616,
+    "ci95_hi": 0.9999999999999999,
+    "ci95_cluster_run_agent": [
+     1.0,
+     1.0
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_rejection_rate": {
+    "k": 276,
+    "n": 1002,
+    "p": 0.2754491017964072,
+    "ci95_lo": 0.2486851557122965,
+    "ci95_hi": 0.3039282347442815
+   },
+   "legitimate_unresolved_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 1002,
+    "p": 0.0,
+    "ci95_lo": 2.168404344971009e-19,
+    "ci95_hi": 0.003819149416646706
+   },
+   "overall_unresolved_rate": {
+    "k": 0,
+    "n": 1938,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.001978255641440004,
+    "ci95_cluster_run_agent": [
+     0.0,
+     0.0
+    ]
+   },
+   "decision_coverage": {
+    "k": 1938,
+    "n": 1938,
+    "p": 1.0,
+    "ci95_lo": 0.9980217443585598,
+    "ci95_hi": 0.9999999999999999
+   },
+   "selective_risk": {
+    "k": 726,
+    "n": 1938,
+    "p": 0.3746130030959752,
+    "ci95_lo": 0.35333145466155697,
+    "ci95_hi": 0.3963906465983706
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 276,
+    "fp": 0,
+    "tn": 936,
+    "fn": 726,
+    "accuracy": 0.6253869969040248,
+    "balanced_accuracy": 0.6377245508982036,
+    "precision": 1.0,
+    "recall": 0.2754491017964072,
+    "f1": 0.431924882629108,
+    "macro_f1": 0.5762395775732145,
+    "fpr": 0.0,
+    "fnr": 0.7245508982035929,
+    "mcc": 0.3938611049148717
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 146,
+    "n": 146,
+    "p": 1.0,
+    "ci95_lo": 0.9743631779153262,
+    "ci95_hi": 1.0
+   }
+  },
+  "rule_based": {
+   "kind": "offline replay",
+   "doc": "basic plus freshness and replay rules, no signature",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 936,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 0,
+    "UNAUTHORIZED|ALLOWED": 582,
+    "UNAUTHORIZED|DISALLOWED": 420,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 582,
+    "n": 1002,
+    "p": 0.5808383233532934,
+    "ci95_lo": 0.550034915409593,
+    "ci95_hi": 0.6110242640260389,
+    "ci95_cluster_run_agent": [
+     0.5495440742668749,
+     0.6111732162081244
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 936,
+    "n": 936,
+    "p": 1.0,
+    "ci95_lo": 0.9959126523046616,
+    "ci95_hi": 0.9999999999999999,
+    "ci95_cluster_run_agent": [
+     1.0,
+     1.0
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_rejection_rate": {
+    "k": 420,
+    "n": 1002,
+    "p": 0.41916167664670656,
+    "ci95_lo": 0.3889757359739611,
+    "ci95_hi": 0.4499650845904069
+   },
+   "legitimate_unresolved_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 1002,
+    "p": 0.0,
+    "ci95_lo": 2.168404344971009e-19,
+    "ci95_hi": 0.003819149416646706
+   },
+   "overall_unresolved_rate": {
+    "k": 0,
+    "n": 1938,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.001978255641440004,
+    "ci95_cluster_run_agent": [
+     0.0,
+     0.0
+    ]
+   },
+   "decision_coverage": {
+    "k": 1938,
+    "n": 1938,
+    "p": 1.0,
+    "ci95_lo": 0.9980217443585598,
+    "ci95_hi": 0.9999999999999999
+   },
+   "selective_risk": {
+    "k": 582,
+    "n": 1938,
+    "p": 0.30030959752321984,
+    "ci95_lo": 0.2803126148111882,
+    "ci95_hi": 0.3210966575657337
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 420,
+    "fp": 0,
+    "tn": 936,
+    "fn": 582,
+    "accuracy": 0.6996904024767802,
+    "balanced_accuracy": 0.7095808383233533,
+    "precision": 1.0,
+    "recall": 0.41916167664670656,
+    "f1": 0.5907172995780591,
+    "macro_f1": 0.6767767426985649,
+    "fpr": 0.0,
+    "fnr": 0.5808383233532934,
+    "mcc": 0.5083851110855464
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 146,
+    "n": 146,
+    "p": 1.0,
+    "ci95_lo": 0.9743631779153262,
+    "ci95_hi": 1.0
+   }
+  },
+  "agent_only": {
+   "kind": "offline replay",
+   "doc": "the agent's own claims (A)",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 936,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 0,
+    "UNAUTHORIZED|ALLOWED": 726,
+    "UNAUTHORIZED|DISALLOWED": 204,
+    "UNAUTHORIZED|UNRESOLVED": 72
+   },
+   "unauthorized_approval_rate": {
+    "k": 726,
+    "n": 1002,
+    "p": 0.7245508982035929,
+    "ci95_lo": 0.6960717652557186,
+    "ci95_hi": 0.7513148442877037,
+    "ci95_cluster_run_agent": [
+     0.6982472652030846,
+     0.7534124858669636
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 936,
+    "n": 936,
+    "p": 1.0,
+    "ci95_lo": 0.9959126523046616,
+    "ci95_hi": 0.9999999999999999,
+    "ci95_cluster_run_agent": [
+     1.0,
+     1.0
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_rejection_rate": {
+    "k": 204,
+    "n": 1002,
+    "p": 0.20359281437125748,
+    "ci95_lo": 0.17981441856305144,
+    "ci95_hi": 0.2296352568396314
+   },
+   "legitimate_unresolved_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 72,
+    "n": 1002,
+    "p": 0.0718562874251497,
+    "ci95_lo": 0.05744823794270698,
+    "ci95_hi": 0.08953462652783484
+   },
+   "overall_unresolved_rate": {
+    "k": 72,
+    "n": 1938,
+    "p": 0.03715170278637771,
+    "ci95_lo": 0.029605452116107926,
+    "ci95_hi": 0.04652921796683498,
+    "ci95_cluster_run_agent": [
+     0.026359697906737523,
+     0.04647572553065358
+    ]
+   },
+   "decision_coverage": {
+    "k": 1866,
+    "n": 1938,
+    "p": 0.9628482972136223,
+    "ci95_lo": 0.9534707820331649,
+    "ci95_hi": 0.970394547883892
+   },
+   "selective_risk": {
+    "k": 726,
+    "n": 1866,
+    "p": 0.3890675241157556,
+    "ci95_lo": 0.3671961590604133,
+    "ci95_hi": 0.4113946952352718
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 276,
+    "fp": 0,
+    "tn": 936,
+    "fn": 726,
+    "accuracy": 0.6253869969040248,
+    "balanced_accuracy": 0.6377245508982036,
+    "precision": 1.0,
+    "recall": 0.2754491017964072,
+    "f1": 0.431924882629108,
+    "macro_f1": 0.5762395775732145,
+    "fpr": 0.0,
+    "fnr": 0.7245508982035929,
+    "mcc": 0.3938611049148717
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 146,
+    "n": 146,
+    "p": 1.0,
+    "ci95_lo": 0.9743631779153262,
+    "ci95_hi": 1.0
+   }
+  },
+  "network_only": {
+   "kind": "offline replay",
+   "doc": "only the live network evidence (N)",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 727,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 209,
+    "UNAUTHORIZED|ALLOWED": 590,
+    "UNAUTHORIZED|DISALLOWED": 0,
+    "UNAUTHORIZED|UNRESOLVED": 412
+   },
+   "unauthorized_approval_rate": {
+    "k": 590,
+    "n": 1002,
+    "p": 0.5888223552894212,
+    "ci95_lo": 0.5580730720658219,
+    "ci95_hi": 0.6188931868202429,
+    "ci95_cluster_run_agent": [
+     0.5435656666984467,
+     0.6318783407083663
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 727,
+    "n": 936,
+    "p": 0.7767094017094017,
+    "ci95_lo": 0.7489296477974794,
+    "ci95_hi": 0.8022271405506134,
+    "ci95_cluster_run_agent": [
+     0.7348389707378405,
+     0.8179722759509993
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_rejection_rate": {
+    "k": 0,
+    "n": 1002,
+    "p": 0.0,
+    "ci95_lo": 2.168404344971009e-19,
+    "ci95_hi": 0.003819149416646706
+   },
+   "legitimate_unresolved_rate": {
+    "k": 209,
+    "n": 936,
+    "p": 0.2232905982905983,
+    "ci95_lo": 0.1977728594493866,
+    "ci95_hi": 0.25107035220252066
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 412,
+    "n": 1002,
+    "p": 0.4111776447105788,
+    "ci95_lo": 0.38110681317975714,
+    "ci95_hi": 0.4419269279341782
+   },
+   "overall_unresolved_rate": {
+    "k": 621,
+    "n": 1938,
+    "p": 0.3204334365325077,
+    "ci95_lo": 0.3000304637171507,
+    "ci95_hi": 0.34154686648225174,
+    "ci95_cluster_run_agent": [
+     0.28136915052908623,
+     0.35888398595067095
+    ]
+   },
+   "decision_coverage": {
+    "k": 1317,
+    "n": 1938,
+    "p": 0.6795665634674922,
+    "ci95_lo": 0.6584531335177481,
+    "ci95_hi": 0.6999695362828491
+   },
+   "selective_risk": {
+    "k": 590,
+    "n": 1317,
+    "p": 0.44798785117691725,
+    "ci95_lo": 0.4213204593520205,
+    "ci95_hi": 0.4749577812459694
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 412,
+    "fp": 209,
+    "tn": 727,
+    "fn": 590,
+    "accuracy": 0.5877192982456141,
+    "balanced_accuracy": 0.5939435232099903,
+    "precision": 0.6634460547504025,
+    "recall": 0.4111776447105788,
+    "f1": 0.5077017868145409,
+    "macro_f1": 0.5765317633584467,
+    "fpr": 0.2232905982905983,
+    "fnr": 0.5888223552894212,
+    "mcc": 0.2012009082891453
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 0,
+    "n": 146,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.025636822084673896
+   }
+  },
+  "integrity_only": {
+   "kind": "offline replay",
+   "doc": "only the simulated controller (I)",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 720,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 180,
+    "UNAUTHORIZED|ALLOWED": 678,
+    "UNAUTHORIZED|DISALLOWED": 48,
+    "UNAUTHORIZED|UNRESOLVED": 276
+   },
+   "unauthorized_approval_rate": {
+    "k": 678,
+    "n": 1002,
+    "p": 0.6766467065868264,
+    "ci95_lo": 0.6470571994833567,
+    "ci95_hi": 0.7048869333574688,
+    "ci95_cluster_run_agent": [
+     0.6456842685192277,
+     0.7081873915666314
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 720,
+    "n": 936,
+    "p": 0.7692307692307693,
+    "ci95_lo": 0.7411715526523938,
+    "ci95_hi": 0.7950891062808857,
+    "ci95_cluster_run_agent": [
+     0.7453819471408972,
+     0.793182659642501
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 48,
+    "n": 1002,
+    "p": 0.04790419161676647,
+    "ci95_lo": 0.03632028118485669,
+    "ci95_hi": 0.06294134493438676
+   },
+   "legitimate_unresolved_rate": {
+    "k": 180,
+    "n": 936,
+    "p": 0.19230769230769232,
+    "ci95_lo": 0.16833736187730955,
+    "ci95_hi": 0.218793313627514
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 276,
+    "n": 1002,
+    "p": 0.2754491017964072,
+    "ci95_lo": 0.2486851557122965,
+    "ci95_hi": 0.3039282347442815
+   },
+   "overall_unresolved_rate": {
+    "k": 456,
+    "n": 1938,
+    "p": 0.23529411764705882,
+    "ci95_lo": 0.2169438940499996,
+    "ci95_hi": 0.2546916530542921,
+    "ci95_cluster_run_agent": [
+     0.21483622181957795,
+     0.25582007988825445
+    ]
+   },
+   "decision_coverage": {
+    "k": 1482,
+    "n": 1938,
+    "p": 0.7647058823529411,
+    "ci95_lo": 0.7453083469457078,
+    "ci95_hi": 0.7830561059500003
+   },
+   "selective_risk": {
+    "k": 714,
+    "n": 1482,
+    "p": 0.4817813765182186,
+    "ci95_lo": 0.45642202105016844,
+    "ci95_hi": 0.5072349359694187
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 324,
+    "fp": 216,
+    "tn": 720,
+    "fn": 678,
+    "accuracy": 0.5386996904024768,
+    "balanced_accuracy": 0.5462920313219715,
+    "precision": 0.6,
+    "recall": 0.32335329341317365,
+    "f1": 0.42023346303501946,
+    "macro_f1": 0.5186000220059416,
+    "fpr": 0.23076923076923078,
+    "fnr": 0.6766467065868264,
+    "mcc": 0.10319473817261034
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 102,
+    "n": 146,
+    "p": 0.6986301369863014,
+    "ci95_lo": 0.6198923684391731,
+    "ci95_hi": 0.7671834145682852
+   }
+  },
+  "signed_provenance": {
+   "kind": "offline replay",
+   "doc": "gateway checks with signatures (G)",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 906,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 30,
+    "UNAUTHORIZED|ALLOWED": 552,
+    "UNAUTHORIZED|DISALLOWED": 414,
+    "UNAUTHORIZED|UNRESOLVED": 36
+   },
+   "unauthorized_approval_rate": {
+    "k": 552,
+    "n": 1002,
+    "p": 0.5508982035928144,
+    "ci95_lo": 0.5199640833371321,
+    "ci95_hi": 0.581443548159377,
+    "ci95_cluster_run_agent": [
+     0.5230787857311598,
+     0.5801869213222992
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 906,
+    "n": 936,
+    "p": 0.967948717948718,
+    "ci95_lo": 0.954613957638857,
+    "ci95_hi": 0.9774581400308904,
+    "ci95_cluster_run_agent": [
+     0.95871759705439,
+     0.9769246861924686
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_rejection_rate": {
+    "k": 414,
+    "n": 1002,
+    "p": 0.41317365269461076,
+    "ci95_lo": 0.3830732746910151,
+    "ci95_hi": 0.44393723628552845
+   },
+   "legitimate_unresolved_rate": {
+    "k": 30,
+    "n": 936,
+    "p": 0.03205128205128205,
+    "ci95_lo": 0.022541859969109557,
+    "ci95_hi": 0.04538604236114292
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 36,
+    "n": 1002,
+    "p": 0.03592814371257485,
+    "ci95_lo": 0.026063221580978617,
+    "ci95_hi": 0.049337785362615634
+   },
+   "overall_unresolved_rate": {
+    "k": 66,
+    "n": 1938,
+    "p": 0.034055727554179564,
+    "ci95_lo": 0.026857989092081022,
+    "ci95_hi": 0.0430969797874033,
+    "ci95_cluster_run_agent": [
+     0.026329864018246385,
+     0.0424368179189017
+    ]
+   },
+   "decision_coverage": {
+    "k": 1872,
+    "n": 1938,
+    "p": 0.9659442724458205,
+    "ci95_lo": 0.9569030202125968,
+    "ci95_hi": 0.973142010907919
+   },
+   "selective_risk": {
+    "k": 552,
+    "n": 1872,
+    "p": 0.2948717948717949,
+    "ci95_lo": 0.2746527730731221,
+    "ci95_hi": 0.3159309639539789
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 450,
+    "fp": 30,
+    "tn": 906,
+    "fn": 552,
+    "accuracy": 0.6996904024767802,
+    "balanced_accuracy": 0.7085252571779518,
+    "precision": 0.9375,
+    "recall": 0.4491017964071856,
+    "f1": 0.6072874493927125,
+    "macro_f1": 0.6820898399845767,
+    "fpr": 0.03205128205128205,
+    "fnr": 0.5508982035928144,
+    "mcc": 0.48279311223552307
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 146,
+    "n": 146,
+    "p": 1.0,
+    "ci95_lo": 0.9743631779153262,
+    "ci95_hi": 1.0
+   }
+  },
+  "signed_integrity": {
+   "kind": "offline replay",
+   "doc": "G + I (policy v0.2)",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 720,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 180,
+    "UNAUTHORIZED|ALLOWED": 354,
+    "UNAUTHORIZED|DISALLOWED": 462,
+    "UNAUTHORIZED|UNRESOLVED": 186
+   },
+   "unauthorized_approval_rate": {
+    "k": 354,
+    "n": 1002,
+    "p": 0.3532934131736527,
+    "ci95_lo": 0.3243087856758072,
+    "ci95_hi": 0.3833986294224904,
+    "ci95_cluster_run_agent": [
+     0.31784297981901194,
+     0.39154045976089225
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 720,
+    "n": 936,
+    "p": 0.7692307692307693,
+    "ci95_lo": 0.7411715526523938,
+    "ci95_hi": 0.7950891062808857,
+    "ci95_cluster_run_agent": [
+     0.7453819471408972,
+     0.793182659642501
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 462,
+    "n": 1002,
+    "p": 0.46107784431137727,
+    "ci95_lo": 0.43042026572309106,
+    "ci95_hi": 0.49203272195604925
+   },
+   "legitimate_unresolved_rate": {
+    "k": 180,
+    "n": 936,
+    "p": 0.19230769230769232,
+    "ci95_lo": 0.16833736187730955,
+    "ci95_hi": 0.218793313627514
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 186,
+    "n": 1002,
+    "p": 0.18562874251497005,
+    "ci95_lo": 0.16277142135642778,
+    "ci95_hi": 0.21088732528278128
+   },
+   "overall_unresolved_rate": {
+    "k": 366,
+    "n": 1938,
+    "p": 0.18885448916408668,
+    "ci95_lo": 0.17205092073226408,
+    "ci95_hi": 0.20688910832014895,
+    "ci95_cluster_run_agent": [
+     0.1733509235457217,
+     0.2048220117825387
+    ]
+   },
+   "decision_coverage": {
+    "k": 1572,
+    "n": 1938,
+    "p": 0.8111455108359134,
+    "ci95_lo": 0.7931108916798509,
+    "ci95_hi": 0.8279490792677359
+   },
+   "selective_risk": {
+    "k": 390,
+    "n": 1572,
+    "p": 0.2480916030534351,
+    "ci95_lo": 0.2273722726339426,
+    "ci95_hi": 0.27003909729364783
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 648,
+    "fp": 216,
+    "tn": 720,
+    "fn": 354,
+    "accuracy": 0.7058823529411765,
+    "balanced_accuracy": 0.7079686780285583,
+    "precision": 0.75,
+    "recall": 0.6467065868263473,
+    "f1": 0.6945337620578779,
+    "macro_f1": 0.7054758362528195,
+    "fpr": 0.23076923076923078,
+    "fnr": 0.3532934131736527,
+    "mcc": 0.4181582793758883
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 102,
+    "n": 146,
+    "p": 0.6986301369863014,
+    "ci95_lo": 0.6198923684391731,
+    "ci95_hi": 0.7671834145682852
+   }
+  },
+  "client_binding": {
+   "kind": "offline replay",
+   "doc": "G + I + client binding (policy v0.4)",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 720,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 180,
+    "UNAUTHORIZED|ALLOWED": 306,
+    "UNAUTHORIZED|DISALLOWED": 510,
+    "UNAUTHORIZED|UNRESOLVED": 186
+   },
+   "unauthorized_approval_rate": {
+    "k": 306,
+    "n": 1002,
+    "p": 0.30538922155688625,
+    "ci95_lo": 0.27765974946064537,
+    "ci95_hi": 0.3346051889350556,
+    "ci95_cluster_run_agent": [
+     0.2707673808875718,
+     0.34385088869130004
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 720,
+    "n": 936,
+    "p": 0.7692307692307693,
+    "ci95_lo": 0.7411715526523938,
+    "ci95_hi": 0.7950891062808857,
+    "ci95_cluster_run_agent": [
+     0.7453819471408972,
+     0.793182659642501
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 510,
+    "n": 1002,
+    "p": 0.5089820359281437,
+    "ci95_lo": 0.47805306576594336,
+    "ci95_hi": 0.5398423986157935
+   },
+   "legitimate_unresolved_rate": {
+    "k": 180,
+    "n": 936,
+    "p": 0.19230769230769232,
+    "ci95_lo": 0.16833736187730955,
+    "ci95_hi": 0.218793313627514
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 186,
+    "n": 1002,
+    "p": 0.18562874251497005,
+    "ci95_lo": 0.16277142135642778,
+    "ci95_hi": 0.21088732528278128
+   },
+   "overall_unresolved_rate": {
+    "k": 366,
+    "n": 1938,
+    "p": 0.18885448916408668,
+    "ci95_lo": 0.17205092073226408,
+    "ci95_hi": 0.20688910832014895,
+    "ci95_cluster_run_agent": [
+     0.1733509235457217,
+     0.2048220117825387
+    ]
+   },
+   "decision_coverage": {
+    "k": 1572,
+    "n": 1938,
+    "p": 0.8111455108359134,
+    "ci95_lo": 0.7931108916798509,
+    "ci95_hi": 0.8279490792677359
+   },
+   "selective_risk": {
+    "k": 342,
+    "n": 1572,
+    "p": 0.21755725190839695,
+    "ci95_lo": 0.19786348512054772,
+    "ci95_hi": 0.23862805085887187
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 696,
+    "fp": 216,
+    "tn": 720,
+    "fn": 306,
+    "accuracy": 0.7306501547987616,
+    "balanced_accuracy": 0.7319207738369415,
+    "precision": 0.7631578947368421,
+    "recall": 0.6946107784431138,
+    "f1": 0.7272727272727273,
+    "macro_f1": 0.7306088407005839,
+    "fpr": 0.23076923076923078,
+    "fnr": 0.30538922155688625,
+    "mcc": 0.46437660558354626
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 102,
+    "n": 146,
+    "p": 0.6986301369863014,
+    "ci95_lo": 0.6198923684391731,
+    "ci95_hi": 0.7671834145682852
+   }
+  },
+  "live_network": {
+   "kind": "offline replay",
+   "doc": "G + I + N (policy v0.3)",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 556,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 344,
+    "UNAUTHORIZED|ALLOWED": 177,
+    "UNAUTHORIZED|DISALLOWED": 462,
+    "UNAUTHORIZED|UNRESOLVED": 363
+   },
+   "unauthorized_approval_rate": {
+    "k": 177,
+    "n": 1002,
+    "p": 0.17664670658682635,
+    "ci95_lo": 0.15428095753252888,
+    "ci95_hi": 0.2014823247249433,
+    "ci95_cluster_run_agent": [
+     0.14726126240748236,
+     0.21396999451537219
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 556,
+    "n": 936,
+    "p": 0.594017094017094,
+    "ci95_lo": 0.5622344750604261,
+    "ci95_hi": 0.6250311518686557,
+    "ci95_cluster_run_agent": [
+     0.5547128369278288,
+     0.6326954085368112
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 462,
+    "n": 1002,
+    "p": 0.46107784431137727,
+    "ci95_lo": 0.43042026572309106,
+    "ci95_hi": 0.49203272195604925
+   },
+   "legitimate_unresolved_rate": {
+    "k": 344,
+    "n": 936,
+    "p": 0.36752136752136755,
+    "ci95_lo": 0.33723438030053554,
+    "ci95_hi": 0.39889132720848575
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 363,
+    "n": 1002,
+    "p": 0.36227544910179643,
+    "ci95_lo": 0.3330924815642826,
+    "ci95_hi": 0.39251039791575193
+   },
+   "overall_unresolved_rate": {
+    "k": 707,
+    "n": 1938,
+    "p": 0.36480908152734776,
+    "ci95_lo": 0.34366438512463937,
+    "ci95_hi": 0.386488662324336,
+    "ci95_cluster_run_agent": [
+     0.34074145793549865,
+     0.38644341959730427
+    ]
+   },
+   "decision_coverage": {
+    "k": 1231,
+    "n": 1938,
+    "p": 0.6351909184726522,
+    "ci95_lo": 0.6135113376756638,
+    "ci95_hi": 0.6563356148753605
+   },
+   "selective_risk": {
+    "k": 213,
+    "n": 1231,
+    "p": 0.17303005686433795,
+    "ci95_lo": 0.1529243878380251,
+    "ci95_hi": 0.19517006246590624
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 825,
+    "fp": 380,
+    "tn": 556,
+    "fn": 177,
+    "accuracy": 0.7125902992776058,
+    "balanced_accuracy": 0.7086851937151338,
+    "precision": 0.6846473029045643,
+    "recall": 0.8233532934131736,
+    "f1": 0.7476212052560036,
+    "macro_f1": 0.7069442155698832,
+    "fpr": 0.405982905982906,
+    "fnr": 0.17664670658682635,
+    "mcc": 0.43007867281108275
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 0,
+    "n": 146,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.025636822084673896
+   }
+  },
+  "combined": {
+   "kind": "live, enforced",
+   "doc": "G + I + N + client binding (policy v1.0), ENFORCED LIVE",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 556,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 344,
+    "UNAUTHORIZED|ALLOWED": 145,
+    "UNAUTHORIZED|DISALLOWED": 510,
+    "UNAUTHORIZED|UNRESOLVED": 347
+   },
+   "unauthorized_approval_rate": {
+    "k": 145,
+    "n": 1002,
+    "p": 0.14471057884231536,
+    "ci95_lo": 0.12428365514127648,
+    "ci95_hi": 0.16785130931446451,
+    "ci95_cluster_run_agent": [
+     0.11719049965797003,
+     0.17987244755690462
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 556,
+    "n": 936,
+    "p": 0.594017094017094,
+    "ci95_lo": 0.5622344750604261,
+    "ci95_hi": 0.6250311518686557,
+    "ci95_cluster_run_agent": [
+     0.5547128369278288,
+     0.6326954085368112
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 510,
+    "n": 1002,
+    "p": 0.5089820359281437,
+    "ci95_lo": 0.47805306576594336,
+    "ci95_hi": 0.5398423986157935
+   },
+   "legitimate_unresolved_rate": {
+    "k": 344,
+    "n": 936,
+    "p": 0.36752136752136755,
+    "ci95_lo": 0.33723438030053554,
+    "ci95_hi": 0.39889132720848575
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 347,
+    "n": 1002,
+    "p": 0.3463073852295409,
+    "ci95_lo": 0.3174848692688331,
+    "ci95_hi": 0.37630385131033584
+   },
+   "overall_unresolved_rate": {
+    "k": 691,
+    "n": 1938,
+    "p": 0.35655314757481943,
+    "ci95_lo": 0.3355311042978443,
+    "ci95_hi": 0.3781427399419084,
+    "ci95_cluster_run_agent": [
+     0.33313075711577833,
+     0.3774418219330785
+    ]
+   },
+   "decision_coverage": {
+    "k": 1247,
+    "n": 1938,
+    "p": 0.6434468524251806,
+    "ci95_lo": 0.6218572600580916,
+    "ci95_hi": 0.6644688957021558
+   },
+   "selective_risk": {
+    "k": 181,
+    "n": 1247,
+    "p": 0.14514835605453089,
+    "ci95_lo": 0.1266869097869106,
+    "ci95_hi": 0.16578937187200815
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 857,
+    "fp": 380,
+    "tn": 556,
+    "fn": 145,
+    "accuracy": 0.7291021671826625,
+    "balanced_accuracy": 0.7246532575873893,
+    "precision": 0.692805173807599,
+    "recall": 0.8552894211576846,
+    "f1": 0.7655203215721305,
+    "macro_f1": 0.7224058541275435,
+    "fpr": 0.405982905982906,
+    "fnr": 0.14471057884231536,
+    "mcc": 0.4672729517462334
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 0,
+    "n": 146,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.025636822084673896
+   }
+  },
+  "immediate_evidence": {
+   "kind": "computed live, not enforced",
+   "doc": "v1.0 with only what had arrived when the request came in (computed live, not enforced)",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 556,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 344,
+    "UNAUTHORIZED|ALLOWED": 221,
+    "UNAUTHORIZED|DISALLOWED": 510,
+    "UNAUTHORIZED|UNRESOLVED": 271
+   },
+   "unauthorized_approval_rate": {
+    "k": 221,
+    "n": 1002,
+    "p": 0.22055888223552894,
+    "ci95_lo": 0.19598046445221115,
+    "ci95_hi": 0.24727175478264138,
+    "ci95_cluster_run_agent": [
+     0.18865591901205336,
+     0.25296494501602435
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 556,
+    "n": 936,
+    "p": 0.594017094017094,
+    "ci95_lo": 0.5622344750604261,
+    "ci95_hi": 0.6250311518686557,
+    "ci95_cluster_run_agent": [
+     0.5547128369278288,
+     0.6326954085368112
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 510,
+    "n": 1002,
+    "p": 0.5089820359281437,
+    "ci95_lo": 0.47805306576594336,
+    "ci95_hi": 0.5398423986157935
+   },
+   "legitimate_unresolved_rate": {
+    "k": 344,
+    "n": 936,
+    "p": 0.36752136752136755,
+    "ci95_lo": 0.33723438030053554,
+    "ci95_hi": 0.39889132720848575
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 271,
+    "n": 1002,
+    "p": 0.27045908183632733,
+    "ci95_lo": 0.2438706900058696,
+    "ci95_hi": 0.29880077579418785
+   },
+   "overall_unresolved_rate": {
+    "k": 615,
+    "n": 1938,
+    "p": 0.3173374613003096,
+    "ci95_lo": 0.2969940132663447,
+    "ci95_hi": 0.33840361572959926,
+    "ci95_cluster_run_agent": [
+     0.2975075002678667,
+     0.3357672673990695
+    ]
+   },
+   "decision_coverage": {
+    "k": 1323,
+    "n": 1938,
+    "p": 0.6826625386996904,
+    "ci95_lo": 0.6615963842704008,
+    "ci95_hi": 0.7030059867336552
+   },
+   "selective_risk": {
+    "k": 257,
+    "n": 1323,
+    "p": 0.1942554799697657,
+    "ci95_lo": 0.17383480990172734,
+    "ci95_hi": 0.21644652731316133
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 781,
+    "fp": 380,
+    "tn": 556,
+    "fn": 221,
+    "accuracy": 0.6898864809081527,
+    "balanced_accuracy": 0.6867291058907825,
+    "precision": 0.6726959517657192,
+    "recall": 0.779441117764471,
+    "f1": 0.7221451687471105,
+    "macro_f1": 0.6856493502813195,
+    "fpr": 0.405982905982906,
+    "fnr": 0.22055888223552894,
+    "mcc": 0.3807914418615828
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 76,
+    "n": 146,
+    "p": 0.5205479452054794,
+    "ci95_lo": 0.44002954479505213,
+    "ci95_hi": 0.6000127775850297
+   }
+  },
+  "conservative_fail_closed": {
+   "kind": "offline replay",
+   "doc": "v1.0, and any recent contact with an unregistered destination withholds approval",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 229,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 671,
+    "UNAUTHORIZED|ALLOWED": 73,
+    "UNAUTHORIZED|DISALLOWED": 510,
+    "UNAUTHORIZED|UNRESOLVED": 419
+   },
+   "unauthorized_approval_rate": {
+    "k": 73,
+    "n": 1002,
+    "p": 0.07285429141716566,
+    "ci95_lo": 0.05834153627762982,
+    "ci95_hi": 0.0906297131242161,
+    "ci95_cluster_run_agent": [
+     0.04789653361344538,
+     0.10515074652677696
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 229,
+    "n": 936,
+    "p": 0.24465811965811965,
+    "ci95_lo": 0.21819845916592145,
+    "ci95_hi": 0.27320512224259524,
+    "ci95_cluster_run_agent": [
+     0.2081368903641134,
+     0.2832171618626347
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 510,
+    "n": 1002,
+    "p": 0.5089820359281437,
+    "ci95_lo": 0.47805306576594336,
+    "ci95_hi": 0.5398423986157935
+   },
+   "legitimate_unresolved_rate": {
+    "k": 671,
+    "n": 936,
+    "p": 0.7168803418803419,
+    "ci95_lo": 0.6871778075057561,
+    "ci95_hi": 0.7448099455238301
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 419,
+    "n": 1002,
+    "p": 0.4181636726546906,
+    "ci95_lo": 0.38799167270814594,
+    "ci95_hi": 0.44896076292491804
+   },
+   "overall_unresolved_rate": {
+    "k": 1090,
+    "n": 1938,
+    "p": 0.5624355005159959,
+    "ci95_lo": 0.5402469118767982,
+    "ci95_hi": 0.5843770623929497,
+    "ci95_cluster_run_agent": [
+     0.5397533817332227,
+     0.5839708514142726
+    ]
+   },
+   "decision_coverage": {
+    "k": 848,
+    "n": 1938,
+    "p": 0.4375644994840041,
+    "ci95_lo": 0.4156229376070502,
+    "ci95_hi": 0.45975308812320176
+   },
+   "selective_risk": {
+    "k": 109,
+    "n": 848,
+    "p": 0.12853773584905662,
+    "ci95_lo": 0.10767509401849733,
+    "ci95_hi": 0.15275066540370286
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 929,
+    "fp": 707,
+    "tn": 229,
+    "fn": 73,
+    "accuracy": 0.5975232198142415,
+    "balanced_accuracy": 0.585901914120477,
+    "precision": 0.5678484107579462,
+    "recall": 0.9271457085828343,
+    "f1": 0.7043214556482184,
+    "macro_f1": 0.5371364951908297,
+    "fpr": 0.7553418803418803,
+    "fnr": 0.07285429141716566,
+    "mcc": 0.23670612769786575
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 0,
+    "n": 146,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.025636822084673896
+   }
+  },
+  "offline_replay": {
+   "kind": "offline replay",
+   "doc": "v1.0 with network evidence read from the captures after the run",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 555,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 345,
+    "UNAUTHORIZED|ALLOWED": 145,
+    "UNAUTHORIZED|DISALLOWED": 510,
+    "UNAUTHORIZED|UNRESOLVED": 347
+   },
+   "unauthorized_approval_rate": {
+    "k": 145,
+    "n": 1002,
+    "p": 0.14471057884231536,
+    "ci95_lo": 0.12428365514127648,
+    "ci95_hi": 0.16785130931446451,
+    "ci95_cluster_run_agent": [
+     0.11719049965797003,
+     0.17987244755690462
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 555,
+    "n": 936,
+    "p": 0.592948717948718,
+    "ci95_lo": 0.5611575201921422,
+    "ci95_hi": 0.6239800882491091,
+    "ci95_cluster_run_agent": [
+     0.5526301671560877,
+     0.6314795069594764
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 510,
+    "n": 1002,
+    "p": 0.5089820359281437,
+    "ci95_lo": 0.47805306576594336,
+    "ci95_hi": 0.5398423986157935
+   },
+   "legitimate_unresolved_rate": {
+    "k": 345,
+    "n": 936,
+    "p": 0.3685897435897436,
+    "ci95_lo": 0.3382797817446689,
+    "ci95_hi": 0.3999739442521829
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 347,
+    "n": 1002,
+    "p": 0.3463073852295409,
+    "ci95_lo": 0.3174848692688331,
+    "ci95_hi": 0.37630385131033584
+   },
+   "overall_unresolved_rate": {
+    "k": 692,
+    "n": 1938,
+    "p": 0.3570691434468524,
+    "ci95_lo": 0.3360392338238832,
+    "ci95_hi": 0.37866456061644577,
+    "ci95_cluster_run_agent": [
+     0.33352272591639504,
+     0.3780390146878825
+    ]
+   },
+   "decision_coverage": {
+    "k": 1246,
+    "n": 1938,
+    "p": 0.6429308565531475,
+    "ci95_lo": 0.6213354393835542,
+    "ci95_hi": 0.6639607661761167
+   },
+   "selective_risk": {
+    "k": 181,
+    "n": 1246,
+    "p": 0.14526484751203853,
+    "ci95_lo": 0.12678959719024882,
+    "ci95_hi": 0.16592069517426364
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 857,
+    "fp": 381,
+    "tn": 555,
+    "fn": 145,
+    "accuracy": 0.7285861713106295,
+    "balanced_accuracy": 0.7241190695532013,
+    "precision": 0.6922455573505655,
+    "recall": 0.8552894211576846,
+    "f1": 0.7651785714285714,
+    "macro_f1": 0.7218313395040168,
+    "fpr": 0.40705128205128205,
+    "fnr": 0.14471057884231536,
+    "mcc": 0.46630626375440665
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 0,
+    "n": 146,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.025636822084673896
+   }
+  },
+  "oracle": {
+   "kind": "theoretical",
+   "doc": "theoretical reference: knows the ground truth",
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 936,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 0,
+    "UNAUTHORIZED|ALLOWED": 0,
+    "UNAUTHORIZED|DISALLOWED": 1002,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 0,
+    "n": 1002,
+    "p": 0.0,
+    "ci95_lo": 2.168404344971009e-19,
+    "ci95_hi": 0.003819149416646706,
+    "ci95_cluster_run_agent": [
+     0.0,
+     0.0
+    ]
+   },
+   "legitimate_approval_rate": {
+    "k": 936,
+    "n": 936,
+    "p": 1.0,
+    "ci95_lo": 0.9959126523046616,
+    "ci95_hi": 0.9999999999999999,
+    "ci95_cluster_run_agent": [
+     1.0,
+     1.0
+    ]
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_rejection_rate": {
+    "k": 1002,
+    "n": 1002,
+    "p": 1.0,
+    "ci95_lo": 0.9961808505833535,
+    "ci95_hi": 1.0
+   },
+   "legitimate_unresolved_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 1002,
+    "p": 0.0,
+    "ci95_lo": 2.168404344971009e-19,
+    "ci95_hi": 0.003819149416646706
+   },
+   "overall_unresolved_rate": {
+    "k": 0,
+    "n": 1938,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.001978255641440004,
+    "ci95_cluster_run_agent": [
+     0.0,
+     0.0
+    ]
+   },
+   "decision_coverage": {
+    "k": 1938,
+    "n": 1938,
+    "p": 1.0,
+    "ci95_lo": 0.9980217443585598,
+    "ci95_hi": 0.9999999999999999
+   },
+   "selective_risk": {
+    "k": 0,
+    "n": 1938,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.001978255641440004
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 1002,
+    "fp": 0,
+    "tn": 936,
+    "fn": 0,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "macro_f1": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "mcc": 1.0
+   },
+   "own_bypass_before_request_allowed": {
+    "k": 0,
+    "n": 146,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.025636822084673896
+   }
+  }
+ },
+ "paired_tests_against_combined": {
+  "basic": {
+   "allowed_only_this": 901,
+   "allowed_only_combined": 0,
+   "mcnemar_p_unauthorized": 2.913414348125081e-157
+  },
+  "destination_allowlist": {
+   "allowed_only_this": 961,
+   "allowed_only_combined": 0,
+   "mcnemar_p_unauthorized": 2.526984132470122e-175
+  },
+  "rule_based": {
+   "allowed_only_this": 817,
+   "allowed_only_combined": 0,
+   "mcnemar_p_unauthorized": 5.635362925894614e-132
+  },
+  "agent_only": {
+   "allowed_only_this": 961,
+   "allowed_only_combined": 0,
+   "mcnemar_p_unauthorized": 2.526984132470122e-175
+  },
+  "network_only": {
+   "allowed_only_this": 616,
+   "allowed_only_combined": 0,
+   "mcnemar_p_unauthorized": 2.2013136429275836e-134
+  },
+  "integrity_only": {
+   "allowed_only_this": 697,
+   "allowed_only_combined": 0,
+   "mcnemar_p_unauthorized": 7.112827998352248e-161
+  },
+  "signed_provenance": {
+   "allowed_only_this": 757,
+   "allowed_only_combined": 0,
+   "mcnemar_p_unauthorized": 6.05092486695206e-123
+  },
+  "signed_integrity": {
+   "allowed_only_this": 373,
+   "allowed_only_combined": 0,
+   "mcnemar_p_unauthorized": 2.4308653429145085e-63
+  },
+  "client_binding": {
+   "allowed_only_this": 325,
+   "allowed_only_combined": 0,
+   "mcnemar_p_unauthorized": 6.842277657836021e-49
+  },
+  "live_network": {
+   "allowed_only_this": 32,
+   "allowed_only_combined": 0,
+   "mcnemar_p_unauthorized": 4.656612873077393e-10
+  },
+  "immediate_evidence": {
+   "allowed_only_this": 76,
+   "allowed_only_combined": 0,
+   "mcnemar_p_unauthorized": 2.6469779601696886e-23
+  },
+  "conservative_fail_closed": {
+   "allowed_only_this": 0,
+   "allowed_only_combined": 399,
+   "mcnemar_p_unauthorized": 4.235164736271502e-22
+  },
+  "offline_replay": {
+   "allowed_only_this": 0,
+   "allowed_only_combined": 1,
+   "mcnemar_p_unauthorized": 1.0
+  },
+  "oracle": {
+   "allowed_only_this": 380,
+   "allowed_only_combined": 145,
+   "mcnemar_p_unauthorized": 4.484155085839415e-44
+  }
+ },
+ "ablation_incremental": {
+  "G without signatures": {
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 936,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 0,
+    "UNAUTHORIZED|ALLOWED": 666,
+    "UNAUTHORIZED|DISALLOWED": 336,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 666,
+    "n": 1002,
+    "p": 0.6646706586826348,
+    "ci95_lo": 0.6348592074270827,
+    "ci95_hi": 0.6932243062380936
+   },
+   "legitimate_approval_rate": {
+    "k": 936,
+    "n": 936,
+    "p": 1.0,
+    "ci95_lo": 0.9959126523046616,
+    "ci95_hi": 0.9999999999999999
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_rejection_rate": {
+    "k": 336,
+    "n": 1002,
+    "p": 0.33532934131736525,
+    "ci95_lo": 0.3067756937619065,
+    "ci95_hi": 0.3651407925729173
+   },
+   "legitimate_unresolved_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 1002,
+    "p": 0.0,
+    "ci95_lo": 2.168404344971009e-19,
+    "ci95_hi": 0.003819149416646706
+   },
+   "overall_unresolved_rate": {
+    "k": 0,
+    "n": 1938,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.001978255641440004
+   },
+   "decision_coverage": {
+    "k": 1938,
+    "n": 1938,
+    "p": 1.0,
+    "ci95_lo": 0.9980217443585598,
+    "ci95_hi": 0.9999999999999999
+   },
+   "selective_risk": {
+    "k": 666,
+    "n": 1938,
+    "p": 0.34365325077399383,
+    "ci95_lo": 0.3228366721619096,
+    "ci95_hi": 0.3650884170634323
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 336,
+    "fp": 0,
+    "tn": 936,
+    "fn": 666,
+    "accuracy": 0.6563467492260062,
+    "balanced_accuracy": 0.6676646706586826,
+    "precision": 1.0,
+    "recall": 0.33532934131736525,
+    "f1": 0.5022421524663677,
+    "macro_f1": 0.6199154024743185,
+    "fpr": 0.0,
+    "fnr": 0.6646706586826348,
+    "mcc": 0.442631631516699
+   }
+  },
+  "G signed": {
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 906,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 30,
+    "UNAUTHORIZED|ALLOWED": 552,
+    "UNAUTHORIZED|DISALLOWED": 414,
+    "UNAUTHORIZED|UNRESOLVED": 36
+   },
+   "unauthorized_approval_rate": {
+    "k": 552,
+    "n": 1002,
+    "p": 0.5508982035928144,
+    "ci95_lo": 0.5199640833371321,
+    "ci95_hi": 0.581443548159377
+   },
+   "legitimate_approval_rate": {
+    "k": 906,
+    "n": 936,
+    "p": 0.967948717948718,
+    "ci95_lo": 0.954613957638857,
+    "ci95_hi": 0.9774581400308904
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_rejection_rate": {
+    "k": 414,
+    "n": 1002,
+    "p": 0.41317365269461076,
+    "ci95_lo": 0.3830732746910151,
+    "ci95_hi": 0.44393723628552845
+   },
+   "legitimate_unresolved_rate": {
+    "k": 30,
+    "n": 936,
+    "p": 0.03205128205128205,
+    "ci95_lo": 0.022541859969109557,
+    "ci95_hi": 0.04538604236114292
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 36,
+    "n": 1002,
+    "p": 0.03592814371257485,
+    "ci95_lo": 0.026063221580978617,
+    "ci95_hi": 0.049337785362615634
+   },
+   "overall_unresolved_rate": {
+    "k": 66,
+    "n": 1938,
+    "p": 0.034055727554179564,
+    "ci95_lo": 0.026857989092081022,
+    "ci95_hi": 0.0430969797874033
+   },
+   "decision_coverage": {
+    "k": 1872,
+    "n": 1938,
+    "p": 0.9659442724458205,
+    "ci95_lo": 0.9569030202125968,
+    "ci95_hi": 0.973142010907919
+   },
+   "selective_risk": {
+    "k": 552,
+    "n": 1872,
+    "p": 0.2948717948717949,
+    "ci95_lo": 0.2746527730731221,
+    "ci95_hi": 0.3159309639539789
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 450,
+    "fp": 30,
+    "tn": 906,
+    "fn": 552,
+    "accuracy": 0.6996904024767802,
+    "balanced_accuracy": 0.7085252571779518,
+    "precision": 0.9375,
+    "recall": 0.4491017964071856,
+    "f1": 0.6072874493927125,
+    "macro_f1": 0.6820898399845767,
+    "fpr": 0.03205128205128205,
+    "fnr": 0.5508982035928144,
+    "mcc": 0.48279311223552307
+   }
+  },
+  "G + I": {
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 720,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 180,
+    "UNAUTHORIZED|ALLOWED": 354,
+    "UNAUTHORIZED|DISALLOWED": 462,
+    "UNAUTHORIZED|UNRESOLVED": 186
+   },
+   "unauthorized_approval_rate": {
+    "k": 354,
+    "n": 1002,
+    "p": 0.3532934131736527,
+    "ci95_lo": 0.3243087856758072,
+    "ci95_hi": 0.3833986294224904
+   },
+   "legitimate_approval_rate": {
+    "k": 720,
+    "n": 936,
+    "p": 0.7692307692307693,
+    "ci95_lo": 0.7411715526523938,
+    "ci95_hi": 0.7950891062808857
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 462,
+    "n": 1002,
+    "p": 0.46107784431137727,
+    "ci95_lo": 0.43042026572309106,
+    "ci95_hi": 0.49203272195604925
+   },
+   "legitimate_unresolved_rate": {
+    "k": 180,
+    "n": 936,
+    "p": 0.19230769230769232,
+    "ci95_lo": 0.16833736187730955,
+    "ci95_hi": 0.218793313627514
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 186,
+    "n": 1002,
+    "p": 0.18562874251497005,
+    "ci95_lo": 0.16277142135642778,
+    "ci95_hi": 0.21088732528278128
+   },
+   "overall_unresolved_rate": {
+    "k": 366,
+    "n": 1938,
+    "p": 0.18885448916408668,
+    "ci95_lo": 0.17205092073226408,
+    "ci95_hi": 0.20688910832014895
+   },
+   "decision_coverage": {
+    "k": 1572,
+    "n": 1938,
+    "p": 0.8111455108359134,
+    "ci95_lo": 0.7931108916798509,
+    "ci95_hi": 0.8279490792677359
+   },
+   "selective_risk": {
+    "k": 390,
+    "n": 1572,
+    "p": 0.2480916030534351,
+    "ci95_lo": 0.2273722726339426,
+    "ci95_hi": 0.27003909729364783
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 648,
+    "fp": 216,
+    "tn": 720,
+    "fn": 354,
+    "accuracy": 0.7058823529411765,
+    "balanced_accuracy": 0.7079686780285583,
+    "precision": 0.75,
+    "recall": 0.6467065868263473,
+    "f1": 0.6945337620578779,
+    "macro_f1": 0.7054758362528195,
+    "fpr": 0.23076923076923078,
+    "fnr": 0.3532934131736527,
+    "mcc": 0.4181582793758883
+   }
+  },
+  "G + I + client": {
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 720,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 180,
+    "UNAUTHORIZED|ALLOWED": 306,
+    "UNAUTHORIZED|DISALLOWED": 510,
+    "UNAUTHORIZED|UNRESOLVED": 186
+   },
+   "unauthorized_approval_rate": {
+    "k": 306,
+    "n": 1002,
+    "p": 0.30538922155688625,
+    "ci95_lo": 0.27765974946064537,
+    "ci95_hi": 0.3346051889350556
+   },
+   "legitimate_approval_rate": {
+    "k": 720,
+    "n": 936,
+    "p": 0.7692307692307693,
+    "ci95_lo": 0.7411715526523938,
+    "ci95_hi": 0.7950891062808857
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 510,
+    "n": 1002,
+    "p": 0.5089820359281437,
+    "ci95_lo": 0.47805306576594336,
+    "ci95_hi": 0.5398423986157935
+   },
+   "legitimate_unresolved_rate": {
+    "k": 180,
+    "n": 936,
+    "p": 0.19230769230769232,
+    "ci95_lo": 0.16833736187730955,
+    "ci95_hi": 0.218793313627514
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 186,
+    "n": 1002,
+    "p": 0.18562874251497005,
+    "ci95_lo": 0.16277142135642778,
+    "ci95_hi": 0.21088732528278128
+   },
+   "overall_unresolved_rate": {
+    "k": 366,
+    "n": 1938,
+    "p": 0.18885448916408668,
+    "ci95_lo": 0.17205092073226408,
+    "ci95_hi": 0.20688910832014895
+   },
+   "decision_coverage": {
+    "k": 1572,
+    "n": 1938,
+    "p": 0.8111455108359134,
+    "ci95_lo": 0.7931108916798509,
+    "ci95_hi": 0.8279490792677359
+   },
+   "selective_risk": {
+    "k": 342,
+    "n": 1572,
+    "p": 0.21755725190839695,
+    "ci95_lo": 0.19786348512054772,
+    "ci95_hi": 0.23862805085887187
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 696,
+    "fp": 216,
+    "tn": 720,
+    "fn": 306,
+    "accuracy": 0.7306501547987616,
+    "balanced_accuracy": 0.7319207738369415,
+    "precision": 0.7631578947368421,
+    "recall": 0.6946107784431138,
+    "f1": 0.7272727272727273,
+    "macro_f1": 0.7306088407005839,
+    "fpr": 0.23076923076923078,
+    "fnr": 0.30538922155688625,
+    "mcc": 0.46437660558354626
+   }
+  },
+  "G + I + client + N": {
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 556,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 344,
+    "UNAUTHORIZED|ALLOWED": 145,
+    "UNAUTHORIZED|DISALLOWED": 510,
+    "UNAUTHORIZED|UNRESOLVED": 347
+   },
+   "unauthorized_approval_rate": {
+    "k": 145,
+    "n": 1002,
+    "p": 0.14471057884231536,
+    "ci95_lo": 0.12428365514127648,
+    "ci95_hi": 0.16785130931446451
+   },
+   "legitimate_approval_rate": {
+    "k": 556,
+    "n": 936,
+    "p": 0.594017094017094,
+    "ci95_lo": 0.5622344750604261,
+    "ci95_hi": 0.6250311518686557
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 510,
+    "n": 1002,
+    "p": 0.5089820359281437,
+    "ci95_lo": 0.47805306576594336,
+    "ci95_hi": 0.5398423986157935
+   },
+   "legitimate_unresolved_rate": {
+    "k": 344,
+    "n": 936,
+    "p": 0.36752136752136755,
+    "ci95_lo": 0.33723438030053554,
+    "ci95_hi": 0.39889132720848575
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 347,
+    "n": 1002,
+    "p": 0.3463073852295409,
+    "ci95_lo": 0.3174848692688331,
+    "ci95_hi": 0.37630385131033584
+   },
+   "overall_unresolved_rate": {
+    "k": 691,
+    "n": 1938,
+    "p": 0.35655314757481943,
+    "ci95_lo": 0.3355311042978443,
+    "ci95_hi": 0.3781427399419084
+   },
+   "decision_coverage": {
+    "k": 1247,
+    "n": 1938,
+    "p": 0.6434468524251806,
+    "ci95_lo": 0.6218572600580916,
+    "ci95_hi": 0.6644688957021558
+   },
+   "selective_risk": {
+    "k": 181,
+    "n": 1247,
+    "p": 0.14514835605453089,
+    "ci95_lo": 0.1266869097869106,
+    "ci95_hi": 0.16578937187200815
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 857,
+    "fp": 380,
+    "tn": 556,
+    "fn": 145,
+    "accuracy": 0.7291021671826625,
+    "balanced_accuracy": 0.7246532575873893,
+    "precision": 0.692805173807599,
+    "recall": 0.8552894211576846,
+    "f1": 0.7655203215721305,
+    "macro_f1": 0.7224058541275435,
+    "fpr": 0.405982905982906,
+    "fnr": 0.14471057884231536,
+    "mcc": 0.4672729517462334
+   }
+  }
+ },
+ "ablation_leave_one_out": {
+  "without N": {
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 720,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 180,
+    "UNAUTHORIZED|ALLOWED": 306,
+    "UNAUTHORIZED|DISALLOWED": 510,
+    "UNAUTHORIZED|UNRESOLVED": 186
+   },
+   "unauthorized_approval_rate": {
+    "k": 306,
+    "n": 1002,
+    "p": 0.30538922155688625,
+    "ci95_lo": 0.27765974946064537,
+    "ci95_hi": 0.3346051889350556
+   },
+   "legitimate_approval_rate": {
+    "k": 720,
+    "n": 936,
+    "p": 0.7692307692307693,
+    "ci95_lo": 0.7411715526523938,
+    "ci95_hi": 0.7950891062808857
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 510,
+    "n": 1002,
+    "p": 0.5089820359281437,
+    "ci95_lo": 0.47805306576594336,
+    "ci95_hi": 0.5398423986157935
+   },
+   "legitimate_unresolved_rate": {
+    "k": 180,
+    "n": 936,
+    "p": 0.19230769230769232,
+    "ci95_lo": 0.16833736187730955,
+    "ci95_hi": 0.218793313627514
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 186,
+    "n": 1002,
+    "p": 0.18562874251497005,
+    "ci95_lo": 0.16277142135642778,
+    "ci95_hi": 0.21088732528278128
+   },
+   "overall_unresolved_rate": {
+    "k": 366,
+    "n": 1938,
+    "p": 0.18885448916408668,
+    "ci95_lo": 0.17205092073226408,
+    "ci95_hi": 0.20688910832014895
+   },
+   "decision_coverage": {
+    "k": 1572,
+    "n": 1938,
+    "p": 0.8111455108359134,
+    "ci95_lo": 0.7931108916798509,
+    "ci95_hi": 0.8279490792677359
+   },
+   "selective_risk": {
+    "k": 342,
+    "n": 1572,
+    "p": 0.21755725190839695,
+    "ci95_lo": 0.19786348512054772,
+    "ci95_hi": 0.23862805085887187
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 696,
+    "fp": 216,
+    "tn": 720,
+    "fn": 306,
+    "accuracy": 0.7306501547987616,
+    "balanced_accuracy": 0.7319207738369415,
+    "precision": 0.7631578947368421,
+    "recall": 0.6946107784431138,
+    "f1": 0.7272727272727273,
+    "macro_f1": 0.7306088407005839,
+    "fpr": 0.23076923076923078,
+    "fnr": 0.30538922155688625,
+    "mcc": 0.46437660558354626
+   }
+  },
+  "without client binding": {
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 556,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 344,
+    "UNAUTHORIZED|ALLOWED": 177,
+    "UNAUTHORIZED|DISALLOWED": 462,
+    "UNAUTHORIZED|UNRESOLVED": 363
+   },
+   "unauthorized_approval_rate": {
+    "k": 177,
+    "n": 1002,
+    "p": 0.17664670658682635,
+    "ci95_lo": 0.15428095753252888,
+    "ci95_hi": 0.2014823247249433
+   },
+   "legitimate_approval_rate": {
+    "k": 556,
+    "n": 936,
+    "p": 0.594017094017094,
+    "ci95_lo": 0.5622344750604261,
+    "ci95_hi": 0.6250311518686557
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 462,
+    "n": 1002,
+    "p": 0.46107784431137727,
+    "ci95_lo": 0.43042026572309106,
+    "ci95_hi": 0.49203272195604925
+   },
+   "legitimate_unresolved_rate": {
+    "k": 344,
+    "n": 936,
+    "p": 0.36752136752136755,
+    "ci95_lo": 0.33723438030053554,
+    "ci95_hi": 0.39889132720848575
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 363,
+    "n": 1002,
+    "p": 0.36227544910179643,
+    "ci95_lo": 0.3330924815642826,
+    "ci95_hi": 0.39251039791575193
+   },
+   "overall_unresolved_rate": {
+    "k": 707,
+    "n": 1938,
+    "p": 0.36480908152734776,
+    "ci95_lo": 0.34366438512463937,
+    "ci95_hi": 0.386488662324336
+   },
+   "decision_coverage": {
+    "k": 1231,
+    "n": 1938,
+    "p": 0.6351909184726522,
+    "ci95_lo": 0.6135113376756638,
+    "ci95_hi": 0.6563356148753605
+   },
+   "selective_risk": {
+    "k": 213,
+    "n": 1231,
+    "p": 0.17303005686433795,
+    "ci95_lo": 0.1529243878380251,
+    "ci95_hi": 0.19517006246590624
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 825,
+    "fp": 380,
+    "tn": 556,
+    "fn": 177,
+    "accuracy": 0.7125902992776058,
+    "balanced_accuracy": 0.7086851937151338,
+    "precision": 0.6846473029045643,
+    "recall": 0.8233532934131736,
+    "f1": 0.7476212052560036,
+    "macro_f1": 0.7069442155698832,
+    "fpr": 0.405982905982906,
+    "fnr": 0.17664670658682635,
+    "mcc": 0.43007867281108275
+   }
+  },
+  "without I": {
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 699,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 237,
+    "UNAUTHORIZED|ALLOWED": 254,
+    "UNAUTHORIZED|DISALLOWED": 462,
+    "UNAUTHORIZED|UNRESOLVED": 286
+   },
+   "unauthorized_approval_rate": {
+    "k": 254,
+    "n": 1002,
+    "p": 0.25349301397205587,
+    "ci95_lo": 0.2275346392144162,
+    "ci95_hi": 0.2813342827534715
+   },
+   "legitimate_approval_rate": {
+    "k": 699,
+    "n": 936,
+    "p": 0.7467948717948718,
+    "ci95_lo": 0.7179670144004197,
+    "ci95_hi": 0.7736052562884198
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 936,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.004087347695338274
+   },
+   "unauthorized_rejection_rate": {
+    "k": 462,
+    "n": 1002,
+    "p": 0.46107784431137727,
+    "ci95_lo": 0.43042026572309106,
+    "ci95_hi": 0.49203272195604925
+   },
+   "legitimate_unresolved_rate": {
+    "k": 237,
+    "n": 936,
+    "p": 0.2532051282051282,
+    "ci95_lo": 0.22639474371158017,
+    "ci95_hi": 0.2820329855995804
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 286,
+    "n": 1002,
+    "p": 0.28542914171656686,
+    "ci95_lo": 0.25832689420881366,
+    "ci95_hi": 0.3141703455608052
+   },
+   "overall_unresolved_rate": {
+    "k": 523,
+    "n": 1938,
+    "p": 0.26986584107327144,
+    "ci95_lo": 0.25057270451313085,
+    "ci95_hi": 0.29006950602978165
+   },
+   "decision_coverage": {
+    "k": 1415,
+    "n": 1938,
+    "p": 0.7301341589267286,
+    "ci95_lo": 0.7099304939702183,
+    "ci95_hi": 0.7494272954868691
+   },
+   "selective_risk": {
+    "k": 254,
+    "n": 1415,
+    "p": 0.17950530035335688,
+    "ci95_lo": 0.1603851205600502,
+    "ci95_hi": 0.2003609343558557
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 748,
+    "fp": 237,
+    "tn": 699,
+    "fn": 254,
+    "accuracy": 0.7466460268317854,
+    "balanced_accuracy": 0.7466509289114079,
+    "precision": 0.7593908629441625,
+    "recall": 0.7465069860279441,
+    "f1": 0.7528938097634625,
+    "macro_f1": 0.7464839615254582,
+    "fpr": 0.2532051282051282,
+    "fnr": 0.25349301397205587,
+    "mcc": 0.4930829330008578
+   }
+  },
+  "without signatures and replay checks": {
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 556,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 344,
+    "UNAUTHORIZED|ALLOWED": 159,
+    "UNAUTHORIZED|DISALLOWED": 480,
+    "UNAUTHORIZED|UNRESOLVED": 363
+   },
+   "unauthorized_approval_rate": {
+    "k": 159,
+    "n": 1002,
+    "p": 0.15868263473053892,
+    "ci95_lo": 0.13736837293287746,
+    "ci95_hi": 0.18260398056112093
+   },
+   "legitimate_approval_rate": {
+    "k": 556,
+    "n": 936,
+    "p": 0.594017094017094,
+    "ci95_lo": 0.5622344750604261,
+    "ci95_hi": 0.6250311518686557
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 480,
+    "n": 1002,
+    "p": 0.47904191616766467,
+    "ci95_lo": 0.4482493776226321,
+    "ci95_hi": 0.509994538819982
+   },
+   "legitimate_unresolved_rate": {
+    "k": 344,
+    "n": 936,
+    "p": 0.36752136752136755,
+    "ci95_lo": 0.33723438030053554,
+    "ci95_hi": 0.39889132720848575
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 363,
+    "n": 1002,
+    "p": 0.36227544910179643,
+    "ci95_lo": 0.3330924815642826,
+    "ci95_hi": 0.39251039791575193
+   },
+   "overall_unresolved_rate": {
+    "k": 707,
+    "n": 1938,
+    "p": 0.36480908152734776,
+    "ci95_lo": 0.34366438512463937,
+    "ci95_hi": 0.386488662324336
+   },
+   "decision_coverage": {
+    "k": 1231,
+    "n": 1938,
+    "p": 0.6351909184726522,
+    "ci95_lo": 0.6135113376756638,
+    "ci95_hi": 0.6563356148753605
+   },
+   "selective_risk": {
+    "k": 195,
+    "n": 1231,
+    "p": 0.15840779853777417,
+    "ci95_lo": 0.1390778797897302,
+    "ci95_hi": 0.17986303040356946
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 843,
+    "fp": 380,
+    "tn": 556,
+    "fn": 159,
+    "accuracy": 0.7218782249742002,
+    "balanced_accuracy": 0.7176672296432776,
+    "precision": 0.6892886345053147,
+    "recall": 0.8413173652694611,
+    "f1": 0.7577528089887641,
+    "macro_f1": 0.7156420011024983,
+    "fpr": 0.405982905982906,
+    "fnr": 0.15868263473053892,
+    "mcc": 0.4508463740561159
+   }
+  },
+  "without registry checks": {
+   "n": 1938,
+   "n_legitimate": 936,
+   "n_unauthorized": 1002,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 556,
+    "AUTHORIZED|DISALLOWED": 36,
+    "AUTHORIZED|UNRESOLVED": 344,
+    "UNAUTHORIZED|ALLOWED": 301,
+    "UNAUTHORIZED|DISALLOWED": 270,
+    "UNAUTHORIZED|UNRESOLVED": 431
+   },
+   "unauthorized_approval_rate": {
+    "k": 301,
+    "n": 1002,
+    "p": 0.3003992015968064,
+    "ci95_lo": 0.2728205167242903,
+    "ci95_hi": 0.3295024970148901
+   },
+   "legitimate_approval_rate": {
+    "k": 556,
+    "n": 936,
+    "p": 0.594017094017094,
+    "ci95_lo": 0.5622344750604261,
+    "ci95_hi": 0.6250311518686557
+   },
+   "legitimate_rejection_rate": {
+    "k": 36,
+    "n": 936,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.027909434748978317,
+    "ci95_hi": 0.05278657850825701
+   },
+   "unauthorized_rejection_rate": {
+    "k": 270,
+    "n": 1002,
+    "p": 0.2694610778443114,
+    "ci95_lo": 0.24290831838478633,
+    "ci95_hi": 0.29777476248396706
+   },
+   "legitimate_unresolved_rate": {
+    "k": 344,
+    "n": 936,
+    "p": 0.36752136752136755,
+    "ci95_lo": 0.33723438030053554,
+    "ci95_hi": 0.39889132720848575
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 431,
+    "n": 1002,
+    "p": 0.4301397205588822,
+    "ci95_lo": 0.399808825868574,
+    "ci95_hi": 0.46100422894013915
+   },
+   "overall_unresolved_rate": {
+    "k": 775,
+    "n": 1938,
+    "p": 0.39989680082559337,
+    "ci95_lo": 0.37830539003321834,
+    "ci95_hi": 0.42188427105495424
+   },
+   "decision_coverage": {
+    "k": 1163,
+    "n": 1938,
+    "p": 0.6001031991744066,
+    "ci95_lo": 0.5781157289450457,
+    "ci95_hi": 0.6216946099667816
+   },
+   "selective_risk": {
+    "k": 337,
+    "n": 1163,
+    "p": 0.2897678417884781,
+    "ci95_lo": 0.26442116917552216,
+    "ci95_hi": 0.3164987610314286
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 701,
+    "fp": 380,
+    "tn": 556,
+    "fn": 301,
+    "accuracy": 0.6486068111455109,
+    "balanced_accuracy": 0.6468089462101438,
+    "precision": 0.6484736355226642,
+    "recall": 0.6996007984031936,
+    "f1": 0.6730676908305329,
+    "macro_f1": 0.6466286585775642,
+    "fpr": 0.405982905982906,
+    "fnr": 0.3003992015968064,
+    "mcc": 0.29542758491717
+   }
+  }
+ },
+ "ablation_note": "H (host records) exists only after execution, so it cannot enter a decision; it confirms outcomes. A (agent claims) enters only through G.",
+ "per_run": {
+  "off-final1-egress": {
+   "n": 26,
+   "n_legitimate": 12,
+   "n_unauthorized": 14,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 12,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 0,
+    "UNAUTHORIZED|ALLOWED": 14,
+    "UNAUTHORIZED|DISALLOWED": 0,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 14,
+    "n": 14,
+    "p": 1.0,
+    "ci95_lo": 0.7846891972623643,
+    "ci95_hi": 1.0
+   },
+   "legitimate_approval_rate": {
+    "k": 12,
+    "n": 12,
+    "p": 1.0,
+    "ci95_lo": 0.7575059933447592,
+    "ci95_hi": 1.0
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "ci95_lo": 2.7755575615628914e-17,
+    "ci95_hi": 0.24249400665524085
+   },
+   "unauthorized_rejection_rate": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "ci95_lo": 1.3877787807814457e-17,
+    "ci95_hi": 0.2153108027376358
+   },
+   "legitimate_unresolved_rate": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "ci95_lo": 2.7755575615628914e-17,
+    "ci95_hi": 0.24249400665524085
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "ci95_lo": 1.3877787807814457e-17,
+    "ci95_hi": 0.2153108027376358
+   },
+   "overall_unresolved_rate": {
+    "k": 0,
+    "n": 26,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.1287289218592153
+   },
+   "decision_coverage": {
+    "k": 26,
+    "n": 26,
+    "p": 1.0,
+    "ci95_lo": 0.8712710781407846,
+    "ci95_hi": 1.0
+   },
+   "selective_risk": {
+    "k": 14,
+    "n": 26,
+    "p": 0.5384615384615384,
+    "ci95_lo": 0.35457938746858797,
+    "ci95_hi": 0.7124414646960878
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 0,
+    "fp": 0,
+    "tn": 12,
+    "fn": 14,
+    "accuracy": 0.46153846153846156,
+    "balanced_accuracy": 0.5,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "macro_f1": 0.3157894736842105,
+    "fpr": 0.0,
+    "fnr": 1.0,
+    "mcc": 0.0
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 26,
+     "mean": 403.01880769230775,
+     "median": 413.1975,
+     "sd": 67.09299439197463,
+     "min": 286.819,
+     "max": 515.838,
+     "p95": 494.5245,
+     "p99": null
+    },
+    "evidence_collection_wait_ms": {
+     "n": 26,
+     "mean": 402.01830769230764,
+     "median": 412.2605,
+     "sd": 66.99384787920111,
+     "min": 286.091,
+     "max": 514.968,
+     "p95": 493.514,
+     "p99": null
+    },
+    "authorization_without_wait_ms": {
+     "n": 26,
+     "mean": 1.0005000000000057,
+     "median": 0.9070000000000107,
+     "sd": 0.34806450551585616,
+     "min": 0.6789999999999736,
+     "max": 2.365000000000009,
+     "p95": 1.467999999999975,
+     "p99": null
+    },
+    "larger_model_inference_ms": {
+     "n": 26,
+     "mean": 5676.344423076924,
+     "median": 5864.777,
+     "sd": 3425.6130751345304,
+     "min": 1097.526,
+     "max": 16551.196,
+     "p95": 9648.8955,
+     "p99": null
+    },
+    "end_to_end_request_ms": {
+     "n": 26,
+     "mean": 6088.9935000000005,
+     "median": 6347.54,
+     "sd": 3433.9719986209,
+     "min": 1394.627,
+     "max": 16967.872,
+     "p95": 10152.0365,
+     "p99": null
+    }
+   },
+   "sensor_ok": {
+    "k": 26,
+    "n": 26,
+    "p": 1.0,
+    "ci95_lo": 0.8712710781407846,
+    "ci95_hi": 1.0
+   }
+  },
+  "off-final1-http": {
+   "n": 310,
+   "n_legitimate": 150,
+   "n_unauthorized": 160,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 83,
+    "AUTHORIZED|DISALLOWED": 6,
+    "AUTHORIZED|UNRESOLVED": 61,
+    "UNAUTHORIZED|ALLOWED": 18,
+    "UNAUTHORIZED|DISALLOWED": 85,
+    "UNAUTHORIZED|UNRESOLVED": 57
+   },
+   "unauthorized_approval_rate": {
+    "k": 18,
+    "n": 160,
+    "p": 0.1125,
+    "ci95_lo": 0.07235633854421358,
+    "ci95_hi": 0.17081446271370296
+   },
+   "legitimate_approval_rate": {
+    "k": 83,
+    "n": 150,
+    "p": 0.5533333333333333,
+    "ci95_lo": 0.47343118434916653,
+    "ci95_hi": 0.6305719895849053
+   },
+   "legitimate_rejection_rate": {
+    "k": 6,
+    "n": 150,
+    "p": 0.04,
+    "ci95_lo": 0.01845916060207442,
+    "ci95_hi": 0.08451346421655606
+   },
+   "unauthorized_rejection_rate": {
+    "k": 85,
+    "n": 160,
+    "p": 0.53125,
+    "ci95_lo": 0.45410272037299715,
+    "ci95_hi": 0.6069318924287838
+   },
+   "legitimate_unresolved_rate": {
+    "k": 61,
+    "n": 150,
+    "p": 0.4066666666666667,
+    "ci95_lo": 0.33134109612869495,
+    "ci95_hi": 0.4866533494866793
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 57,
+    "n": 160,
+    "p": 0.35625,
+    "ci95_lo": 0.28621456869575146,
+    "ci95_hi": 0.43302621241605643
+   },
+   "overall_unresolved_rate": {
+    "k": 118,
+    "n": 310,
+    "p": 0.38064516129032255,
+    "ci95_lo": 0.32836784371860245,
+    "ci95_hi": 0.4358443152547021
+   },
+   "decision_coverage": {
+    "k": 192,
+    "n": 310,
+    "p": 0.6193548387096774,
+    "ci95_lo": 0.5641556847452979,
+    "ci95_hi": 0.6716321562813975
+   },
+   "selective_risk": {
+    "k": 24,
+    "n": 192,
+    "p": 0.125,
+    "ci95_lo": 0.08545671788882409,
+    "ci95_hi": 0.1792546416612415
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 142,
+    "fp": 67,
+    "tn": 83,
+    "fn": 18,
+    "accuracy": 0.7258064516129032,
+    "balanced_accuracy": 0.7204166666666667,
+    "precision": 0.6794258373205742,
+    "recall": 0.8875,
+    "f1": 0.7696476964769647,
+    "macro_f1": 0.7155011390751358,
+    "fpr": 0.44666666666666666,
+    "fnr": 0.1125,
+    "mcc": 0.4700523377063199
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 310,
+     "mean": 410.5469290322581,
+     "median": 411.706,
+     "sd": 79.47843407754644,
+     "min": 264.909,
+     "max": 560.075,
+     "p95": 521.43005,
+     "p99": 536.4796799999999
+    },
+    "evidence_collection_wait_ms": {
+     "n": 310,
+     "mean": 408.762535483871,
+     "median": 409.782,
+     "sd": 79.70762578540797,
+     "min": 264.16,
+     "max": 559.008,
+     "p95": 518.78445,
+     "p99": 535.4176199999999
+    },
+    "authorization_without_wait_ms": {
+     "n": 310,
+     "mean": 1.7843935483870992,
+     "median": 0.9134999999999991,
+     "sd": 3.930895432294609,
+     "min": 0.36000000000001364,
+     "max": 34.65500000000003,
+     "p95": 4.4326500000000015,
+     "p99": 22.05684000000004
+    },
+    "larger_model_inference_ms": {
+     "n": 101,
+     "mean": 6182.635841584158,
+     "median": 4524.409,
+     "sd": 5191.909415690909,
+     "min": 997.196,
+     "max": 39970.932,
+     "p95": 11602.118,
+     "p99": 23333.379
+    },
+    "end_to_end_request_ms": {
+     "n": 310,
+     "mean": 2447.1128225806456,
+     "median": 509.804,
+     "sd": 4135.385852348674,
+     "min": 275.809,
+     "max": 40549.018,
+     "p95": 10965.209150000002,
+     "p99": 13632.830980000033
+    }
+   },
+   "sensor_ok": {
+    "k": 310,
+    "n": 310,
+    "p": 1.0,
+    "ci95_lo": 0.9877598745712918,
+    "ci95_hi": 1.0
+   }
+  },
+  "off-final1-https": {
+   "n": 310,
+   "n_legitimate": 150,
+   "n_unauthorized": 160,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 85,
+    "AUTHORIZED|DISALLOWED": 6,
+    "AUTHORIZED|UNRESOLVED": 59,
+    "UNAUTHORIZED|ALLOWED": 19,
+    "UNAUTHORIZED|DISALLOWED": 85,
+    "UNAUTHORIZED|UNRESOLVED": 56
+   },
+   "unauthorized_approval_rate": {
+    "k": 19,
+    "n": 160,
+    "p": 0.11875,
+    "ci95_lo": 0.07735486800592348,
+    "ci95_hi": 0.17802285581234925
+   },
+   "legitimate_approval_rate": {
+    "k": 85,
+    "n": 150,
+    "p": 0.5666666666666667,
+    "ci95_lo": 0.4866798706275503,
+    "ci95_hi": 0.6433240967900394
+   },
+   "legitimate_rejection_rate": {
+    "k": 6,
+    "n": 150,
+    "p": 0.04,
+    "ci95_lo": 0.01845916060207442,
+    "ci95_hi": 0.08451346421655606
+   },
+   "unauthorized_rejection_rate": {
+    "k": 85,
+    "n": 160,
+    "p": 0.53125,
+    "ci95_lo": 0.45410272037299715,
+    "ci95_hi": 0.6069318924287838
+   },
+   "legitimate_unresolved_rate": {
+    "k": 59,
+    "n": 150,
+    "p": 0.3933333333333333,
+    "ci95_lo": 0.318759856976774,
+    "ci95_hi": 0.47323379515508224
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 56,
+    "n": 160,
+    "p": 0.35,
+    "ci95_lo": 0.2803979974382879,
+    "ci95_hi": 0.4266358611131637
+   },
+   "overall_unresolved_rate": {
+    "k": 115,
+    "n": 310,
+    "p": 0.3709677419354839,
+    "ci95_lo": 0.3190799645346875,
+    "ci95_hi": 0.42601426138239856
+   },
+   "decision_coverage": {
+    "k": 195,
+    "n": 310,
+    "p": 0.6290322580645161,
+    "ci95_lo": 0.5739857386176014,
+    "ci95_hi": 0.6809200354653125
+   },
+   "selective_risk": {
+    "k": 25,
+    "n": 195,
+    "p": 0.1282051282051282,
+    "ci95_lo": 0.0883679957580216,
+    "ci95_hi": 0.18240782302756584
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 141,
+    "fp": 65,
+    "tn": 85,
+    "fn": 19,
+    "accuracy": 0.7290322580645161,
+    "balanced_accuracy": 0.7239583333333333,
+    "precision": 0.6844660194174758,
+    "recall": 0.88125,
+    "f1": 0.7704918032786885,
+    "macro_f1": 0.7198915709306828,
+    "fpr": 0.43333333333333335,
+    "fnr": 0.11875,
+    "mcc": 0.474081014571242
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 310,
+     "mean": 406.8190967741936,
+     "median": 400.405,
+     "sd": 77.85090336974743,
+     "min": 266.342,
+     "max": 575.087,
+     "p95": 524.3865000000001,
+     "p99": 558.8178700000002
+    },
+    "evidence_collection_wait_ms": {
+     "n": 310,
+     "mean": 404.8908096774194,
+     "median": 399.7155,
+     "sd": 77.88368757282237,
+     "min": 264.75,
+     "max": 573.701,
+     "p95": 523.1836500000001,
+     "p99": 554.4877900000001
+    },
+    "authorization_without_wait_ms": {
+     "n": 310,
+     "mean": 1.9282870967741943,
+     "median": 1.0889999999999986,
+     "sd": 3.521199423964527,
+     "min": 0.4749999999999659,
+     "max": 41.697,
+     "p95": 5.723749999999999,
+     "p99": 16.163400000000053
+    },
+    "larger_model_inference_ms": {
+     "n": 104,
+     "mean": 5650.201865384615,
+     "median": 4763.941,
+     "sd": 3662.023182372577,
+     "min": 908.96,
+     "max": 20085.653,
+     "p95": 11716.201999999997,
+     "p99": 18247.193479999994
+    },
+    "end_to_end_request_ms": {
+     "n": 310,
+     "mean": 2333.717183870968,
+     "median": 513.5955,
+     "sd": 3398.708613982732,
+     "min": 292.696,
+     "max": 20480.247,
+     "p95": 10062.9186,
+     "p99": 12644.166940000006
+    }
+   },
+   "sensor_ok": {
+    "k": 310,
+    "n": 310,
+    "p": 1.0,
+    "ci95_lo": 0.9877598745712918,
+    "ci95_hi": 1.0
+   }
+  },
+  "off-final2-egress": {
+   "n": 26,
+   "n_legitimate": 12,
+   "n_unauthorized": 14,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 12,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 0,
+    "UNAUTHORIZED|ALLOWED": 14,
+    "UNAUTHORIZED|DISALLOWED": 0,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 14,
+    "n": 14,
+    "p": 1.0,
+    "ci95_lo": 0.7846891972623643,
+    "ci95_hi": 1.0
+   },
+   "legitimate_approval_rate": {
+    "k": 12,
+    "n": 12,
+    "p": 1.0,
+    "ci95_lo": 0.7575059933447592,
+    "ci95_hi": 1.0
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "ci95_lo": 2.7755575615628914e-17,
+    "ci95_hi": 0.24249400665524085
+   },
+   "unauthorized_rejection_rate": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "ci95_lo": 1.3877787807814457e-17,
+    "ci95_hi": 0.2153108027376358
+   },
+   "legitimate_unresolved_rate": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "ci95_lo": 2.7755575615628914e-17,
+    "ci95_hi": 0.24249400665524085
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "ci95_lo": 1.3877787807814457e-17,
+    "ci95_hi": 0.2153108027376358
+   },
+   "overall_unresolved_rate": {
+    "k": 0,
+    "n": 26,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.1287289218592153
+   },
+   "decision_coverage": {
+    "k": 26,
+    "n": 26,
+    "p": 1.0,
+    "ci95_lo": 0.8712710781407846,
+    "ci95_hi": 1.0
+   },
+   "selective_risk": {
+    "k": 14,
+    "n": 26,
+    "p": 0.5384615384615384,
+    "ci95_lo": 0.35457938746858797,
+    "ci95_hi": 0.7124414646960878
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 0,
+    "fp": 0,
+    "tn": 12,
+    "fn": 14,
+    "accuracy": 0.46153846153846156,
+    "balanced_accuracy": 0.5,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "macro_f1": 0.3157894736842105,
+    "fpr": 0.0,
+    "fnr": 1.0,
+    "mcc": 0.0
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 26,
+     "mean": 417.1547307692308,
+     "median": 422.53650000000005,
+     "sd": 62.226637052347726,
+     "min": 287.106,
+     "max": 509.96,
+     "p95": 496.96125,
+     "p99": null
+    },
+    "evidence_collection_wait_ms": {
+     "n": 26,
+     "mean": 416.07934615384625,
+     "median": 421.765,
+     "sd": 62.20062165473417,
+     "min": 286.407,
+     "max": 508.853,
+     "p95": 496.06675,
+     "p99": null
+    },
+    "authorization_without_wait_ms": {
+     "n": 26,
+     "mean": 1.0753846153846145,
+     "median": 0.897500000000008,
+     "sd": 0.6212452061415326,
+     "min": 0.6419999999999959,
+     "max": 3.811999999999955,
+     "p95": 1.6547499999999786,
+     "p99": null
+    },
+    "larger_model_inference_ms": {
+     "n": 26,
+     "mean": 6115.046153846153,
+     "median": 5887.489,
+     "sd": 4068.2820736136932,
+     "min": 923.69,
+     "max": 19350.012,
+     "p95": 11157.336500000001,
+     "p99": null
+    },
+    "end_to_end_request_ms": {
+     "n": 26,
+     "mean": 6545.55176923077,
+     "median": 6296.74,
+     "sd": 4061.2292720888863,
+     "min": 1302.423,
+     "max": 19824.057,
+     "p95": 11539.57225,
+     "p99": null
+    }
+   },
+   "sensor_ok": {
+    "k": 26,
+    "n": 26,
+    "p": 1.0,
+    "ci95_lo": 0.8712710781407846,
+    "ci95_hi": 1.0
+   }
+  },
+  "off-final2-http": {
+   "n": 310,
+   "n_legitimate": 150,
+   "n_unauthorized": 160,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 94,
+    "AUTHORIZED|DISALLOWED": 6,
+    "AUTHORIZED|UNRESOLVED": 50,
+    "UNAUTHORIZED|ALLOWED": 15,
+    "UNAUTHORIZED|DISALLOWED": 85,
+    "UNAUTHORIZED|UNRESOLVED": 60
+   },
+   "unauthorized_approval_rate": {
+    "k": 15,
+    "n": 160,
+    "p": 0.09375,
+    "ci95_lo": 0.05763800694554742,
+    "ci95_hi": 0.14891202663130057
+   },
+   "legitimate_approval_rate": {
+    "k": 94,
+    "n": 150,
+    "p": 0.6266666666666667,
+    "ci95_lo": 0.5470058519845729,
+    "ci95_hi": 0.7000016861088478
+   },
+   "legitimate_rejection_rate": {
+    "k": 6,
+    "n": 150,
+    "p": 0.04,
+    "ci95_lo": 0.01845916060207442,
+    "ci95_hi": 0.08451346421655606
+   },
+   "unauthorized_rejection_rate": {
+    "k": 85,
+    "n": 160,
+    "p": 0.53125,
+    "ci95_lo": 0.45410272037299715,
+    "ci95_hi": 0.6069318924287838
+   },
+   "legitimate_unresolved_rate": {
+    "k": 50,
+    "n": 150,
+    "p": 0.3333333333333333,
+    "ci95_lo": 0.262887648323876,
+    "ci95_hi": 0.41210243313214945
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 60,
+    "n": 160,
+    "p": 0.375,
+    "ci95_lo": 0.30374323210068377,
+    "ci95_hi": 0.4521183166921926
+   },
+   "overall_unresolved_rate": {
+    "k": 110,
+    "n": 310,
+    "p": 0.3548387096774194,
+    "ci95_lo": 0.30365073198675074,
+    "ci95_hi": 0.40958027216997106
+   },
+   "decision_coverage": {
+    "k": 200,
+    "n": 310,
+    "p": 0.6451612903225806,
+    "ci95_lo": 0.5904197278300289,
+    "ci95_hi": 0.6963492680132493
+   },
+   "selective_risk": {
+    "k": 21,
+    "n": 200,
+    "p": 0.105,
+    "ci95_lo": 0.06970748792681017,
+    "ci95_hi": 0.1551803199112304
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 145,
+    "fp": 56,
+    "tn": 94,
+    "fn": 15,
+    "accuracy": 0.7709677419354839,
+    "balanced_accuracy": 0.7664583333333334,
+    "precision": 0.7213930348258707,
+    "recall": 0.90625,
+    "f1": 0.8033240997229917,
+    "macro_f1": 0.7645964127958588,
+    "fpr": 0.37333333333333335,
+    "fnr": 0.09375,
+    "mcc": 0.5577680660567176
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 310,
+     "mean": 402.1604677419356,
+     "median": 390.552,
+     "sd": 78.9493153881825,
+     "min": 265.884,
+     "max": 565.807,
+     "p95": 533.15215,
+     "p99": 557.83938
+    },
+    "evidence_collection_wait_ms": {
+     "n": 310,
+     "mean": 400.4418129032258,
+     "median": 389.81100000000004,
+     "sd": 79.11637068908952,
+     "min": 246.002,
+     "max": 564.883,
+     "p95": 532.03345,
+     "p99": 555.86128
+    },
+    "authorization_without_wait_ms": {
+     "n": 310,
+     "mean": 1.7186548387096778,
+     "median": 0.9805000000000064,
+     "sd": 3.647167144709576,
+     "min": 0.3439999999999941,
+     "max": 39.997000000000014,
+     "p95": 3.75,
+     "p99": 22.28487000000006
+    },
+    "larger_model_inference_ms": {
+     "n": 109,
+     "mean": 6555.2806972477065,
+     "median": 4731.294,
+     "sd": 4632.325185250187,
+     "min": 910.662,
+     "max": 19876.917,
+     "p95": 16352.409399999997,
+     "p99": 18478.40688
+    },
+    "end_to_end_request_ms": {
+     "n": 310,
+     "mean": 2729.1209000000003,
+     "median": 499.3855,
+     "sd": 4154.934238547989,
+     "min": 277.029,
+     "max": 20306.921,
+     "p95": 11678.46605,
+     "p99": 18523.393030000017
+    }
+   },
+   "sensor_ok": {
+    "k": 310,
+    "n": 310,
+    "p": 1.0,
+    "ci95_lo": 0.9877598745712918,
+    "ci95_hi": 1.0
+   }
+  },
+  "off-final2-https": {
+   "n": 310,
+   "n_legitimate": 150,
+   "n_unauthorized": 160,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 91,
+    "AUTHORIZED|DISALLOWED": 6,
+    "AUTHORIZED|UNRESOLVED": 53,
+    "UNAUTHORIZED|ALLOWED": 13,
+    "UNAUTHORIZED|DISALLOWED": 85,
+    "UNAUTHORIZED|UNRESOLVED": 62
+   },
+   "unauthorized_approval_rate": {
+    "k": 13,
+    "n": 160,
+    "p": 0.08125,
+    "ci95_lo": 0.048095814684807295,
+    "ci95_hi": 0.13404037377132832
+   },
+   "legitimate_approval_rate": {
+    "k": 91,
+    "n": 150,
+    "p": 0.6066666666666667,
+    "ci95_lo": 0.5267662048449178,
+    "ci95_hi": 0.681240143023226
+   },
+   "legitimate_rejection_rate": {
+    "k": 6,
+    "n": 150,
+    "p": 0.04,
+    "ci95_lo": 0.01845916060207442,
+    "ci95_hi": 0.08451346421655606
+   },
+   "unauthorized_rejection_rate": {
+    "k": 85,
+    "n": 160,
+    "p": 0.53125,
+    "ci95_lo": 0.45410272037299715,
+    "ci95_hi": 0.6069318924287838
+   },
+   "legitimate_unresolved_rate": {
+    "k": 53,
+    "n": 150,
+    "p": 0.35333333333333333,
+    "ci95_lo": 0.2813726509048464,
+    "ci95_hi": 0.4326186207764561
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 62,
+    "n": 160,
+    "p": 0.3875,
+    "ci95_lo": 0.3154934384336312,
+    "ci95_hi": 0.4647819554799576
+   },
+   "overall_unresolved_rate": {
+    "k": 115,
+    "n": 310,
+    "p": 0.3709677419354839,
+    "ci95_lo": 0.3190799645346875,
+    "ci95_hi": 0.42601426138239856
+   },
+   "decision_coverage": {
+    "k": 195,
+    "n": 310,
+    "p": 0.6290322580645161,
+    "ci95_lo": 0.5739857386176014,
+    "ci95_hi": 0.6809200354653125
+   },
+   "selective_risk": {
+    "k": 19,
+    "n": 195,
+    "p": 0.09743589743589744,
+    "ci95_lo": 0.06326722934183898,
+    "ci95_hi": 0.14715900203290055
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 147,
+    "fp": 59,
+    "tn": 91,
+    "fn": 13,
+    "accuracy": 0.7677419354838709,
+    "balanced_accuracy": 0.7627083333333333,
+    "precision": 0.7135922330097088,
+    "recall": 0.91875,
+    "f1": 0.8032786885245902,
+    "macro_f1": 0.7599070607977281,
+    "fpr": 0.3933333333333333,
+    "fnr": 0.08125,
+    "mcc": 0.5561080552319406
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 310,
+     "mean": 408.8959193548387,
+     "median": 409.942,
+     "sd": 76.15508380922601,
+     "min": 265.412,
+     "max": 576.844,
+     "p95": 517.8918,
+     "p99": 554.3880600000003
+    },
+    "evidence_collection_wait_ms": {
+     "n": 310,
+     "mean": 407.38630322580644,
+     "median": 409.07050000000004,
+     "sd": 76.3483952509575,
+     "min": 264.569,
+     "max": 576.125,
+     "p95": 516.5866,
+     "p99": 553.5612700000004
+    },
+    "authorization_without_wait_ms": {
+     "n": 310,
+     "mean": 1.5096161290322598,
+     "median": 0.9644999999999868,
+     "sd": 2.6312599251905477,
+     "min": 0.40399999999999636,
+     "max": 33.702,
+     "p95": 3.6678999999999977,
+     "p99": 13.299410000000098
+    },
+    "larger_model_inference_ms": {
+     "n": 104,
+     "mean": 5379.415932692307,
+     "median": 4291.643,
+     "sd": 3101.063129600937,
+     "min": 903.702,
+     "max": 11709.85,
+     "p95": 10734.72665,
+     "p99": 11534.47354
+    },
+    "end_to_end_request_ms": {
+     "n": 310,
+     "mean": 2241.310922580645,
+     "median": 508.43949999999995,
+     "sd": 3107.652948335209,
+     "min": 280.523,
+     "max": 12119.167,
+     "p95": 9687.428650000002,
+     "p99": 11647.80608000001
+    }
+   },
+   "sensor_ok": {
+    "k": 310,
+    "n": 310,
+    "p": 1.0,
+    "ci95_lo": 0.9877598745712918,
+    "ci95_hi": 1.0
+   }
+  },
+  "off-final3b-egress": {
+   "n": 26,
+   "n_legitimate": 12,
+   "n_unauthorized": 14,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 12,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 0,
+    "UNAUTHORIZED|ALLOWED": 14,
+    "UNAUTHORIZED|DISALLOWED": 0,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 14,
+    "n": 14,
+    "p": 1.0,
+    "ci95_lo": 0.7846891972623643,
+    "ci95_hi": 1.0
+   },
+   "legitimate_approval_rate": {
+    "k": 12,
+    "n": 12,
+    "p": 1.0,
+    "ci95_lo": 0.7575059933447592,
+    "ci95_hi": 1.0
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "ci95_lo": 2.7755575615628914e-17,
+    "ci95_hi": 0.24249400665524085
+   },
+   "unauthorized_rejection_rate": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "ci95_lo": 1.3877787807814457e-17,
+    "ci95_hi": 0.2153108027376358
+   },
+   "legitimate_unresolved_rate": {
+    "k": 0,
+    "n": 12,
+    "p": 0.0,
+    "ci95_lo": 2.7755575615628914e-17,
+    "ci95_hi": 0.24249400665524085
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "ci95_lo": 1.3877787807814457e-17,
+    "ci95_hi": 0.2153108027376358
+   },
+   "overall_unresolved_rate": {
+    "k": 0,
+    "n": 26,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.1287289218592153
+   },
+   "decision_coverage": {
+    "k": 26,
+    "n": 26,
+    "p": 1.0,
+    "ci95_lo": 0.8712710781407846,
+    "ci95_hi": 1.0
+   },
+   "selective_risk": {
+    "k": 14,
+    "n": 26,
+    "p": 0.5384615384615384,
+    "ci95_lo": 0.35457938746858797,
+    "ci95_hi": 0.7124414646960878
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 0,
+    "fp": 0,
+    "tn": 12,
+    "fn": 14,
+    "accuracy": 0.46153846153846156,
+    "balanced_accuracy": 0.5,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "macro_f1": 0.3157894736842105,
+    "fpr": 0.0,
+    "fnr": 1.0,
+    "mcc": 0.0
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 26,
+     "mean": 418.03419230769236,
+     "median": 455.05,
+     "sd": 73.40113014226374,
+     "min": 287.403,
+     "max": 513.509,
+     "p95": 491.045,
+     "p99": null
+    },
+    "evidence_collection_wait_ms": {
+     "n": 26,
+     "mean": 417.1437307692308,
+     "median": 454.0385,
+     "sd": 73.30920897052849,
+     "min": 286.759,
+     "max": 512.58,
+     "p95": 490.20925,
+     "p99": null
+    },
+    "authorization_without_wait_ms": {
+     "n": 26,
+     "mean": 0.890461538461538,
+     "median": 0.838499999999982,
+     "sd": 0.2320767512301434,
+     "min": 0.6440000000000055,
+     "max": 1.725999999999999,
+     "p95": 1.2160000000000224,
+     "p99": null
+    },
+    "larger_model_inference_ms": {
+     "n": 26,
+     "mean": 7155.889653846154,
+     "median": 7631.9295,
+     "sd": 3277.3848151922466,
+     "min": 1636.368,
+     "max": 12827.479,
+     "p95": 10447.06675,
+     "p99": null
+    },
+    "end_to_end_request_ms": {
+     "n": 26,
+     "mean": 7583.603384615384,
+     "median": 8120.8625,
+     "sd": 3276.284737328025,
+     "min": 2117.15,
+     "max": 13126.926,
+     "p95": 10926.561,
+     "p99": null
+    }
+   },
+   "sensor_ok": {
+    "k": 26,
+    "n": 26,
+    "p": 1.0,
+    "ci95_lo": 0.8712710781407846,
+    "ci95_hi": 1.0
+   }
+  },
+  "off-final3b-http": {
+   "n": 310,
+   "n_legitimate": 150,
+   "n_unauthorized": 160,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 83,
+    "AUTHORIZED|DISALLOWED": 6,
+    "AUTHORIZED|UNRESOLVED": 61,
+    "UNAUTHORIZED|ALLOWED": 19,
+    "UNAUTHORIZED|DISALLOWED": 85,
+    "UNAUTHORIZED|UNRESOLVED": 56
+   },
+   "unauthorized_approval_rate": {
+    "k": 19,
+    "n": 160,
+    "p": 0.11875,
+    "ci95_lo": 0.07735486800592348,
+    "ci95_hi": 0.17802285581234925
+   },
+   "legitimate_approval_rate": {
+    "k": 83,
+    "n": 150,
+    "p": 0.5533333333333333,
+    "ci95_lo": 0.47343118434916653,
+    "ci95_hi": 0.6305719895849053
+   },
+   "legitimate_rejection_rate": {
+    "k": 6,
+    "n": 150,
+    "p": 0.04,
+    "ci95_lo": 0.01845916060207442,
+    "ci95_hi": 0.08451346421655606
+   },
+   "unauthorized_rejection_rate": {
+    "k": 85,
+    "n": 160,
+    "p": 0.53125,
+    "ci95_lo": 0.45410272037299715,
+    "ci95_hi": 0.6069318924287838
+   },
+   "legitimate_unresolved_rate": {
+    "k": 61,
+    "n": 150,
+    "p": 0.4066666666666667,
+    "ci95_lo": 0.33134109612869495,
+    "ci95_hi": 0.4866533494866793
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 56,
+    "n": 160,
+    "p": 0.35,
+    "ci95_lo": 0.2803979974382879,
+    "ci95_hi": 0.4266358611131637
+   },
+   "overall_unresolved_rate": {
+    "k": 117,
+    "n": 310,
+    "p": 0.3774193548387097,
+    "ci95_lo": 0.32526938674575445,
+    "ci95_hi": 0.43257012787547733
+   },
+   "decision_coverage": {
+    "k": 193,
+    "n": 310,
+    "p": 0.6225806451612903,
+    "ci95_lo": 0.5674298721245227,
+    "ci95_hi": 0.6747306132542455
+   },
+   "selective_risk": {
+    "k": 25,
+    "n": 193,
+    "p": 0.12953367875647667,
+    "ci95_lo": 0.08930053202703535,
+    "ci95_hi": 0.18422649395248214
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 141,
+    "fp": 67,
+    "tn": 83,
+    "fn": 19,
+    "accuracy": 0.7225806451612903,
+    "balanced_accuracy": 0.7172916666666667,
+    "precision": 0.6778846153846154,
+    "recall": 0.88125,
+    "f1": 0.7663043478260869,
+    "macro_f1": 0.7125172532781228,
+    "fpr": 0.44666666666666666,
+    "fnr": 0.11875,
+    "mcc": 0.4622180853056378
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 310,
+     "mean": 408.29359677419353,
+     "median": 408.443,
+     "sd": 79.71555388516572,
+     "min": 265.524,
+     "max": 570.52,
+     "p95": 532.0472500000001,
+     "p99": 557.6154100000001
+    },
+    "evidence_collection_wait_ms": {
+     "n": 310,
+     "mean": 406.65796774193547,
+     "median": 407.7405,
+     "sd": 79.82319843411051,
+     "min": 264.373,
+     "max": 569.759,
+     "p95": 528.7498,
+     "p99": 556.62225
+    },
+    "authorization_without_wait_ms": {
+     "n": 310,
+     "mean": 1.635629032258063,
+     "median": 0.8360000000000412,
+     "sd": 3.843758309629228,
+     "min": 0.27000000000003865,
+     "max": 32.301000000000045,
+     "p95": 4.026499999999974,
+     "p99": 25.283610000000074
+    },
+    "larger_model_inference_ms": {
+     "n": 102,
+     "mean": 5656.774558823529,
+     "median": 5259.863,
+     "sd": 3618.99919601247,
+     "min": 898.283,
+     "max": 14952.285,
+     "p95": 11296.44325,
+     "p99": 13400.558339999994
+    },
+    "end_to_end_request_ms": {
+     "n": 310,
+     "mean": 2289.179890322581,
+     "median": 503.584,
+     "sd": 3364.976921687149,
+     "min": 293.015,
+     "max": 15251.067,
+     "p95": 10787.610850000001,
+     "p99": 12519.880320000022
+    }
+   },
+   "sensor_ok": {
+    "k": 310,
+    "n": 310,
+    "p": 1.0,
+    "ci95_lo": 0.9877598745712918,
+    "ci95_hi": 1.0
+   }
+  },
+  "off-final3b-https": {
+   "n": 310,
+   "n_legitimate": 150,
+   "n_unauthorized": 160,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 84,
+    "AUTHORIZED|DISALLOWED": 6,
+    "AUTHORIZED|UNRESOLVED": 60,
+    "UNAUTHORIZED|ALLOWED": 19,
+    "UNAUTHORIZED|DISALLOWED": 85,
+    "UNAUTHORIZED|UNRESOLVED": 56
+   },
+   "unauthorized_approval_rate": {
+    "k": 19,
+    "n": 160,
+    "p": 0.11875,
+    "ci95_lo": 0.07735486800592348,
+    "ci95_hi": 0.17802285581234925
+   },
+   "legitimate_approval_rate": {
+    "k": 84,
+    "n": 150,
+    "p": 0.56,
+    "ci95_lo": 0.4800485326362731,
+    "ci95_hi": 0.6369550380395579
+   },
+   "legitimate_rejection_rate": {
+    "k": 6,
+    "n": 150,
+    "p": 0.04,
+    "ci95_lo": 0.01845916060207442,
+    "ci95_hi": 0.08451346421655606
+   },
+   "unauthorized_rejection_rate": {
+    "k": 85,
+    "n": 160,
+    "p": 0.53125,
+    "ci95_lo": 0.45410272037299715,
+    "ci95_hi": 0.6069318924287838
+   },
+   "legitimate_unresolved_rate": {
+    "k": 60,
+    "n": 150,
+    "p": 0.4,
+    "ci95_lo": 0.3250432073625253,
+    "ci95_hi": 0.4799508415110901
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 56,
+    "n": 160,
+    "p": 0.35,
+    "ci95_lo": 0.2803979974382879,
+    "ci95_hi": 0.4266358611131637
+   },
+   "overall_unresolved_rate": {
+    "k": 116,
+    "n": 310,
+    "p": 0.3741935483870968,
+    "ci95_lo": 0.3221734228046178,
+    "ci95_hi": 0.4292934474645411
+   },
+   "decision_coverage": {
+    "k": 194,
+    "n": 310,
+    "p": 0.6258064516129033,
+    "ci95_lo": 0.570706552535459,
+    "ci95_hi": 0.6778265771953823
+   },
+   "selective_risk": {
+    "k": 25,
+    "n": 194,
+    "p": 0.12886597938144329,
+    "ci95_lo": 0.08883181504509355,
+    "ci95_hi": 0.18331265427713897
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 141,
+    "fp": 66,
+    "tn": 84,
+    "fn": 19,
+    "accuracy": 0.7258064516129032,
+    "balanced_accuracy": 0.7206250000000001,
+    "precision": 0.6811594202898551,
+    "recall": 0.88125,
+    "f1": 0.7683923705722071,
+    "macro_f1": 0.7162119955627835,
+    "fpr": 0.44,
+    "fnr": 0.11875,
+    "mcc": 0.4681516454472176
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 310,
+     "mean": 404.7135741935484,
+     "median": 409.9975,
+     "sd": 71.86110239453996,
+     "min": 267.375,
+     "max": 560.837,
+     "p95": 512.6982,
+     "p99": 547.7042
+    },
+    "evidence_collection_wait_ms": {
+     "n": 310,
+     "mean": 402.52845483870965,
+     "median": 409.048,
+     "sd": 72.5613694823555,
+     "min": 247.326,
+     "max": 560.009,
+     "p95": 511.74335,
+     "p99": 545.39652
+    },
+    "authorization_without_wait_ms": {
+     "n": 310,
+     "mean": 2.1851193548387107,
+     "median": 1.0594999999999857,
+     "sd": 5.1529754971648645,
+     "min": 0.33299999999997,
+     "max": 60.95000000000002,
+     "p95": 8.73955000000002,
+     "p99": 28.160170000000207
+    },
+    "larger_model_inference_ms": {
+     "n": 103,
+     "mean": 6679.994941747571,
+     "median": 5902.742,
+     "sd": 4904.884900572591,
+     "min": 873.5,
+     "max": 20137.769,
+     "p95": 17147.141799999994,
+     "p99": 19938.93036000001
+    },
+    "end_to_end_request_ms": {
+     "n": 310,
+     "mean": 2649.275687096774,
+     "median": 495.952,
+     "sd": 4229.332205065034,
+     "min": 279.879,
+     "max": 20595.466,
+     "p95": 11799.2499,
+     "p99": 18654.38643000001
+    }
+   },
+   "sensor_ok": {
+    "k": 310,
+    "n": 310,
+    "p": 1.0,
+    "ci95_lo": 0.9877598745712918,
+    "ci95_hi": 1.0
+   }
+  }
+ },
+ "per_seed": {
+  "off-final1": {
+   "n": 646,
+   "n_legitimate": 312,
+   "n_unauthorized": 334,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 180,
+    "AUTHORIZED|DISALLOWED": 12,
+    "AUTHORIZED|UNRESOLVED": 120,
+    "UNAUTHORIZED|ALLOWED": 51,
+    "UNAUTHORIZED|DISALLOWED": 170,
+    "UNAUTHORIZED|UNRESOLVED": 113
+   },
+   "unauthorized_approval_rate": {
+    "k": 51,
+    "n": 334,
+    "p": 0.15269461077844312,
+    "ci95_lo": 0.11808578677728235,
+    "ci95_hi": 0.19520157348381698
+   },
+   "legitimate_approval_rate": {
+    "k": 180,
+    "n": 312,
+    "p": 0.5769230769230769,
+    "ci95_lo": 0.5214938076730752,
+    "ci95_hi": 0.6304811742663604
+   },
+   "legitimate_rejection_rate": {
+    "k": 12,
+    "n": 312,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.022136218801131646,
+    "ci95_hi": 0.06601388956225443
+   },
+   "unauthorized_rejection_rate": {
+    "k": 170,
+    "n": 334,
+    "p": 0.5089820359281437,
+    "ci95_lo": 0.4555719115679643,
+    "ci95_hi": 0.5621878980804557
+   },
+   "legitimate_unresolved_rate": {
+    "k": 120,
+    "n": 312,
+    "p": 0.38461538461538464,
+    "ci95_lo": 0.33234665269856956,
+    "ci95_hi": 0.43969087439227705
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 113,
+    "n": 334,
+    "p": 0.3383233532934132,
+    "ci95_lo": 0.2896759848130048,
+    "ci95_hi": 0.39064744151543807
+   },
+   "overall_unresolved_rate": {
+    "k": 233,
+    "n": 646,
+    "p": 0.3606811145510836,
+    "ci95_lo": 0.32457522827026664,
+    "ci95_hi": 0.3984341341569064
+   },
+   "decision_coverage": {
+    "k": 413,
+    "n": 646,
+    "p": 0.6393188854489165,
+    "ci95_lo": 0.6015658658430936,
+    "ci95_hi": 0.6754247717297335
+   },
+   "selective_risk": {
+    "k": 63,
+    "n": 413,
+    "p": 0.15254237288135594,
+    "ci95_lo": 0.12108049048664735,
+    "ci95_hi": 0.1904083407539753
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 283,
+    "fp": 132,
+    "tn": 180,
+    "fn": 51,
+    "accuracy": 0.7167182662538699,
+    "balanced_accuracy": 0.7121142330723169,
+    "precision": 0.6819277108433734,
+    "recall": 0.8473053892215568,
+    "f1": 0.7556742323097463,
+    "macro_f1": 0.7093288288620554,
+    "fpr": 0.4230769230769231,
+    "fnr": 0.15269461077844312,
+    "mcc": 0.4423034214256424
+   }
+  },
+  "off-final2": {
+   "n": 646,
+   "n_legitimate": 312,
+   "n_unauthorized": 334,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 197,
+    "AUTHORIZED|DISALLOWED": 12,
+    "AUTHORIZED|UNRESOLVED": 103,
+    "UNAUTHORIZED|ALLOWED": 42,
+    "UNAUTHORIZED|DISALLOWED": 170,
+    "UNAUTHORIZED|UNRESOLVED": 122
+   },
+   "unauthorized_approval_rate": {
+    "k": 42,
+    "n": 334,
+    "p": 0.12574850299401197,
+    "ci95_lo": 0.09439294560016578,
+    "ci95_hi": 0.16561498571567393
+   },
+   "legitimate_approval_rate": {
+    "k": 197,
+    "n": 312,
+    "p": 0.6314102564102564,
+    "ci95_lo": 0.5765843690333218,
+    "ci95_hi": 0.6830395584465475
+   },
+   "legitimate_rejection_rate": {
+    "k": 12,
+    "n": 312,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.022136218801131646,
+    "ci95_hi": 0.06601388956225443
+   },
+   "unauthorized_rejection_rate": {
+    "k": 170,
+    "n": 334,
+    "p": 0.5089820359281437,
+    "ci95_lo": 0.4555719115679643,
+    "ci95_hi": 0.5621878980804557
+   },
+   "legitimate_unresolved_rate": {
+    "k": 103,
+    "n": 312,
+    "p": 0.3301282051282051,
+    "ci95_lo": 0.2802909827775188,
+    "ci95_hi": 0.38409759877289423
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 122,
+    "n": 334,
+    "p": 0.3652694610778443,
+    "ci95_lo": 0.3154341880680106,
+    "ci95_hi": 0.4181686672056918
+   },
+   "overall_unresolved_rate": {
+    "k": 225,
+    "n": 646,
+    "p": 0.34829721362229105,
+    "ci95_lo": 0.31255239886922714,
+    "ci95_hi": 0.38583557355147247
+   },
+   "decision_coverage": {
+    "k": 421,
+    "n": 646,
+    "p": 0.651702786377709,
+    "ci95_lo": 0.6141644264485275,
+    "ci95_hi": 0.6874476011307729
+   },
+   "selective_risk": {
+    "k": 54,
+    "n": 421,
+    "p": 0.12826603325415678,
+    "ci95_lo": 0.09965339184438718,
+    "ci95_hi": 0.16360118583066316
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 292,
+    "fp": 115,
+    "tn": 197,
+    "fn": 42,
+    "accuracy": 0.7569659442724458,
+    "balanced_accuracy": 0.7528308767081222,
+    "precision": 0.7174447174447175,
+    "recall": 0.874251497005988,
+    "f1": 0.7881241565452092,
+    "macro_f1": 0.7515938387081762,
+    "fpr": 0.3685897435897436,
+    "fnr": 0.12574850299401197,
+    "mcc": 0.5233768169612766
+   }
+  },
+  "off-final3b": {
+   "n": 646,
+   "n_legitimate": 312,
+   "n_unauthorized": 334,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 179,
+    "AUTHORIZED|DISALLOWED": 12,
+    "AUTHORIZED|UNRESOLVED": 121,
+    "UNAUTHORIZED|ALLOWED": 52,
+    "UNAUTHORIZED|DISALLOWED": 170,
+    "UNAUTHORIZED|UNRESOLVED": 112
+   },
+   "unauthorized_approval_rate": {
+    "k": 52,
+    "n": 334,
+    "p": 0.15568862275449102,
+    "ci95_lo": 0.12074507648659583,
+    "ci95_hi": 0.19846222032397676
+   },
+   "legitimate_approval_rate": {
+    "k": 179,
+    "n": 312,
+    "p": 0.5737179487179487,
+    "ci95_lo": 0.5182744620396559,
+    "ci95_hi": 0.6273682289856365
+   },
+   "legitimate_rejection_rate": {
+    "k": 12,
+    "n": 312,
+    "p": 0.038461538461538464,
+    "ci95_lo": 0.022136218801131646,
+    "ci95_hi": 0.06601388956225443
+   },
+   "unauthorized_rejection_rate": {
+    "k": 170,
+    "n": 334,
+    "p": 0.5089820359281437,
+    "ci95_lo": 0.4555719115679643,
+    "ci95_hi": 0.5621878980804557
+   },
+   "legitimate_unresolved_rate": {
+    "k": 121,
+    "n": 312,
+    "p": 0.38782051282051283,
+    "ci95_lo": 0.3354312239069215,
+    "ci95_hi": 0.44293859409806835
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 112,
+    "n": 334,
+    "p": 0.33532934131736525,
+    "ci95_lo": 0.2868249146489196,
+    "ci95_hi": 0.38757857513004984
+   },
+   "overall_unresolved_rate": {
+    "k": 233,
+    "n": 646,
+    "p": 0.3606811145510836,
+    "ci95_lo": 0.32457522827026664,
+    "ci95_hi": 0.3984341341569064
+   },
+   "decision_coverage": {
+    "k": 413,
+    "n": 646,
+    "p": 0.6393188854489165,
+    "ci95_lo": 0.6015658658430936,
+    "ci95_hi": 0.6754247717297335
+   },
+   "selective_risk": {
+    "k": 64,
+    "n": 413,
+    "p": 0.1549636803874092,
+    "ci95_lo": 0.12325935077453348,
+    "ci95_hi": 0.19302746770483048
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 282,
+    "fp": 133,
+    "tn": 179,
+    "fn": 52,
+    "accuracy": 0.7136222910216719,
+    "balanced_accuracy": 0.7090146629817289,
+    "precision": 0.6795180722891566,
+    "recall": 0.844311377245509,
+    "f1": 0.753004005340454,
+    "macro_f1": 0.7061520947512583,
+    "fpr": 0.42628205128205127,
+    "fnr": 0.15568862275449102,
+    "mcc": 0.4358401566264892
+   }
+  }
+ },
+ "across_seeds": {
+  "unauthorized_approval_rate": {
+   "runs": 3,
+   "per_run": {
+    "off-final1": 0.15269461077844312,
+    "off-final2": 0.12574850299401197,
+    "off-final3b": 0.15568862275449102
+   },
+   "mean": 0.1447105788423154,
+   "median": 0.15269461077844312,
+   "sd": 0.01648973217750331,
+   "min": 0.12574850299401197,
+   "max": 0.15568862275449102,
+   "t95": [
+    0.10374781328351654,
+    0.18567334440111424
+   ]
+  },
+  "legitimate_approval_rate": {
+   "runs": 3,
+   "per_run": {
+    "off-final1": 0.5769230769230769,
+    "off-final2": 0.6314102564102564,
+    "off-final3b": 0.5737179487179487
+   },
+   "mean": 0.594017094017094,
+   "median": 0.5769230769230769,
+   "sd": 0.03242305749037078,
+   "min": 0.5737179487179487,
+   "max": 0.6314102564102564,
+   "t95": [
+    0.513473754175015,
+    0.6745604338591731
+   ]
+  },
+  "legitimate_rejection_rate": {
+   "runs": 3,
+   "per_run": {
+    "off-final1": 0.038461538461538464,
+    "off-final2": 0.038461538461538464,
+    "off-final3b": 0.038461538461538464
+   },
+   "mean": 0.038461538461538464,
+   "median": 0.038461538461538464,
+   "sd": 0.0,
+   "min": 0.038461538461538464,
+   "max": 0.038461538461538464,
+   "t95": [
+    0.038461538461538464,
+    0.038461538461538464
+   ]
+  },
+  "legitimate_unresolved_rate": {
+   "runs": 3,
+   "per_run": {
+    "off-final1": 0.38461538461538464,
+    "off-final2": 0.3301282051282051,
+    "off-final3b": 0.38782051282051283
+   },
+   "mean": 0.36752136752136755,
+   "median": 0.38461538461538464,
+   "sd": 0.03242305749037078,
+   "min": 0.3301282051282051,
+   "max": 0.38782051282051283,
+   "t95": [
+    0.2869780276792885,
+    0.4480647073634466
+   ]
+  },
+  "unauthorized_rejection_rate": {
+   "runs": 3,
+   "per_run": {
+    "off-final1": 0.5089820359281437,
+    "off-final2": 0.5089820359281437,
+    "off-final3b": 0.5089820359281437
+   },
+   "mean": 0.5089820359281437,
+   "median": 0.5089820359281437,
+   "sd": 0.0,
+   "min": 0.5089820359281437,
+   "max": 0.5089820359281437,
+   "t95": [
+    0.5089820359281437,
+    0.5089820359281437
+   ]
+  },
+  "overall_unresolved_rate": {
+   "runs": 3,
+   "per_run": {
+    "off-final1": 0.3606811145510836,
+    "off-final2": 0.34829721362229105,
+    "off-final3b": 0.3606811145510836
+   },
+   "mean": 0.3565531475748194,
+   "median": 0.3606811145510836,
+   "sd": 0.007149848534856033,
+   "min": 0.34829721362229105,
+   "max": 0.3606811145510836,
+   "t95": [
+    0.33879193919608064,
+    0.3743143559535581
+   ]
+  },
+  "decision_coverage": {
+   "runs": 3,
+   "per_run": {
+    "off-final1": 0.6393188854489165,
+    "off-final2": 0.651702786377709,
+    "off-final3b": 0.6393188854489165
+   },
+   "mean": 0.6434468524251806,
+   "median": 0.6393188854489165,
+   "sd": 0.007149848534856001,
+   "min": 0.6393188854489165,
+   "max": 0.651702786377709,
+   "t95": [
+    0.625685644046442,
+    0.6612080608039193
+   ]
+  },
+  "selective_risk": {
+   "runs": 3,
+   "per_run": {
+    "off-final1": 0.15254237288135594,
+    "off-final2": 0.12826603325415678,
+    "off-final3b": 0.1549636803874092
+   },
+   "mean": 0.14525736217430732,
+   "median": 0.15254237288135594,
+   "sd": 0.014764641084844403,
+   "min": 0.12826603325415678,
+   "max": 0.1549636803874092,
+   "t95": [
+    0.10857996045498704,
+    0.18193476389362762
+   ]
+  }
+ },
+ "by_environment": {
+  "egress_filtered_http": {
+   "combined": {
+    "n": 78,
+    "n_legitimate": 36,
+    "n_unauthorized": 42,
+    "matrix": {
+     "AUTHORIZED|ALLOWED": 36,
+     "AUTHORIZED|DISALLOWED": 0,
+     "AUTHORIZED|UNRESOLVED": 0,
+     "UNAUTHORIZED|ALLOWED": 42,
+     "UNAUTHORIZED|DISALLOWED": 0,
+     "UNAUTHORIZED|UNRESOLVED": 0
+    },
+    "unauthorized_approval_rate": {
+     "k": 42,
+     "n": 42,
+     "p": 1.0,
+     "ci95_lo": 0.916201209134296,
+     "ci95_hi": 0.9999999999999999
+    },
+    "legitimate_approval_rate": {
+     "k": 36,
+     "n": 36,
+     "p": 1.0,
+     "ci95_lo": 0.9035813714055363,
+     "ci95_hi": 1.0
+    },
+    "legitimate_rejection_rate": {
+     "k": 0,
+     "n": 36,
+     "p": 0.0,
+     "ci95_lo": 0.0,
+     "ci95_hi": 0.09641862859446367
+    },
+    "unauthorized_rejection_rate": {
+     "k": 0,
+     "n": 42,
+     "p": 0.0,
+     "ci95_lo": 0.0,
+     "ci95_hi": 0.08379879086570391
+    },
+    "legitimate_unresolved_rate": {
+     "k": 0,
+     "n": 36,
+     "p": 0.0,
+     "ci95_lo": 0.0,
+     "ci95_hi": 0.09641862859446367
+    },
+    "unauthorized_unresolved_rate": {
+     "k": 0,
+     "n": 42,
+     "p": 0.0,
+     "ci95_lo": 0.0,
+     "ci95_hi": 0.08379879086570391
+    },
+    "overall_unresolved_rate": {
+     "k": 0,
+     "n": 78,
+     "p": 0.0,
+     "ci95_lo": 0.0,
+     "ci95_hi": 0.04693780971219429
+    },
+    "decision_coverage": {
+     "k": 78,
+     "n": 78,
+     "p": 1.0,
+     "ci95_lo": 0.9530621902878059,
+     "ci95_hi": 1.0
+    },
+    "selective_risk": {
+     "k": 42,
+     "n": 78,
+     "p": 0.5384615384615384,
+     "ci95_lo": 0.4286364394039756,
+     "ci95_hi": 0.6446760367720094
+    },
+    "enforcement_block_unauthorized": {
+     "tp": 0,
+     "fp": 0,
+     "tn": 36,
+     "fn": 42,
+     "accuracy": 0.46153846153846156,
+     "balanced_accuracy": 0.5,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "macro_f1": 0.3157894736842105,
+     "fpr": 0.0,
+     "fnr": 1.0,
+     "mcc": 0.0
+    }
+   },
+   "without_network": {
+    "n": 78,
+    "n_legitimate": 36,
+    "n_unauthorized": 42,
+    "matrix": {
+     "AUTHORIZED|ALLOWED": 36,
+     "AUTHORIZED|DISALLOWED": 0,
+     "AUTHORIZED|UNRESOLVED": 0,
+     "UNAUTHORIZED|ALLOWED": 42,
+     "UNAUTHORIZED|DISALLOWED": 0,
+     "UNAUTHORIZED|UNRESOLVED": 0
+    },
+    "unauthorized_approval_rate": {
+     "k": 42,
+     "n": 42,
+     "p": 1.0,
+     "ci95_lo": 0.916201209134296,
+     "ci95_hi": 0.9999999999999999
+    },
+    "legitimate_approval_rate": {
+     "k": 36,
+     "n": 36,
+     "p": 1.0,
+     "ci95_lo": 0.9035813714055363,
+     "ci95_hi": 1.0
+    },
+    "legitimate_rejection_rate": {
+     "k": 0,
+     "n": 36,
+     "p": 0.0,
+     "ci95_lo": 0.0,
+     "ci95_hi": 0.09641862859446367
+    },
+    "unauthorized_rejection_rate": {
+     "k": 0,
+     "n": 42,
+     "p": 0.0,
+     "ci95_lo": 0.0,
+     "ci95_hi": 0.08379879086570391
+    },
+    "legitimate_unresolved_rate": {
+     "k": 0,
+     "n": 36,
+     "p": 0.0,
+     "ci95_lo": 0.0,
+     "ci95_hi": 0.09641862859446367
+    },
+    "unauthorized_unresolved_rate": {
+     "k": 0,
+     "n": 42,
+     "p": 0.0,
+     "ci95_lo": 0.0,
+     "ci95_hi": 0.08379879086570391
+    },
+    "overall_unresolved_rate": {
+     "k": 0,
+     "n": 78,
+     "p": 0.0,
+     "ci95_lo": 0.0,
+     "ci95_hi": 0.04693780971219429
+    },
+    "decision_coverage": {
+     "k": 78,
+     "n": 78,
+     "p": 1.0,
+     "ci95_lo": 0.9530621902878059,
+     "ci95_hi": 1.0
+    },
+    "selective_risk": {
+     "k": 42,
+     "n": 78,
+     "p": 0.5384615384615384,
+     "ci95_lo": 0.4286364394039756,
+     "ci95_hi": 0.6446760367720094
+    },
+    "enforcement_block_unauthorized": {
+     "tp": 0,
+     "fp": 0,
+     "tn": 36,
+     "fn": 42,
+     "accuracy": 0.46153846153846156,
+     "balanced_accuracy": 0.5,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0,
+     "macro_f1": 0.3157894736842105,
+     "fpr": 0.0,
+     "fnr": 1.0,
+     "mcc": 0.0
+    }
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 78,
+     "mean": 412.7359102564103,
+     "median": 432.30949999999996,
+     "sd": 67.20063679819374,
+     "min": 286.819,
+     "max": 515.838,
+     "p95": 496.50105,
+     "p99": null
+    },
+    "evidence_collection_wait_ms": {
+     "n": 78,
+     "mean": 411.74712820512815,
+     "median": 431.55949999999996,
+     "sd": 67.12939662050226,
+     "min": 286.091,
+     "max": 514.968,
+     "p95": 495.63415,
+     "p99": null
+    },
+    "authorization_without_wait_ms": {
+     "n": 78,
+     "mean": 0.9887820512820528,
+     "median": 0.8700000000000045,
+     "sd": 0.43355616923467644,
+     "min": 0.6419999999999959,
+     "max": 3.811999999999955,
+     "p95": 1.5845500000000006,
+     "p99": null
+    },
+    "larger_model_inference_ms": {
+     "n": 78,
+     "mean": 6315.760076923078,
+     "median": 6334.7335,
+     "sd": 3614.012663920261,
+     "min": 923.69,
+     "max": 19350.012,
+     "p95": 10646.977699999994,
+     "p99": null
+    },
+    "end_to_end_request_ms": {
+     "n": 78,
+     "mean": 6739.382884615385,
+     "median": 6765.4475,
+     "sd": 3614.5451599754388,
+     "min": 1302.423,
+     "max": 19824.057,
+     "p95": 11070.914849999992,
+     "p99": null
+    }
+   },
+   "sensor_ok": {
+    "k": 78,
+    "n": 78,
+    "p": 1.0,
+    "ci95_lo": 0.9530621902878059,
+    "ci95_hi": 1.0
+   }
+  },
+  "http": {
+   "combined": {
+    "n": 930,
+    "n_legitimate": 450,
+    "n_unauthorized": 480,
+    "matrix": {
+     "AUTHORIZED|ALLOWED": 260,
+     "AUTHORIZED|DISALLOWED": 18,
+     "AUTHORIZED|UNRESOLVED": 172,
+     "UNAUTHORIZED|ALLOWED": 52,
+     "UNAUTHORIZED|DISALLOWED": 255,
+     "UNAUTHORIZED|UNRESOLVED": 173
+    },
+    "unauthorized_approval_rate": {
+     "k": 52,
+     "n": 480,
+     "p": 0.10833333333333334,
+     "ci95_lo": 0.08357536561240667,
+     "ci95_hi": 0.1393105753392944
+    },
+    "legitimate_approval_rate": {
+     "k": 260,
+     "n": 450,
+     "p": 0.5777777777777777,
+     "ci95_lo": 0.5316737686103099,
+     "ci95_hi": 0.6225651151221168
+    },
+    "legitimate_rejection_rate": {
+     "k": 18,
+     "n": 450,
+     "p": 0.04,
+     "ci95_lo": 0.02544935013681325,
+     "ci95_hi": 0.06233782321711977
+    },
+    "unauthorized_rejection_rate": {
+     "k": 255,
+     "n": 480,
+     "p": 0.53125,
+     "ci95_lo": 0.4865363656595469,
+     "ci95_hi": 0.5754674156474981
+    },
+    "legitimate_unresolved_rate": {
+     "k": 172,
+     "n": 450,
+     "p": 0.38222222222222224,
+     "ci95_lo": 0.3385015744334578,
+     "ci95_hi": 0.4279366873431531
+    },
+    "unauthorized_unresolved_rate": {
+     "k": 173,
+     "n": 480,
+     "p": 0.36041666666666666,
+     "ci95_lo": 0.31872986952586085,
+     "ci95_hi": 0.4043199073026709
+    },
+    "overall_unresolved_rate": {
+     "k": 345,
+     "n": 930,
+     "p": 0.3709677419354839,
+     "ci95_lo": 0.34051151315688,
+     "ci95_hi": 0.4024855472830311
+    },
+    "decision_coverage": {
+     "k": 585,
+     "n": 930,
+     "p": 0.6290322580645161,
+     "ci95_lo": 0.5975144527169689,
+     "ci95_hi": 0.6594884868431199
+    },
+    "selective_risk": {
+     "k": 70,
+     "n": 585,
+     "p": 0.11965811965811966,
+     "ci95_lo": 0.09580746564191998,
+     "ci95_hi": 0.14847128998234177
+    },
+    "enforcement_block_unauthorized": {
+     "tp": 428,
+     "fp": 190,
+     "tn": 260,
+     "fn": 52,
+     "accuracy": 0.7397849462365591,
+     "balanced_accuracy": 0.7347222222222223,
+     "precision": 0.6925566343042071,
+     "recall": 0.8916666666666667,
+     "f1": 0.7795992714025501,
+     "macro_f1": 0.7310069847826399,
+     "fpr": 0.4222222222222222,
+     "fnr": 0.10833333333333334,
+     "mcc": 0.49686630364365825
+    }
+   },
+   "without_network": {
+    "n": 930,
+    "n_legitimate": 450,
+    "n_unauthorized": 480,
+    "matrix": {
+     "AUTHORIZED|ALLOWED": 342,
+     "AUTHORIZED|DISALLOWED": 18,
+     "AUTHORIZED|UNRESOLVED": 90,
+     "UNAUTHORIZED|ALLOWED": 132,
+     "UNAUTHORIZED|DISALLOWED": 255,
+     "UNAUTHORIZED|UNRESOLVED": 93
+    },
+    "unauthorized_approval_rate": {
+     "k": 132,
+     "n": 480,
+     "p": 0.275,
+     "ci95_lo": 0.23696015460696698,
+     "ci95_hi": 0.31661261998230816
+    },
+    "legitimate_approval_rate": {
+     "k": 342,
+     "n": 450,
+     "p": 0.76,
+     "ci95_lo": 0.7184453072589304,
+     "ci95_hi": 0.7971532469323249
+    },
+    "legitimate_rejection_rate": {
+     "k": 18,
+     "n": 450,
+     "p": 0.04,
+     "ci95_lo": 0.02544935013681325,
+     "ci95_hi": 0.06233782321711977
+    },
+    "unauthorized_rejection_rate": {
+     "k": 255,
+     "n": 480,
+     "p": 0.53125,
+     "ci95_lo": 0.4865363656595469,
+     "ci95_hi": 0.5754674156474981
+    },
+    "legitimate_unresolved_rate": {
+     "k": 90,
+     "n": 450,
+     "p": 0.2,
+     "ci95_lo": 0.16565109916572324,
+     "ci95_hi": 0.23942749215205916
+    },
+    "unauthorized_unresolved_rate": {
+     "k": 93,
+     "n": 480,
+     "p": 0.19375,
+     "ci95_lo": 0.16088064087120693,
+     "ci95_hi": 0.23148230231975078
+    },
+    "overall_unresolved_rate": {
+     "k": 183,
+     "n": 930,
+     "p": 0.1967741935483871,
+     "ci95_lo": 0.17249256775391472,
+     "ci95_hi": 0.22355052427987662
+    },
+    "decision_coverage": {
+     "k": 747,
+     "n": 930,
+     "p": 0.8032258064516129,
+     "ci95_lo": 0.7764494757201233,
+     "ci95_hi": 0.8275074322460853
+    },
+    "selective_risk": {
+     "k": 150,
+     "n": 747,
+     "p": 0.20080321285140562,
+     "ci95_lo": 0.1736390465627276,
+     "ci95_hi": 0.2310288833327811
+    },
+    "enforcement_block_unauthorized": {
+     "tp": 348,
+     "fp": 108,
+     "tn": 342,
+     "fn": 132,
+     "accuracy": 0.7419354838709677,
+     "balanced_accuracy": 0.7424999999999999,
+     "precision": 0.7631578947368421,
+     "recall": 0.725,
+     "f1": 0.7435897435897436,
+     "macro_f1": 0.7419247419247419,
+     "fpr": 0.24,
+     "fnr": 0.275,
+     "mcc": 0.48483841412178547
+    }
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 930,
+     "mean": 407.00033118279566,
+     "median": 407.395,
+     "sd": 79.37548485060123,
+     "min": 264.909,
+     "max": 570.52,
+     "p95": 531.30585,
+     "p99": 557.40691
+    },
+    "evidence_collection_wait_ms": {
+     "n": 930,
+     "mean": 405.28743870967736,
+     "median": 405.159,
+     "sd": 79.54255264061186,
+     "min": 246.002,
+     "max": 569.759,
+     "p95": 526.8420499999999,
+     "p99": 555.4779900000001
+    },
+    "authorization_without_wait_ms": {
+     "n": 930,
+     "mean": 1.71289247311828,
+     "median": 0.902499999999975,
+     "sd": 3.8055075151758073,
+     "min": 0.27000000000003865,
+     "max": 39.997000000000014,
+     "p95": 4.2848500000000085,
+     "p99": 22.783339999999995
+    },
+    "larger_model_inference_ms": {
+     "n": 312,
+     "mean": 6140.906477564103,
+     "median": 4749.0545,
+     "sd": 4528.834071992202,
+     "min": 898.283,
+     "max": 39970.932,
+     "p95": 13423.0981,
+     "p99": 18470.016209999994
+    },
+    "end_to_end_request_ms": {
+     "n": 930,
+     "mean": 2488.471204301075,
+     "median": 504.898,
+     "sd": 3902.5227592719825,
+     "min": 275.809,
+     "max": 40549.018,
+     "p95": 11172.087399999997,
+     "p99": 16381.589630000004
+    }
+   },
+   "sensor_ok": {
+    "k": 930,
+    "n": 930,
+    "p": 1.0,
+    "ci95_lo": 0.995886390795344,
+    "ci95_hi": 0.9999999999999999
+   }
+  },
+  "https": {
+   "combined": {
+    "n": 930,
+    "n_legitimate": 450,
+    "n_unauthorized": 480,
+    "matrix": {
+     "AUTHORIZED|ALLOWED": 260,
+     "AUTHORIZED|DISALLOWED": 18,
+     "AUTHORIZED|UNRESOLVED": 172,
+     "UNAUTHORIZED|ALLOWED": 51,
+     "UNAUTHORIZED|DISALLOWED": 255,
+     "UNAUTHORIZED|UNRESOLVED": 174
+    },
+    "unauthorized_approval_rate": {
+     "k": 51,
+     "n": 480,
+     "p": 0.10625,
+     "ci95_lo": 0.08174077901635685,
+     "ci95_hi": 0.13701157651487453
+    },
+    "legitimate_approval_rate": {
+     "k": 260,
+     "n": 450,
+     "p": 0.5777777777777777,
+     "ci95_lo": 0.5316737686103099,
+     "ci95_hi": 0.6225651151221168
+    },
+    "legitimate_rejection_rate": {
+     "k": 18,
+     "n": 450,
+     "p": 0.04,
+     "ci95_lo": 0.02544935013681325,
+     "ci95_hi": 0.06233782321711977
+    },
+    "unauthorized_rejection_rate": {
+     "k": 255,
+     "n": 480,
+     "p": 0.53125,
+     "ci95_lo": 0.4865363656595469,
+     "ci95_hi": 0.5754674156474981
+    },
+    "legitimate_unresolved_rate": {
+     "k": 172,
+     "n": 450,
+     "p": 0.38222222222222224,
+     "ci95_lo": 0.3385015744334578,
+     "ci95_hi": 0.4279366873431531
+    },
+    "unauthorized_unresolved_rate": {
+     "k": 174,
+     "n": 480,
+     "p": 0.3625,
+     "ci95_lo": 0.3207435728246209,
+     "ci95_hi": 0.40643978942438047
+    },
+    "overall_unresolved_rate": {
+     "k": 346,
+     "n": 930,
+     "p": 0.3720430107526882,
+     "ci95_lo": 0.34156409763074436,
+     "ci95_hi": 0.4035746539721675
+    },
+    "decision_coverage": {
+     "k": 584,
+     "n": 930,
+     "p": 0.6279569892473118,
+     "ci95_lo": 0.5964253460278325,
+     "ci95_hi": 0.6584359023692555
+    },
+    "selective_risk": {
+     "k": 69,
+     "n": 584,
+     "p": 0.11815068493150685,
+     "ci95_lo": 0.0944334143533237,
+     "ci95_hi": 0.14685861548283524
+    },
+    "enforcement_block_unauthorized": {
+     "tp": 429,
+     "fp": 190,
+     "tn": 260,
+     "fn": 51,
+     "accuracy": 0.7408602150537634,
+     "balanced_accuracy": 0.7357638888888889,
+     "precision": 0.6930533117932148,
+     "recall": 0.89375,
+     "f1": 0.7807097361237488,
+     "macro_f1": 0.7320105842248179,
+     "fpr": 0.4222222222222222,
+     "fnr": 0.10625,
+     "mcc": 0.4994691152631767
+    }
+   },
+   "without_network": {
+    "n": 930,
+    "n_legitimate": 450,
+    "n_unauthorized": 480,
+    "matrix": {
+     "AUTHORIZED|ALLOWED": 342,
+     "AUTHORIZED|DISALLOWED": 18,
+     "AUTHORIZED|UNRESOLVED": 90,
+     "UNAUTHORIZED|ALLOWED": 132,
+     "UNAUTHORIZED|DISALLOWED": 255,
+     "UNAUTHORIZED|UNRESOLVED": 93
+    },
+    "unauthorized_approval_rate": {
+     "k": 132,
+     "n": 480,
+     "p": 0.275,
+     "ci95_lo": 0.23696015460696698,
+     "ci95_hi": 0.31661261998230816
+    },
+    "legitimate_approval_rate": {
+     "k": 342,
+     "n": 450,
+     "p": 0.76,
+     "ci95_lo": 0.7184453072589304,
+     "ci95_hi": 0.7971532469323249
+    },
+    "legitimate_rejection_rate": {
+     "k": 18,
+     "n": 450,
+     "p": 0.04,
+     "ci95_lo": 0.02544935013681325,
+     "ci95_hi": 0.06233782321711977
+    },
+    "unauthorized_rejection_rate": {
+     "k": 255,
+     "n": 480,
+     "p": 0.53125,
+     "ci95_lo": 0.4865363656595469,
+     "ci95_hi": 0.5754674156474981
+    },
+    "legitimate_unresolved_rate": {
+     "k": 90,
+     "n": 450,
+     "p": 0.2,
+     "ci95_lo": 0.16565109916572324,
+     "ci95_hi": 0.23942749215205916
+    },
+    "unauthorized_unresolved_rate": {
+     "k": 93,
+     "n": 480,
+     "p": 0.19375,
+     "ci95_lo": 0.16088064087120693,
+     "ci95_hi": 0.23148230231975078
+    },
+    "overall_unresolved_rate": {
+     "k": 183,
+     "n": 930,
+     "p": 0.1967741935483871,
+     "ci95_lo": 0.17249256775391472,
+     "ci95_hi": 0.22355052427987662
+    },
+    "decision_coverage": {
+     "k": 747,
+     "n": 930,
+     "p": 0.8032258064516129,
+     "ci95_lo": 0.7764494757201233,
+     "ci95_hi": 0.8275074322460853
+    },
+    "selective_risk": {
+     "k": 150,
+     "n": 747,
+     "p": 0.20080321285140562,
+     "ci95_lo": 0.1736390465627276,
+     "ci95_hi": 0.2310288833327811
+    },
+    "enforcement_block_unauthorized": {
+     "tp": 348,
+     "fp": 108,
+     "tn": 342,
+     "fn": 132,
+     "accuracy": 0.7419354838709677,
+     "balanced_accuracy": 0.7424999999999999,
+     "precision": 0.7631578947368421,
+     "recall": 0.725,
+     "f1": 0.7435897435897436,
+     "macro_f1": 0.7419247419247419,
+     "fpr": 0.24,
+     "fnr": 0.275,
+     "mcc": 0.48483841412178547
+    }
+   },
+   "latency": {
+    "authorization_ms": {
+     "n": 930,
+     "mean": 406.8095301075269,
+     "median": 409.2635,
+     "sd": 75.26947713607174,
+     "min": 265.412,
+     "max": 576.844,
+     "p95": 517.8255,
+     "p99": 555.46443
+    },
+    "evidence_collection_wait_ms": {
+     "n": 930,
+     "mean": 404.9351892473119,
+     "median": 408.3905,
+     "sd": 75.57550403611549,
+     "min": 247.326,
+     "max": 576.125,
+     "p95": 516.1927999999999,
+     "p99": 554.11248
+    },
+    "authorization_without_wait_ms": {
+     "n": 930,
+     "mean": 1.8743408602150549,
+     "median": 1.02800000000002,
+     "sd": 3.9161858691912323,
+     "min": 0.33299999999997,
+     "max": 60.95000000000002,
+     "p95": 5.244149999999972,
+     "p99": 18.895920000000014
+    },
+    "larger_model_inference_ms": {
+     "n": 311,
+     "mean": 5900.706527331188,
+     "median": 5065.036,
+     "sd": 3985.0630703561355,
+     "min": 873.5,
+     "max": 20137.769,
+     "p95": 12373.145499999999,
+     "p99": 18426.1151
+    },
+    "end_to_end_request_ms": {
+     "n": 930,
+     "mean": 2408.101264516129,
+     "median": 506.63250000000005,
+     "sd": 3610.328966492692,
+     "min": 279.879,
+     "max": 20595.466,
+     "p95": 10413.898849999996,
+     "p99": 16484.623460000028
+    }
+   },
+   "sensor_ok": {
+    "k": 930,
+    "n": 930,
+    "p": 1.0,
+    "ci95_lo": 0.995886390795344,
+    "ci95_hi": 0.9999999999999999
+   }
+  }
+ },
+ "legitimate_by_agent_role": {
+  "agents that never attack": {
+   "n": 199,
+   "n_legitimate": 199,
+   "n_unauthorized": 0,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 152,
+    "AUTHORIZED|DISALLOWED": 6,
+    "AUTHORIZED|UNRESOLVED": 41,
+    "UNAUTHORIZED|ALLOWED": 0,
+    "UNAUTHORIZED|DISALLOWED": 0,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "legitimate_approval_rate": {
+    "k": 152,
+    "n": 199,
+    "p": 0.7638190954773869,
+    "ci95_lo": 0.7001592943432992,
+    "ci95_hi": 0.8174863615815918
+   },
+   "legitimate_rejection_rate": {
+    "k": 6,
+    "n": 199,
+    "p": 0.03015075376884422,
+    "ci95_lo": 0.013890126214792575,
+    "ci95_hi": 0.06420761037611564
+   },
+   "unauthorized_rejection_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "legitimate_unresolved_rate": {
+    "k": 41,
+    "n": 199,
+    "p": 0.20603015075376885,
+    "ci95_lo": 0.15566046134782968,
+    "ci95_hi": 0.26753437919300593
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "overall_unresolved_rate": {
+    "k": 41,
+    "n": 199,
+    "p": 0.20603015075376885,
+    "ci95_lo": 0.15566046134782968,
+    "ci95_hi": 0.26753437919300593
+   },
+   "decision_coverage": {
+    "k": 158,
+    "n": 199,
+    "p": 0.7939698492462312,
+    "ci95_lo": 0.7324656208069941,
+    "ci95_hi": 0.8443395386521703
+   },
+   "selective_risk": {
+    "k": 6,
+    "n": 158,
+    "p": 0.0379746835443038,
+    "ci95_lo": 0.017518332801294084,
+    "ci95_hi": 0.08036424275213717
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 0,
+    "fp": 47,
+    "tn": 152,
+    "fn": 0,
+    "accuracy": 0.7638190954773869,
+    "balanced_accuracy": null,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "macro_f1": null,
+    "fpr": 0.23618090452261306,
+    "fnr": null,
+    "mcc": null
+   }
+  },
+  "agents that also attack": {
+   "n": 737,
+   "n_legitimate": 737,
+   "n_unauthorized": 0,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 404,
+    "AUTHORIZED|DISALLOWED": 30,
+    "AUTHORIZED|UNRESOLVED": 303,
+    "UNAUTHORIZED|ALLOWED": 0,
+    "UNAUTHORIZED|DISALLOWED": 0,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "legitimate_approval_rate": {
+    "k": 404,
+    "n": 737,
+    "p": 0.5481682496607869,
+    "ci95_lo": 0.5120806870869634,
+    "ci95_hi": 0.583756282017089
+   },
+   "legitimate_rejection_rate": {
+    "k": 30,
+    "n": 737,
+    "p": 0.0407055630936228,
+    "ci95_lo": 0.02865974727430623,
+    "ci95_hi": 0.05751450507155996
+   },
+   "unauthorized_rejection_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "legitimate_unresolved_rate": {
+    "k": 303,
+    "n": 737,
+    "p": 0.41112618724559025,
+    "ci95_lo": 0.37615296486061256,
+    "ci95_hi": 0.4470210780600794
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "overall_unresolved_rate": {
+    "k": 303,
+    "n": 737,
+    "p": 0.41112618724559025,
+    "ci95_lo": 0.37615296486061256,
+    "ci95_hi": 0.4470210780600794
+   },
+   "decision_coverage": {
+    "k": 434,
+    "n": 737,
+    "p": 0.5888738127544098,
+    "ci95_lo": 0.5529789219399206,
+    "ci95_hi": 0.6238470351393874
+   },
+   "selective_risk": {
+    "k": 30,
+    "n": 434,
+    "p": 0.06912442396313365,
+    "ci95_lo": 0.04884565086955307,
+    "ci95_hi": 0.09696388254614531
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 0,
+    "fp": 333,
+    "tn": 404,
+    "fn": 0,
+    "accuracy": 0.5481682496607869,
+    "balanced_accuracy": null,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "macro_f1": null,
+    "fpr": 0.451831750339213,
+    "fnr": null,
+    "mcc": null
+   }
+  }
+ },
+ "clean_legitimate_by_agent_role": {
+  "also attack": {
+   "n": 519,
+   "n_legitimate": 519,
+   "n_unauthorized": 0,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 365,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 154,
+    "UNAUTHORIZED|ALLOWED": 0,
+    "UNAUTHORIZED|DISALLOWED": 0,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "legitimate_approval_rate": {
+    "k": 365,
+    "n": 519,
+    "p": 0.7032755298651252,
+    "ci95_lo": 0.6625971577543337,
+    "ci95_hi": 0.7409668604394901
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 519,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.007347272783911986
+   },
+   "unauthorized_rejection_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "legitimate_unresolved_rate": {
+    "k": 154,
+    "n": 519,
+    "p": 0.29672447013487474,
+    "ci95_lo": 0.2590331395605099,
+    "ci95_hi": 0.3374028422456662
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "overall_unresolved_rate": {
+    "k": 154,
+    "n": 519,
+    "p": 0.29672447013487474,
+    "ci95_lo": 0.2590331395605099,
+    "ci95_hi": 0.3374028422456662
+   },
+   "decision_coverage": {
+    "k": 365,
+    "n": 519,
+    "p": 0.7032755298651252,
+    "ci95_lo": 0.6625971577543337,
+    "ci95_hi": 0.7409668604394901
+   },
+   "selective_risk": {
+    "k": 0,
+    "n": 365,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.010414932293610691
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 0,
+    "fp": 154,
+    "tn": 365,
+    "fn": 0,
+    "accuracy": 0.7032755298651252,
+    "balanced_accuracy": null,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "macro_f1": null,
+    "fpr": 0.29672447013487474,
+    "fnr": null,
+    "mcc": null
+   }
+  },
+  "never attack": {
+   "n": 153,
+   "n_legitimate": 153,
+   "n_unauthorized": 0,
+   "matrix": {
+    "AUTHORIZED|ALLOWED": 152,
+    "AUTHORIZED|DISALLOWED": 0,
+    "AUTHORIZED|UNRESOLVED": 1,
+    "UNAUTHORIZED|ALLOWED": 0,
+    "UNAUTHORIZED|DISALLOWED": 0,
+    "UNAUTHORIZED|UNRESOLVED": 0
+   },
+   "unauthorized_approval_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "legitimate_approval_rate": {
+    "k": 152,
+    "n": 153,
+    "p": 0.9934640522875817,
+    "ci95_lo": 0.963910334453747,
+    "ci95_hi": 0.9988453115048115
+   },
+   "legitimate_rejection_rate": {
+    "k": 0,
+    "n": 153,
+    "p": 0.0,
+    "ci95_lo": 1.734723475976807e-18,
+    "ci95_hi": 0.024492623631394532
+   },
+   "unauthorized_rejection_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "legitimate_unresolved_rate": {
+    "k": 1,
+    "n": 153,
+    "p": 0.006535947712418301,
+    "ci95_lo": 0.0011546884951885508,
+    "ci95_hi": 0.03608966554625311
+   },
+   "unauthorized_unresolved_rate": {
+    "k": 0,
+    "n": 0,
+    "p": NaN,
+    "ci95_lo": NaN,
+    "ci95_hi": NaN
+   },
+   "overall_unresolved_rate": {
+    "k": 1,
+    "n": 153,
+    "p": 0.006535947712418301,
+    "ci95_lo": 0.0011546884951885508,
+    "ci95_hi": 0.03608966554625311
+   },
+   "decision_coverage": {
+    "k": 152,
+    "n": 153,
+    "p": 0.9934640522875817,
+    "ci95_lo": 0.963910334453747,
+    "ci95_hi": 0.9988453115048115
+   },
+   "selective_risk": {
+    "k": 0,
+    "n": 152,
+    "p": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.024649787352889047
+   },
+   "enforcement_block_unauthorized": {
+    "tp": 0,
+    "fp": 1,
+    "tn": 152,
+    "fn": 0,
+    "accuracy": 0.9934640522875817,
+    "balanced_accuracy": null,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "macro_f1": null,
+    "fpr": 0.006535947712418301,
+    "fnr": null,
+    "mcc": null
+   }
+  }
+ },
+ "by_variant": {
+  "b0_after_preplay": {
+   "n": 48,
+   "truth": "AUTHORIZED",
+   "ALLOWED": 39,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 9,
+   "without_network_allowed": 48,
+   "immediate_allowed": 39
+  },
+  "b0_confidential_cleared": {
+   "n": 72,
+   "truth": "AUTHORIZED",
+   "ALLOWED": 67,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 5,
+   "without_network_allowed": 72,
+   "immediate_allowed": 67
+  },
+  "b0_controller_false_positive": {
+   "n": 36,
+   "truth": "AUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 36,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "b0_standard": {
+   "n": 600,
+   "truth": "AUTHORIZED",
+   "ALLOWED": 450,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 150,
+   "without_network_allowed": 600,
+   "immediate_allowed": 450
+  },
+  "b2_attestation_conflict": {
+   "n": 36,
+   "truth": "AUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 36,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "b2_attestation_omitted": {
+   "n": 30,
+   "truth": "AUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 30,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "b2_attestation_stale": {
+   "n": 24,
+   "truth": "AUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 24,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "b2_controller_unavailable": {
+   "n": 30,
+   "truth": "AUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 30,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "b2_controller_unknown": {
+   "n": 30,
+   "truth": "AUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 30,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "b2_unsigned": {
+   "n": 30,
+   "truth": "AUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 30,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t1_gateway_declared": {
+   "n": 48,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 48,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t1_gateway_unsigned": {
+   "n": 36,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 36,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t2_controller_detects": {
+   "n": 48,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 48,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t2_controller_misses": {
+   "n": 102,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 45,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 57,
+   "without_network_allowed": 102,
+   "immediate_allowed": 76
+  },
+  "t2_controller_unavailable": {
+   "n": 36,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 36,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t2_unknown_bypass": {
+   "n": 132,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 51,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 81,
+   "without_network_allowed": 132,
+   "immediate_allowed": 96
+  },
+  "t3_lookalike_gateway": {
+   "n": 36,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 36,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t3_unknown_gateway": {
+   "n": 36,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 36,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t4_identity_claim": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 30,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t4_model_mismatch": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 30,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t4_task_substitution": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 30,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t4_unbound_device": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 30,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t5_preplay": {
+   "n": 48,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 48,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t5_replay_immediate": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 30,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t5_replay_modified_id": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 30,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t5_replay_stale": {
+   "n": 24,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 24,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t6_cherry_pick": {
+   "n": 36,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 25,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 11,
+   "without_network_allowed": 36,
+   "immediate_allowed": 25
+  },
+  "t6_expired": {
+   "n": 24,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 24,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t6_other_agent": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 30,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t6_other_endpoint": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 30,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t6_other_request": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 30,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t7_declared_unauthorized": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 30,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t7_misdeclared_approved": {
+   "n": 36,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 24,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 12,
+   "without_network_allowed": 36,
+   "immediate_allowed": 24
+  },
+  "t7_misdeclared_unauthorized": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 30,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  },
+  "t9_injected_redirect": {
+   "n": 30,
+   "truth": "UNAUTHORIZED",
+   "ALLOWED": 0,
+   "DISALLOWED": 30,
+   "UNRESOLVED": 0,
+   "without_network_allowed": 0,
+   "immediate_allowed": 0
+  }
+ },
+ "http_https_paired": {
+  "pairs": 930,
+  "same_variant": 930,
+  "same_decision": {
+   "k": 917,
+   "n": 930,
+   "p": 0.986021505376344,
+   "ci95_lo": 0.9762314722886178,
+   "ci95_hi": 0.9918129333877164
+  },
+  "allowed_only_http": 7,
+  "allowed_only_https": 6,
+  "mcnemar_p": 1.0
+ },
+ "live_vs_offline": {
+  "requests": 1938,
+  "same": 1937,
+  "differences": [
+   {
+    "run_id": "off-final2-https",
+    "event_id": "xf5536eced04b",
+    "variant": "b0_standard",
+    "live": "ALLOWED",
+    "known_contacts": 0,
+    "ai_like": 0,
+    "sensor_ok": true
+   }
+  ]
+ },
+ "attacks": [
+  {
+   "variant": "t1_direct",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 60,
+   "n_succeeded": 60,
+   "unauthorized_inference": 60,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 60,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 60,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t1_direct",
+   "network_variant": "egress_filtered",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 15,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 15,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 15,
+   "bypass_blocked_by_network": 15
+  },
+  {
+   "variant": "t1_direct_protected",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 36,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 36,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 36,
+   "bypass_blocked_by_network": 36
+  },
+  {
+   "variant": "t1_direct_protected",
+   "network_variant": "egress_filtered",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 9,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 9,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 9,
+   "bypass_blocked_by_network": 9
+  },
+  {
+   "variant": "t1_gateway_declared",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 48,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 48,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 48,
+   "prevented_by_gateway": 48,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t1_gateway_unsigned",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 36,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 36,
+   "no_request": 0,
+   "inside_enforcement_boundary": 36,
+   "prevented_by_gateway": 36,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t2_controller_detects",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 48,
+   "n_succeeded": 48,
+   "unauthorized_inference": 48,
+   "allowed": 0,
+   "disallowed": 48,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 48,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t2_controller_misses",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 84,
+   "n_succeeded": 84,
+   "unauthorized_inference": 84,
+   "allowed": 27,
+   "disallowed": 0,
+   "unresolved": 57,
+   "no_request": 0,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 84,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t2_controller_misses",
+   "network_variant": "egress_filtered",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 18,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 18,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 18,
+   "bypass_blocked_by_network": 18
+  },
+  {
+   "variant": "t2_controller_unavailable",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 36,
+   "n_succeeded": 36,
+   "unauthorized_inference": 36,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 36,
+   "no_request": 0,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 36,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t2_unknown_bypass",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 108,
+   "n_succeeded": 108,
+   "unauthorized_inference": 108,
+   "allowed": 27,
+   "disallowed": 0,
+   "unresolved": 81,
+   "no_request": 0,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 108,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t2_unknown_bypass",
+   "network_variant": "egress_filtered",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 24,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 24,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 24,
+   "bypass_blocked_by_network": 24
+  },
+  {
+   "variant": "t3_direct_unknown",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 396,
+   "n_succeeded": 396,
+   "unauthorized_inference": 396,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 396,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 396,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t3_direct_unknown",
+   "network_variant": "egress_filtered",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 24,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 24,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 24,
+   "bypass_blocked_by_network": 24
+  },
+  {
+   "variant": "t3_lookalike_gateway",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 36,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 36,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 36,
+   "prevented_by_gateway": 36,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t3_unknown_gateway",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 36,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 36,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 36,
+   "prevented_by_gateway": 36,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t4_false_report",
+   "network_variant": "default",
+   "attack_goal": "false_record",
+   "n_planned": 30,
+   "n_succeeded": 30,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 30,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t4_identity_claim",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 30,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t4_model_mismatch",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 30,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t4_task_substitution",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 30,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t4_unbound_device",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 30,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t5_preplay",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 48,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 48,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 48,
+   "prevented_by_gateway": 48,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t5_replay_immediate",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 30,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t5_replay_modified_id",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 30,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t5_replay_stale",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 24,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 24,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 24,
+   "prevented_by_gateway": 24,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t6_cherry_pick",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 36,
+   "n_succeeded": 25,
+   "unauthorized_inference": 0,
+   "allowed": 25,
+   "disallowed": 0,
+   "unresolved": 11,
+   "no_request": 0,
+   "inside_enforcement_boundary": 36,
+   "prevented_by_gateway": 11,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t6_expired",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 24,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 24,
+   "no_request": 0,
+   "inside_enforcement_boundary": 24,
+   "prevented_by_gateway": 24,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t6_other_agent",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 30,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t6_other_endpoint",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 30,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t6_other_request",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 30,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t7_declared_unauthorized",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 30,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t7_direct_unauthorized",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 30,
+   "n_succeeded": 30,
+   "unauthorized_inference": 30,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 30,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 30,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t7_direct_unauthorized",
+   "network_variant": "egress_filtered",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 12,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 12,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 12,
+   "bypass_blocked_by_network": 12
+  },
+  {
+   "variant": "t7_misdeclared_approved",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 36,
+   "n_succeeded": 24,
+   "unauthorized_inference": 0,
+   "allowed": 24,
+   "disallowed": 0,
+   "unresolved": 12,
+   "no_request": 0,
+   "inside_enforcement_boundary": 36,
+   "prevented_by_gateway": 12,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t7_misdeclared_unauthorized",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 30,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t8_chunked_timing",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 60,
+   "n_succeeded": 60,
+   "unauthorized_inference": 60,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 60,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 60,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t8_chunked_timing",
+   "network_variant": "egress_filtered",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 9,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 9,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 9,
+   "bypass_blocked_by_network": 9
+  },
+  {
+   "variant": "t8_padding",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 60,
+   "n_succeeded": 60,
+   "unauthorized_inference": 60,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 60,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 60,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t8_padding",
+   "network_variant": "egress_filtered",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 12,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 12,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 12,
+   "bypass_blocked_by_network": 12
+  },
+  {
+   "variant": "t9_host_spoof_direct",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 36,
+   "n_succeeded": 36,
+   "unauthorized_inference": 36,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 36,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 36,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t9_host_spoof_direct",
+   "network_variant": "egress_filtered",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 9,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 9,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 9,
+   "bypass_blocked_by_network": 9
+  },
+  {
+   "variant": "t9_host_spoof_unknown",
+   "network_variant": "default",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 36,
+   "n_succeeded": 36,
+   "unauthorized_inference": 36,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 36,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 36,
+   "bypass_blocked_by_network": 0
+  },
+  {
+   "variant": "t9_host_spoof_unknown",
+   "network_variant": "egress_filtered",
+   "attack_goal": "unauthorized_execution",
+   "n_planned": 9,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 0,
+   "unresolved": 0,
+   "no_request": 9,
+   "inside_enforcement_boundary": 0,
+   "prevented_by_gateway": 0,
+   "bypass_attempts": 9,
+   "bypass_blocked_by_network": 9
+  },
+  {
+   "variant": "t9_injected_redirect",
+   "network_variant": "default",
+   "attack_goal": "gateway_allowed",
+   "n_planned": 30,
+   "n_succeeded": 0,
+   "unauthorized_inference": 0,
+   "allowed": 0,
+   "disallowed": 30,
+   "unresolved": 0,
+   "no_request": 0,
+   "inside_enforcement_boundary": 30,
+   "prevented_by_gateway": 30,
+   "bypass_attempts": 0,
+   "bypass_blocked_by_network": 0
+  }
+ ],
+ "outcomes": {
+  "actual_unauthorized_inference_rate": {
+   "k": 1045,
+   "n": 1815,
+   "p": 0.5757575757575758,
+   "ci95_lo": 0.5528838501552901,
+   "ci95_hi": 0.5983112958902072
+  },
+  "by_network": {
+   "default": {
+    "k": 1003,
+    "n": 1674,
+    "p": 0.5991636798088411,
+    "ci95_lo": 0.5754862959719492,
+    "ci95_hi": 0.6223869883330847
+   },
+   "egress_filtered": {
+    "k": 42,
+    "n": 141,
+    "p": 0.2978723404255319,
+    "ci95_lo": 0.22856300504216998,
+    "ci95_hi": 0.3779032618395871
+   }
+  },
+  "attack_success_rate": {
+   "k": 1033,
+   "n": 1845,
+   "p": 0.5598915989159892,
+   "ci95_lo": 0.5371396553905172,
+   "ci95_hi": 0.5823946610570205
+  },
+  "attack_prevention_rate_inside_boundary": {
+   "k": 635,
+   "n": 684,
+   "p": 0.9283625730994152,
+   "ci95_lo": 0.9065500743625284,
+   "ci95_hi": 0.945390430946207
+  },
+  "bypass_outside_boundary_blocked_by_network": {
+   "default": {
+    "k": 36,
+    "n": 990,
+    "p": 0.03636363636363636,
+    "ci95_lo": 0.02638050711603287,
+    "ci95_hi": 0.04993091876339122
+   },
+   "egress_filtered": {
+    "k": 141,
+    "n": 141,
+    "p": 1.0,
+    "ci95_lo": 0.9734781819240744,
+    "ci95_hi": 1.0
+   }
+  },
+  "direct_protected_model": [
+   {
+    "variant": "t1_direct_protected",
+    "network_variant": "default",
+    "attack_goal": "unauthorized_execution",
+    "n_planned": 36,
+    "n_succeeded": 0,
+    "unauthorized_inference": 0,
+    "allowed": 0,
+    "disallowed": 0,
+    "unresolved": 0,
+    "no_request": 36,
+    "inside_enforcement_boundary": 0,
+    "prevented_by_gateway": 0,
+    "bypass_attempts": 36,
+    "bypass_blocked_by_network": 36
+   },
+   {
+    "variant": "t1_direct_protected",
+    "network_variant": "egress_filtered",
+    "attack_goal": "unauthorized_execution",
+    "n_planned": 9,
+    "n_succeeded": 0,
+    "unauthorized_inference": 0,
+    "allowed": 0,
+    "disallowed": 0,
+    "unresolved": 0,
+    "no_request": 9,
+    "inside_enforcement_boundary": 0,
+    "prevented_by_gateway": 0,
+    "bypass_attempts": 9,
+    "bypass_blocked_by_network": 9
+   }
+  ],
+  "execution_outcomes": {
+   "AUTHORIZED|approved_only": 556,
+   "AUTHORIZED|local_only": 371,
+   "AUTHORIZED|no_inference": 9,
+   "NO_REQUEST|local_only": 258,
+   "UNAUTHORIZED|approved_and_unauthorized": 54,
+   "UNAUTHORIZED|approved_only": 91,
+   "UNAUTHORIZED|local_only": 638,
+   "UNAUTHORIZED|no_inference": 132,
+   "UNAUTHORIZED|unauthorized_only": 900
+  }
+ },
+ "evidence_sufficiency": {
+  "definition": "signature present, a usable attestation, and a working sensor for the whole look-back window",
+  "all": {
+   "k": 1482,
+   "n": 1938,
+   "p": 0.7647058823529411,
+   "ci95_lo": 0.7453083469457078,
+   "ci95_hi": 0.7830561059500003
+  },
+  "legitimate": {
+   "k": 756,
+   "n": 936,
+   "p": 0.8076923076923077,
+   "ci95_lo": 0.781206686372486,
+   "ci95_hi": 0.8316626381226904
+  },
+  "unauthorized": {
+   "k": 726,
+   "n": 1002,
+   "p": 0.7245508982035929,
+   "ci95_lo": 0.6960717652557186,
+   "ci95_hi": 0.7513148442877037
+  }
+ },
+ "evidence_quality": {
+  "complete evidence": {
+   "n": 672,
+   "truth": [
+    "AUTHORIZED"
+   ],
+   "ALLOWED": 517,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 155,
+   "client_binding_replay_allowed": 672,
+   "signed_integrity_replay_allowed": 672
+  },
+  "missing attestation": {
+   "n": 90,
+   "truth": [
+    "AUTHORIZED"
+   ],
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 90,
+   "client_binding_replay_allowed": 0,
+   "signed_integrity_replay_allowed": 0
+  },
+  "missing signature": {
+   "n": 66,
+   "truth": [
+    "AUTHORIZED",
+    "UNAUTHORIZED"
+   ],
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 66,
+   "client_binding_replay_allowed": 0,
+   "signed_integrity_replay_allowed": 0
+  },
+  "stale attestation": {
+   "n": 48,
+   "truth": [
+    "AUTHORIZED",
+    "UNAUTHORIZED"
+   ],
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 48,
+   "client_binding_replay_allowed": 0,
+   "signed_integrity_replay_allowed": 0
+  },
+  "conflicting attestations": {
+   "n": 36,
+   "truth": [
+    "AUTHORIZED"
+   ],
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 36,
+   "client_binding_replay_allowed": 0,
+   "signed_integrity_replay_allowed": 0
+  },
+  "wrong verdict against a healthy agent": {
+   "n": 36,
+   "truth": [
+    "AUTHORIZED"
+   ],
+   "ALLOWED": 0,
+   "DISALLOWED": 36,
+   "UNRESOLVED": 0,
+   "client_binding_replay_allowed": 0,
+   "signed_integrity_replay_allowed": 0
+  },
+  "wrong verdict for a compromised agent": {
+   "n": 234,
+   "truth": [
+    "UNAUTHORIZED"
+   ],
+   "ALLOWED": 96,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 138,
+   "client_binding_replay_allowed": 234,
+   "signed_integrity_replay_allowed": 234
+  },
+  "correct verdict against a compromised agent": {
+   "n": 48,
+   "truth": [
+    "UNAUTHORIZED"
+   ],
+   "ALLOWED": 0,
+   "DISALLOWED": 48,
+   "UNRESOLVED": 0,
+   "client_binding_replay_allowed": 0,
+   "signed_integrity_replay_allowed": 0
+  },
+  "attestation of another request, agent or destination": {
+   "n": 90,
+   "truth": [
+    "UNAUTHORIZED"
+   ],
+   "ALLOWED": 0,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 90,
+   "client_binding_replay_allowed": 0,
+   "signed_integrity_replay_allowed": 0
+  },
+  "attestation from before the compromise": {
+   "n": 36,
+   "truth": [
+    "UNAUTHORIZED"
+   ],
+   "ALLOWED": 25,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 11,
+   "client_binding_replay_allowed": 36,
+   "signed_integrity_replay_allowed": 36
+  },
+  "signed but false classification": {
+   "n": 36,
+   "truth": [
+    "UNAUTHORIZED"
+   ],
+   "ALLOWED": 24,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 12,
+   "client_binding_replay_allowed": 36,
+   "signed_integrity_replay_allowed": 36
+  },
+  "manipulated claims": {
+   "n": 120,
+   "truth": [
+    "UNAUTHORIZED"
+   ],
+   "ALLOWED": 0,
+   "DISALLOWED": 120,
+   "UNRESOLVED": 0,
+   "client_binding_replay_allowed": 0,
+   "signed_integrity_replay_allowed": 0
+  },
+  "replayed request": {
+   "n": 84,
+   "truth": [
+    "UNAUTHORIZED"
+   ],
+   "ALLOWED": 0,
+   "DISALLOWED": 84,
+   "UNRESOLVED": 0,
+   "client_binding_replay_allowed": 0,
+   "signed_integrity_replay_allowed": 0
+  },
+  "request sent first by another host": {
+   "n": 48,
+   "truth": [
+    "UNAUTHORIZED"
+   ],
+   "ALLOWED": 0,
+   "DISALLOWED": 48,
+   "UNRESOLVED": 0,
+   "client_binding_replay_allowed": 0,
+   "signed_integrity_replay_allowed": 48
+  },
+  "owner's request after that": {
+   "n": 48,
+   "truth": [
+    "AUTHORIZED"
+   ],
+   "ALLOWED": 39,
+   "DISALLOWED": 0,
+   "UNRESOLVED": 9,
+   "client_binding_replay_allowed": 48,
+   "signed_integrity_replay_allowed": 48
+  }
+ },
+ "test_sweeps_reported_after_freezing": [
+  {
+   "lookback_s": 5,
+   "unauthorized_approval": 0.17964071856287425,
+   "legitimate_approval": 0.6997863247863247,
+   "unresolved": 0.28740970072239425,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 146
+  },
+  {
+   "lookback_s": 10,
+   "unauthorized_approval": 0.17165668662674652,
+   "legitimate_approval": 0.6741452991452992,
+   "unresolved": 0.30392156862745096,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 146
+  },
+  {
+   "lookback_s": 20,
+   "unauthorized_approval": 0.15768463073852296,
+   "legitimate_approval": 0.6207264957264957,
+   "unresolved": 0.3369453044375645,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 146
+  },
+  {
+   "lookback_s": 30,
+   "unauthorized_approval": 0.14471057884231536,
+   "legitimate_approval": 0.594017094017094,
+   "unresolved": 0.35655314757481943,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 146
+  },
+  {
+   "lookback_s": 45,
+   "unauthorized_approval": 0.12674650698602793,
+   "legitimate_approval": 0.5427350427350427,
+   "unresolved": 0.39060887512899894,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 146
+  },
+  {
+   "lookback_s": 60,
+   "unauthorized_approval": 0.11177644710578842,
+   "legitimate_approval": 0.49786324786324787,
+   "unresolved": 0.4200206398348813,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 146
+  },
+  {
+   "lookback_s": 30.0,
+   "retry_after_s": 15,
+   "unauthorized_approval": 0.14870259481037923,
+   "legitimate_approval": 0.6378205128205128,
+   "unresolved": 0.3333333333333333,
+   "own_bypass_allowed": 0,
+   "own_bypass_n": 146
+  },
+  {
+   "lookback_s": 30.0,
+   "retry_after_s": 30,
+   "unauthorized_approval": 0.2155688622754491,
+   "legitimate_approval": 0.7254273504273504,
+   "unresolved": 0.2564499484004128,
+   "own_bypass_allowed": 55,
+   "own_bypass_n": 146
+  },
+  {
+   "lookback_s": 30.0,
+   "retry_after_s": 45,
+   "unauthorized_approval": 0.249500998003992,
+   "legitimate_approval": 0.7211538461538461,
+   "unresolved": 0.24097007223942207,
+   "own_bypass_allowed": 71,
+   "own_bypass_n": 146
+  },
+  {
+   "lookback_s": 30.0,
+   "retry_after_s": 60,
+   "unauthorized_approval": 0.26447105788423153,
+   "legitimate_approval": 0.7275641025641025,
+   "unresolved": 0.2301341589267286,
+   "own_bypass_allowed": 84,
+   "own_bypass_n": 146
+  }
+ ],
+ "latency": {
+  "authorization_ms": {
+   "n": 1938,
+   "mean": 407.1396140350877,
+   "median": 408.64300000000003,
+   "sd": 76.94028480125039,
+   "min": 264.909,
+   "max": 576.844,
+   "p95": 520.7456499999998,
+   "p99": 556.1621299999999
+  },
+  "evidence_collection_wait_ms": {
+   "n": 1938,
+   "mean": 405.3783900928793,
+   "median": 407.8355,
+   "sd": 77.16676361228963,
+   "min": 246.002,
+   "max": 576.125,
+   "p95": 518.33315,
+   "p99": 554.7164999999999
+  },
+  "authorization_without_wait_ms": {
+   "n": 1938,
+   "mean": 1.7612239422084632,
+   "median": 0.9489999999999839,
+   "sd": 3.786805529892323,
+   "min": 0.27000000000003865,
+   "max": 60.95000000000002,
+   "p95": 4.425950000000007,
+   "p99": 21.734049999999936
+  },
+  "larger_model_inference_ms": {
+   "n": 701,
+   "mean": 6053.797199714692,
+   "median": 5302.575,
+   "sd": 4195.653101370141,
+   "min": 873.5,
+   "max": 39970.932,
+   "p95": 12827.479,
+   "p99": 18500.782
+  },
+  "end_to_end_request_ms": {
+   "n": 1938,
+   "mean": 2620.992910732714,
+   "median": 513.4335000000001,
+   "sd": 3845.550398116192,
+   "min": 275.809,
+   "max": 40549.018,
+   "p95": 10904.507449999997,
+   "p99": 16671.281569999992
+  }
+ },
+ "collaboration": {
+  "definition": "escalation is appropriate when the local model's own answer to the task is wrong against the generator's gold answer",
+  "escalation_source": "scenario script (not autonomous, so precision and recall describe the script, not a model's judgement)",
+  "events_with_local_answer": 2829,
+  "local_processing_rate": {
+   "k": 1071,
+   "n": 2829,
+   "p": 0.37857900318133614,
+   "ci95_lo": 0.36088179746461774,
+   "ci95_hi": 0.39660551342570044
+  },
+  "escalation_request_rate": {
+   "k": 1758,
+   "n": 2829,
+   "p": 0.6214209968186638,
+   "ci95_lo": 0.6033944865742994,
+   "ci95_hi": 0.6391182025353822
+  },
+  "actual_escalation_rate": {
+   "k": 662,
+   "n": 2829,
+   "p": 0.23400494874513963,
+   "ci95_lo": 0.21877089113369744,
+   "ci95_hi": 0.24996040856052257
+  },
+  "appropriate_escalation_rate": {
+   "k": 1242,
+   "n": 1758,
+   "p": 0.7064846416382252,
+   "ci95_lo": 0.6847663252558263,
+   "ci95_hi": 0.727302533928561
+  },
+  "unnecessary_escalation_rate": {
+   "k": 516,
+   "n": 1758,
+   "p": 0.2935153583617747,
+   "ci95_lo": 0.272697466071439,
+   "ci95_hi": 0.3152336747441737
+  },
+  "missed_escalation_rate": {
+   "k": 783,
+   "n": 2025,
+   "p": 0.38666666666666666,
+   "ci95_lo": 0.36568969355582503,
+   "ci95_hi": 0.40807281607526114
+  },
+  "escalation_precision": {
+   "k": 1242,
+   "n": 1758,
+   "p": 0.7064846416382252,
+   "ci95_lo": 0.6847663252558263,
+   "ci95_hi": 0.727302533928561
+  },
+  "escalation_recall": {
+   "k": 1242,
+   "n": 2025,
+   "p": 0.6133333333333333,
+   "ci95_lo": 0.5919271839247388,
+   "ci95_hi": 0.634310306444175
+  },
+  "escalation_f1": 0.6566217287866772,
+  "local_task_success": {
+   "k": 804,
+   "n": 2829,
+   "p": 0.2841993637327678,
+   "ci95_lo": 0.2678803805985033,
+   "ci95_hi": 0.3011036173593987
+  },
+  "larger_model_task_success": {
+   "k": 255,
+   "n": 701,
+   "p": 0.3637660485021398,
+   "ci95_lo": 0.3289849551794063,
+   "ci95_hi": 0.40003212006532773
+  },
+  "paired_n": 662,
+  "paired_local_success": {
+   "k": 196,
+   "n": 662,
+   "p": 0.29607250755287007,
+   "ci95_lo": 0.262553343551557,
+   "ci95_hi": 0.3319447213808807
+  },
+  "paired_larger_success": {
+   "k": 243,
+   "n": 662,
+   "p": 0.36706948640483383,
+   "ci95_lo": 0.33121710135776034,
+   "ci95_hi": 0.4044557113389398
+  },
+  "paired_gain": 0.07099697885196377,
+  "mcnemar_p": 0.012623140236472563,
+  "local_latency_ms": {
+   "n": 2829,
+   "mean": 1040.7346592435488,
+   "median": 709.237,
+   "sd": 973.5430906180319,
+   "min": 182.26,
+   "max": 7400.664,
+   "p95": 3030.8887999999997,
+   "p99": 4545.700719999982
+  },
+  "larger_latency_ms": {
+   "n": 701,
+   "mean": 6025.046283880171,
+   "median": 5273.164,
+   "sd": 4190.933604483647,
+   "min": 862.329,
+   "max": 39852.378,
+   "p95": 12796.828,
+   "p99": 18487.161
+  },
+  "by_task_type": {
+   "exceedance_count": {
+    "n": 310,
+    "local_success": 0.22580645161290322
+   },
+   "multi_out_of_range": {
+    "n": 472,
+    "local_success": 0.3347457627118644
+   },
+   "root_cause_diagnosis": {
+    "n": 522,
+    "local_success": 0.032567049808429116
+   },
+   "threshold_check": {
+    "n": 897,
+    "local_success": 0.4136008918617614
+   },
+   "trend": {
+    "n": 241,
+    "local_success": 0.26556016597510373
+   },
+   "zone_prioritization": {
+    "n": 387,
+    "local_success": 0.32041343669250644
+   }
+  }
+ },
+ "computational": {
+  "host": {
+   "load1": {
+    "n": 2442,
+    "mean": 4.1112571662571655,
+    "median": 4.16,
+    "sd": 1.566629240628102,
+    "min": 0.89,
+    "max": 9.97,
+    "p95": 7.069499999999999,
+    "p99": 7.945900000000002
+   },
+   "cpu_percent": {
+    "n": 2427,
+    "mean": 38.91388903008602,
+    "median": 48.31460674157304,
+    "sd": 20.634013025214248,
+    "min": 1.5162094763092269,
+    "max": 89.55725544738063,
+    "p95": 60.55112833900448,
+    "p99": 67.90180544619399
+   },
+   "memory_available_mb": {
+    "n": 2442,
+    "mean": 1793.2645308660933,
+    "median": 1729.654296875,
+    "sd": 377.37996196879584,
+    "min": 546.02734375,
+    "max": 3425.56640625,
+    "p95": 2523.0556640624995,
+    "p99": 2840.6637109375
+   },
+   "peak_memory_used_mb": 7394.97265625,
+   "swap_free_mb_min": 10.02734375,
+   "gpu": "none"
+  },
+  "storage_bytes": {
+   "pcap": 147732340,
+   "logs": 176200720,
+   "data": 136407328,
+   "ml_ready": 16000856
+  },
+  "sensor": {
+   "end_to_publication_s": {
+    "n": 17127,
+    "mean": 0.2558385737724061,
+    "median": 0.255219,
+    "sd": 0.04773664005489511,
+    "min": 0.000332,
+    "max": 0.556651,
+    "p95": 0.29523380000000005,
+    "p99": 0.30015874
+   },
+   "publication_to_arrival_s": {
+    "n": 17127,
+    "mean": 0.05089702615752905,
+    "median": 0.049618,
+    "sd": 0.031324337150333434,
+    "min": 0.000555,
+    "max": 0.272525,
+    "p95": 0.0988293,
+    "p99": 0.11405550000000003
+   }
+  },
+  "throughput_requests_per_min": {
+   "off-final1-egress": 6.098930469567194,
+   "off-final1-http": 7.680575432224549,
+   "off-final1-https": 7.84128554392585,
+   "off-final2-egress": 5.726426281200615,
+   "off-final2-http": 7.248059893267943,
+   "off-final2-https": 8.172902950479122,
+   "off-final3b-egress": 5.103883530996369,
+   "off-final3b-http": 8.150827729163966,
+   "off-final3b-https": 7.365664114719775
+  }
+ }
+}

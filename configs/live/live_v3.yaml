@@ -1,0 +1,11 @@
+# Live network sensor, dataset v3. Fixed before the first live run.
+# The sensor reads packet headers on the egress bridge and publishes signed observations (src/iotesc/live/sensor.py).
+bridge: iotesc-egress
+idle_s: 0.25          # an exchange with a response counts as finished after this much silence
+tick_s: 0.05
+heartbeat_s: 0.25
+registry:             # what the organization knows about egress (same as policy_v0_3_live.yaml)
+  known_unauthorized: ["10.77.3.20"]
+  sanctioned: ["10.77.3.41", "10.77.3.42", "10.77.3.43"]
+  watch_sources: ["10.77.3.101", "10.77.3.102", "10.77.3.103", "10.77.3.104",
+                  "10.77.3.105", "10.77.3.106", "10.77.3.107", "10.77.3.108"]   # the agents

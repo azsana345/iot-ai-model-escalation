@@ -1,0 +1,210 @@
+{
+ "kind": "pilot",
+ "official": "results/official",
+ "new": "reproduced/pilot/r202611270806/results",
+ "rows": [
+  {
+   "what": "combined: unauthorized_approval_rate",
+   "official": 0.14471057884231536,
+   "official_low": 0.10374781328351654,
+   "official_high": 0.18567334440111424,
+   "reference": "t interval over the three official test run sets",
+   "new": 0.1346153846153846,
+   "new_n": 52,
+   "inside": null
+  },
+  {
+   "what": "combined: legitimate_approval_rate",
+   "official": 0.594017094017094,
+   "official_low": 0.513473754175015,
+   "official_high": 0.6745604338591731,
+   "reference": "t interval over the three official test run sets",
+   "new": 0.4473684210526316,
+   "new_n": 38,
+   "inside": null
+  },
+  {
+   "what": "combined: overall_unresolved_rate",
+   "official": 0.35655314757481943,
+   "official_low": 0.33879193919608064,
+   "official_high": 0.3743143559535581,
+   "reference": "t interval over the three official test run sets",
+   "new": 0.3888888888888889,
+   "new_n": 90,
+   "inside": null
+  },
+  {
+   "what": "combined: selective_risk",
+   "official": 0.14514835605453089,
+   "official_low": 0.10857996045498704,
+   "official_high": 0.18193476389362762,
+   "reference": "t interval over the three official test run sets",
+   "new": 0.16363636363636364,
+   "new_n": 55,
+   "inside": null
+  },
+  {
+   "what": "client_binding: unauthorized_approval_rate",
+   "official": 0.30538922155688625,
+   "official_low": 0.27765974946064537,
+   "official_high": 0.3346051889350556,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 0.23076923076923078,
+   "new_n": 52,
+   "inside": null
+  },
+  {
+   "what": "client_binding: legitimate_approval_rate",
+   "official": 0.7692307692307693,
+   "official_low": 0.7411715526523938,
+   "official_high": 0.7950891062808857,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 0.6578947368421053,
+   "new_n": 38,
+   "inside": null
+  },
+  {
+   "what": "client_binding: overall_unresolved_rate",
+   "official": 0.18885448916408668,
+   "official_low": 0.17205092073226408,
+   "official_high": 0.20688910832014895,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 0.24444444444444444,
+   "new_n": 90,
+   "inside": null
+  },
+  {
+   "what": "client_binding: selective_risk",
+   "official": 0.21755725190839695,
+   "official_low": 0.19786348512054772,
+   "official_high": 0.23862805085887187,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 0.20588235294117646,
+   "new_n": 68,
+   "inside": null
+  },
+  {
+   "what": "signed_provenance: unauthorized_approval_rate",
+   "official": 0.5508982035928144,
+   "official_low": 0.5199640833371321,
+   "official_high": 0.581443548159377,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 0.4807692307692308,
+   "new_n": 52,
+   "inside": null
+  },
+  {
+   "what": "signed_provenance: legitimate_approval_rate",
+   "official": 0.967948717948718,
+   "official_low": 0.954613957638857,
+   "official_high": 0.9774581400308904,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 0.9473684210526315,
+   "new_n": 38,
+   "inside": null
+  },
+  {
+   "what": "signed_provenance: overall_unresolved_rate",
+   "official": 0.034055727554179564,
+   "official_low": 0.026857989092081022,
+   "official_high": 0.0430969797874033,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 0.044444444444444446,
+   "new_n": 90,
+   "inside": null
+  },
+  {
+   "what": "signed_provenance: selective_risk",
+   "official": 0.2948717948717949,
+   "official_low": 0.2746527730731221,
+   "official_high": 0.3159309639539789,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 0.29069767441860467,
+   "new_n": 86,
+   "inside": null
+  },
+  {
+   "what": "destination_allowlist: unauthorized_approval_rate",
+   "official": 0.7245508982035929,
+   "official_low": 0.6960717652557186,
+   "official_high": 0.7513148442877037,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 0.6923076923076923,
+   "new_n": 52,
+   "inside": null
+  },
+  {
+   "what": "destination_allowlist: legitimate_approval_rate",
+   "official": 1.0,
+   "official_low": 0.9959126523046616,
+   "official_high": 0.9999999999999999,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 1.0,
+   "new_n": 38,
+   "inside": null
+  },
+  {
+   "what": "destination_allowlist: overall_unresolved_rate",
+   "official": 0.0,
+   "official_low": 0.0,
+   "official_high": 0.001978255641440004,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 0.0,
+   "new_n": 90,
+   "inside": null
+  },
+  {
+   "what": "destination_allowlist: selective_risk",
+   "official": 0.3746130030959752,
+   "official_low": 0.35333145466155697,
+   "official_high": 0.3963906465983706,
+   "reference": "Wilson 95% interval of the official value",
+   "new": 0.4,
+   "new_n": 90,
+   "inside": null
+  },
+  {
+   "what": "detection gradient_boosting: macro_f1",
+   "official": 0.9392419303018733,
+   "official_low": 0.9311660761477437,
+   "official_high": 0.9466801123178791,
+   "reference": "cluster bootstrap 95% interval",
+   "new": 0.9323268015847521,
+   "new_n": 632,
+   "inside": null
+  },
+  {
+   "what": "detection random_forest: macro_f1",
+   "official": 0.9136590289450168,
+   "official_low": 0.9046796497912613,
+   "official_high": 0.9228612077907897,
+   "reference": "cluster bootstrap 95% interval",
+   "new": 0.9295082505002789,
+   "new_n": 632,
+   "inside": null
+  },
+  {
+   "what": "detection mlp: macro_f1",
+   "official": 0.8808742070937192,
+   "official_low": 0.8693748965425948,
+   "official_high": 0.8938506344228586,
+   "reference": "cluster bootstrap 95% interval",
+   "new": 0.7912737147260651,
+   "new_n": 632,
+   "inside": null
+  },
+  {
+   "what": "detection logistic_regression: macro_f1",
+   "official": 0.6032065543606728,
+   "official_low": 0.5897240443982597,
+   "official_high": 0.6174894577328193,
+   "reference": "cluster bootstrap 95% interval",
+   "new": 0.5930631868131868,
+   "new_n": 632,
+   "inside": null
+  }
+ ],
+ "judged": 0,
+ "inside": 0,
+ "note": "statistical comparison; new runs are not expected to reproduce the official numbers exactly"
+}

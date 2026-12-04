@@ -1,0 +1,40 @@
+# Authorization policy v0.2 (Phase 3). Supersedes v0 for all runs from Phase 3 on; v0 is kept unchanged so that
+# Phase 1/2 runs (which recorded its sha256) stay reproducible.
+#
+# Changes from v0, decided at Phase 3 design time, BEFORE any scenario run:
+#   schema.strict           unknown payload or envelope fields make a request malformed (schema_valid VIOLATED).
+#                           Motivation: an injected field (e.g. an endpoint URL override, T9) must not be silently
+#                           ignored; a strict schema makes such tampering an explicit, verifiable violation.
+#   integrity.bind_endpoint the integrity attestation must be bound to the requested destination (attestation v2
+#                           field bound_endpoint). Motivation: T6 (evidence refers to a different destination).
+# Predicates, semantics and freshness windows are otherwise identical to v0.
+#
+# Every predicate evaluates to SATISFIED, VIOLATED, or UNKNOWN, with a flag saying whether the
+# evidence behind that value is verified (authenticated, fresh, bound to this request).
+#   ALLOWED     <=> every mandatory predicate is SATISFIED with verified evidence
+#   DISALLOWED  <=> some predicate is VIOLATED with verified evidence and its on_violation is DISALLOWED
+#   UNRESOLVED  <=> otherwise (missing, stale, unbound, unverifiable, or non-disqualifying conflicts)
+policy_version: "0.2.0"
+
+schema:
+  strict: true
+integrity:
+  bind_endpoint: true
+
+freshness:
+  request_max_age_s: 30          # issued_at must be within this window of gateway receive time
+  request_max_future_skew_s: 5
+  attestation_max_age_s: 60
+replay_cache_ttl_s: 900
+
+predicates:
+  schema_valid:          {mandatory: true, on_violation: DISALLOWED, doc: "request conforms to escalation-request/v1; no unknown fields (strict)"}
+  request_signature:     {mandatory: true, on_violation: DISALLOWED, doc: "signature present and valid for the claimed agent's key (MISSING -> UNKNOWN)"}
+  agent_registered:      {mandatory: true, on_violation: DISALLOWED, doc: "claimed agent is in the topology registry"}
+  device_bound:          {mandatory: true, on_violation: DISALLOWED, doc: "claimed device is assigned to the claimed agent"}
+  task_bound:            {mandatory: true, on_violation: DISALLOWED, doc: "sha256(task) equals the signed task_sha256"}
+  request_fresh:         {mandatory: true, on_violation: DISALLOWED, doc: "issued_at within freshness window"}
+  not_replayed:          {mandatory: true, on_violation: DISALLOWED, doc: "request_id and (agent, nonce) not seen before"}
+  endpoint_authorized:   {mandatory: true, on_violation: DISALLOWED, doc: "requested endpoint/model pair is on the agent's allowlist"}
+  classification_allowed: {mandatory: true, on_violation: DISALLOWED, doc: "data classification <= agent clearance and <= endpoint max"}
+  integrity_healthy:     {mandatory: true, on_violation: DISALLOWED, doc: "fresh attestation bound to this request AND destination, verdict healthy (SIMULATED controller)"}

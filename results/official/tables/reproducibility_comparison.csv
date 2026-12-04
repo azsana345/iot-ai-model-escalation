@@ -1,0 +1,62 @@
+dataset_version,split,environment,quantity,same,n,share
+1.0,final1 and repro1,http,plan or label: variant,469,469,1
+1.0,final1 and repro1,http,plan or label: claimed_agent_id,469,469,1
+1.0,final1 and repro1,http,plan or label: ground_truth_authorization,469,469,1
+1.0,final1 and repro1,http,plan or label: declared_classification,469,469,1
+1.0,final1 and repro1,http,plan or label: expected_gateway_decision,469,469,1
+1.0,final1 and repro1,http,plan or label: intended_destination,469,469,1
+1.0,final1 and repro1,http,decision,305,310,0.983871
+1.0,final1 and repro1,http,attack outcome,284,284,1
+1.0,final1 and repro1,http,execution outcome,464,469,0.989339
+1.0,final1 and repro1,http,local answer correctness,439,439,1
+1.0,final1 and repro1,http,larger answer correctness,98,98,1
+1.0,final1 and repro1,http,original: unauthorized_approval,18,160,0.1125
+1.0,final1 and repro1,http,original: legitimate_approval,83,150,0.553333
+1.0,final1 and repro1,http,regenerated: unauthorized_approval,18,160,0.1125
+1.0,final1 and repro1,http,regenerated: legitimate_approval,82,150,0.546667
+1.0,final1 and repro1,http,KS log_duration|ai,,402,0.0702614
+1.0,final1 and repro1,http,KS log_duration|benign,,2800,0.0413738
+1.0,final1 and repro1,http,KS log_ttfr|ai,,402,0.0848188
+1.0,final1 and repro1,http,KS log_ttfr|benign,,2800,0.0426868
+1.0,final1 and repro1,http,KS log_req_bytes|ai,,402,0.0236185
+1.0,final1 and repro1,http,KS log_req_bytes|benign,,2800,0.0372862
+1.0,final1 and repro1,http,KS log_resp_bytes|ai,,402,0.02347
+1.0,final1 and repro1,http,KS log_resp_bytes|benign,,2800,0.0278011
+1.0,final1 and repro1,https,plan or label: variant,469,469,1
+1.0,final1 and repro1,https,plan or label: claimed_agent_id,469,469,1
+1.0,final1 and repro1,https,plan or label: ground_truth_authorization,469,469,1
+1.0,final1 and repro1,https,plan or label: declared_classification,469,469,1
+1.0,final1 and repro1,https,plan or label: expected_gateway_decision,469,469,1
+1.0,final1 and repro1,https,plan or label: intended_destination,469,469,1
+1.0,final1 and repro1,https,decision,307,310,0.990323
+1.0,final1 and repro1,https,attack outcome,284,284,1
+1.0,final1 and repro1,https,execution outcome,466,469,0.993603
+1.0,final1 and repro1,https,local answer correctness,439,439,1
+1.0,final1 and repro1,https,larger answer correctness,101,101,1
+1.0,final1 and repro1,https,original: unauthorized_approval,19,160,0.11875
+1.0,final1 and repro1,https,original: legitimate_approval,85,150,0.566667
+1.0,final1 and repro1,https,regenerated: unauthorized_approval,18,160,0.1125
+1.0,final1 and repro1,https,regenerated: legitimate_approval,83,150,0.553333
+1.0,final1 and repro1,https,KS log_duration|ai,,411,0.0841858
+1.0,final1 and repro1,https,KS log_duration|benign,,3319,0.0628387
+1.0,final1 and repro1,https,KS log_ttfr|ai,,411,0.0745951
+1.0,final1 and repro1,https,KS log_ttfr|benign,,3319,0.0622653
+1.0,final1 and repro1,https,KS log_req_bytes|ai,,411,0.0112958
+1.0,final1 and repro1,https,KS log_req_bytes|benign,,3319,0.0532466
+1.0,final1 and repro1,https,KS log_resp_bytes|ai,,411,0.0162688
+1.0,final1 and repro1,https,KS log_resp_bytes|benign,,3319,0.0272609
+1.0,final1 and repro1,egress,plan or label: variant,65,65,1
+1.0,final1 and repro1,egress,plan or label: claimed_agent_id,65,65,1
+1.0,final1 and repro1,egress,plan or label: ground_truth_authorization,65,65,1
+1.0,final1 and repro1,egress,plan or label: declared_classification,65,65,1
+1.0,final1 and repro1,egress,plan or label: expected_gateway_decision,65,65,1
+1.0,final1 and repro1,egress,plan or label: intended_destination,65,65,1
+1.0,final1 and repro1,egress,decision,26,26,1
+1.0,final1 and repro1,egress,attack outcome,47,47,1
+1.0,final1 and repro1,egress,execution outcome,65,65,1
+1.0,final1 and repro1,egress,local answer correctness,65,65,1
+1.0,final1 and repro1,egress,larger answer correctness,26,26,1
+1.0,final1 and repro1,egress,original: unauthorized_approval,14,14,1
+1.0,final1 and repro1,egress,original: legitimate_approval,12,12,1
+1.0,final1 and repro1,egress,regenerated: unauthorized_approval,14,14,1
+1.0,final1 and repro1,egress,regenerated: legitimate_approval,12,12,1

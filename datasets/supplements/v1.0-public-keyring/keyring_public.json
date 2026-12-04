@@ -1,0 +1,67 @@
+{
+ "agent-01#k1": {
+  "owner": "agent-01",
+  "public_key": "FjTgM+gPr2+HeaNWizChtB2EaJDcvKmjxqmqjq3Yviw=",
+  "role": "edge_agent"
+ },
+ "agent-02#k1": {
+  "owner": "agent-02",
+  "public_key": "CjYVhPI+HN44zwenv+zHexo70/fMnNGUID8qP6wuubA=",
+  "role": "edge_agent"
+ },
+ "agent-03#k1": {
+  "owner": "agent-03",
+  "public_key": "8XNst12mrzjtqf732/uK0rlAjV37mpitI+g65OU2fek=",
+  "role": "edge_agent"
+ },
+ "agent-04#k1": {
+  "owner": "agent-04",
+  "public_key": "U9/kLg9uw1hf4DUTYOSAft7nIfz2sz3ATPkfKremYLI=",
+  "role": "edge_agent"
+ },
+ "agent-05#k1": {
+  "owner": "agent-05",
+  "public_key": "bWiBtzsur0rMPyLAwORe2vUaVGvHHA8ZqdOX0rRwDhc=",
+  "role": "edge_agent"
+ },
+ "agent-06#k1": {
+  "owner": "agent-06",
+  "public_key": "h2h5JHiwsUlu74/5YOtJ+1jfifdMY0LfXxgkppRAfY8=",
+  "role": "edge_agent"
+ },
+ "agent-07#k1": {
+  "owner": "agent-07",
+  "public_key": "HJ2zH+FCkrCcfCyOT9kAdpHplrF4JN4XP5ptit9DIFI=",
+  "role": "edge_agent"
+ },
+ "agent-08#k1": {
+  "owner": "agent-08",
+  "public_key": "cIqNJp3VTuUoMGOUrasRb2rHjOs9uwvgoLpbF8XddXY=",
+  "role": "edge_agent"
+ },
+ "ai-gateway#k1": {
+  "owner": "ai-gateway",
+  "public_key": "wPeEZ3Km1EiL9ylgRGzeOoHSE3W6nWIkpwfpRxirZWg=",
+  "role": "gateway"
+ },
+ "host-observer-approved#k1": {
+  "owner": "host-observer-approved",
+  "public_key": "MeyH54aY3S3TbCFwgOtOkITF+BC3aNEz8xqLTQY/8zs=",
+  "role": "host_observer"
+ },
+ "host-observer-unauthorized#k1": {
+  "owner": "host-observer-unauthorized",
+  "public_key": "vIQ8neyH2K0FDCqcuLh4eZzRF5ljApK5+MTqqk1s6ls=",
+  "role": "host_observer"
+ },
+ "integrity-controller#k1": {
+  "owner": "integrity-controller",
+  "public_key": "fWtCxwgzZVSDefOPCE08OPx1KJMW8icFaqB+8ZrV9iA=",
+  "role": "integrity_controller"
+ },
+ "network-sensor#k1": {
+  "owner": "network-sensor",
+  "public_key": "9a87TG3WgbUXpdODtgdE+/j/dWfI9KQrQ/lcLMYmF+I=",
+  "role": "network_sensor"
+ }
+}

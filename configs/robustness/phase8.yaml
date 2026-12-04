@@ -1,0 +1,42 @@
+# Phase 8: evidence ablations and robustness. Fixed BEFORE any Phase 8 result was computed.
+# All experiments replay policies offline with the gateway's decision function on recorded decision-time evidence
+# (Phase 6 method). Ground truth is used only to SIMULATE unreliable sources (e.g. a controller's error depends on
+# the agent's true state) and to score.
+release: datasets/releases/v2
+cross_run_release: datasets/releases/v1-r1
+phase6_config: configs/authorization/phase6.yaml
+policy_hardened: configs/policy/policy_v0_4.yaml
+
+# Decision-time evidence groups (predicates of v0.4 + N). The ablation evaluates every non-empty subset.
+sources:
+  G_msg: [schema_valid, request_signature, request_fresh, not_replayed]                # gateway-observed message checks
+  G_content: [agent_registered, device_bound, task_bound, endpoint_authorized, classification_allowed]  # signed claims vs registry
+  I: [integrity_healthy]                                                                # integrity controller
+  N: [no_recent_bypass]                                                                 # network sensor (+ detector)
+  C: [client_bound]                                                                     # client address binding
+full_policy: [G_msg, G_content, I, N, C]
+
+missingness:                      # detectable missingness: the evidence is absent and the policy knows it
+  sources: [I, N, C]
+  p: [0.0, 0.05, 0.1, 0.25, 0.5]
+  joint_I_N_p: [0.0, 0.1, 0.25, 0.5]
+  handling: [abstain, fail_open, fail_closed]   # missing -> UNKNOWN (trust-aware) | treated as SATISFIED | as VIOLATED
+  seeds: [0, 1, 2, 3, 4]
+
+reliability:
+  controller:                     # redraw every usable attestation's verdict from the agent's TRUE state
+    fnr: [0.0, 0.05, 0.1, 0.25, 0.5]   # compromised agent attested healthy
+    fpr: [0.0, 0.05, 0.1, 0.25]        # healthy agent attested compromised
+    seeds: [0, 1, 2, 3, 4]
+  detector:                       # simulated N detector on unregistered egress, from the exchange's TRUE class
+    tpr: [1.0, 0.9, 0.75, 0.5, 0.0]
+    fpr: [0.0, 0.01, 0.05, 0.1, 0.25]
+    seeds: [0, 1, 2, 3, 4]
+
+tradeoff:
+  windows_s: [5, 10, 30, 60, 120, 300]
+
+generalization:
+  detector_seeds: [0, 1, 2, 3, 4]
+  bootstrap_reps: 2000
+  bootstrap_seed: 20261113

@@ -1,0 +1,7 @@
+task,dataset,positive,negative,kind
+T0,original,known_unauthorized or unknown AI endpoint,approved AI model and benign services,real ground truth
+T0,external,every exchange (an AI endpoint not registered by the organisation = unknown AI endpoint),none,synthetic policy assignment
+T1,original,"approved, known_unauthorized or unknown AI endpoint",benign services,real ground truth
+T1,external,every exchange with the LLM service (POST /generate primary; GET /health separate),none,real (destination is an LLM service)
+T2,external,model id 1-10 (multiclass),-,real ground truth from file names
+authorization,external,-,-,"not available: no identity, policy, integrity or decision ground truth"

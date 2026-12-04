@@ -1,0 +1,13 @@
+{
+ "deviations": [
+  {"what": "final set 3 was interrupted by a power-off and executed again from the start as off-final3b (same seed and plan)", "file": "interruption_final3.json"},
+  {"what": "Windows installed pending updates between final2 and final3b, so final3b and repro1 ran on an updated host", "file": "interruption_final3.json"},
+  {"what": "src/iotesc/dataset/netflow.py: a reused client port on the TLS port no longer adds the server's handshake to the old exchange",
+   "found_by": "dataset validation (independent reconstruction from the captures)",
+   "effect": "5 of 149,693 exchanges changed, one of them in the detection view; look-back columns of 16 requests changed; no label and no decision changed",
+   "timing": "found after the first evaluation of the official data had been looked at; the detector, policy and evaluation settings were not touched and every evaluation was rerun"},
+  {"what": "src/iotesc/live/flow.py, the live sensor, has the same defect and was left as it ran. It can make an old contact look recent, which withholds approval (the safe direction)",
+   "effect": "documented as a limitation"},
+  {"what": "official/validate.py, adversarial.py and reproducibility.py were written after the freeze; they validate and report and choose nothing"}
+ ]
+}

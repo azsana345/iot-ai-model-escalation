@@ -1,0 +1,20 @@
+[extract] main: 5000/60000 captures, 12 s
+[extract] main: 10000/60000 captures, 25 s
+[extract] main: 15000/60000 captures, 37 s
+[extract] main: 20000/60000 captures, 45 s
+[extract] main: 25000/60000 captures, 56 s
+[extract] main: 30000/60000 captures, 83 s
+[extract] main: 35000/60000 captures, 116 s
+[extract] main: 40000/60000 captures, 133 s
+[extract] main: 45000/60000 captures, 151 s
+[extract] main: 50000/60000 captures, 171 s
+[extract] main: 55000/60000 captures, 177 s
+[extract] main: 60000/60000 captures, 188 s
+[extract] main: 60000 captures -> 120005 exchanges in 192 s
+[extract] temp03: 600 captures -> 1198 exchanges in 3 s
+[extract] temp05: 600 captures -> 1200 exchanges in 2 s
+[extract] temp07: 600 captures -> 1200 exchanges in 2 s
+[extract] delay: 1000 captures -> 2000 exchanges in 2 s
+[extract] crafted: 1000 captures -> 1998 exchanges in 5 s
+[extract] scalability: 2000 captures -> 4011 exchanges in 8 s
+[extract] done 131612 exchanges

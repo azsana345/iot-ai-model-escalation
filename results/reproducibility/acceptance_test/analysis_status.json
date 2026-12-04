@@ -1,0 +1,70 @@
+{
+ "compared_with": "results/official",
+ "tolerance_relative": 1e-09,
+ "files": {
+  "adversarial.json": {
+   "source": "recalculated (attack lab, no dataset needed)",
+   "values": 1951,
+   "differences": 0,
+   "status": "same"
+  },
+  "authorization.json": {
+   "source": "recalculated from the official dataset",
+   "values": 5512,
+   "differences": 0,
+   "status": "same"
+  },
+  "detection.json": {
+   "source": "recalculated from the official dataset",
+   "values": 40097,
+   "differences": 0,
+   "status": "same"
+  },
+  "identification.json": {
+   "source": "recalculated from the official dataset",
+   "values": 297,
+   "differences": 0,
+   "status": "same"
+  },
+  "leakage_audit.json": {
+   "source": "recalculated from the official dataset",
+   "values": 50,
+   "differences": 0,
+   "status": "same"
+  },
+  "learning_curve.json": {
+   "source": "recalculated from the official dataset",
+   "values": 1893,
+   "differences": 0,
+   "status": "same"
+  },
+  "openset.json": {
+   "source": "recalculated from the official dataset",
+   "values": 51743,
+   "differences": 0,
+   "status": "same"
+  },
+  "reproducibility.json": {
+   "source": "needs the regenerated run set (historical archive, reproduction_artifacts)",
+   "status": "not reproduced (file not produced)"
+  },
+  "authorization_decisions.csv.gz": {
+   "rows": 1938,
+   "status": "same"
+  },
+  "detection_predictions.csv.gz": {
+   "rows": 527320,
+   "status": "same"
+  },
+  "identification_predictions.csv.gz": {
+   "rows": 64002,
+   "status": "same"
+  },
+  "openset_predictions.csv.gz": {
+   "rows": 53335,
+   "status": "same"
+  }
+ },
+ "values_compared": 101543,
+ "differences": 0
+}

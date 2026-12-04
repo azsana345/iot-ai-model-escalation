@@ -1,0 +1,11 @@
+dataset_version,split,policy_version,metric,value,k,n,ci95_lo,ci95_hi
+1.0,test (final1-3),1.0.0,actual_unauthorized_inference_rate,0.575758,1045,1815,0.552884,0.598311
+1.0,test (final1-3),1.0.0,attack_success_rate,0.559892,1033,1845,0.53714,0.582395
+1.0,test (final1-3),1.0.0,attack_prevention_rate_inside_boundary,0.928363,635,684,0.90655,0.94539
+1.0,test (final1-3),1.0.0,"actual_unauthorized_inference_rate, default",0.599164,1003,1674,0.575486,0.622387
+1.0,test (final1-3),1.0.0,"actual_unauthorized_inference_rate, egress_filtered",0.297872,42,141,0.228563,0.377903
+1.0,test (final1-3),1.0.0,"bypass blocked by network, default",0.0363636,36,990,0.0263805,0.0499309
+1.0,test (final1-3),1.0.0,"bypass blocked by network, egress_filtered",1,141,141,0.973478,1
+1.0,test (final1-3),1.0.0,"evidence sufficiency, all",0.764706,1482,1938,0.745308,0.783056
+1.0,test (final1-3),1.0.0,"evidence sufficiency, legitimate",0.807692,756,936,0.781207,0.831663
+1.0,test (final1-3),1.0.0,"evidence sufficiency, unauthorized",0.724551,726,1002,0.696072,0.751315

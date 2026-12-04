@@ -1,0 +1,105 @@
+{
+    "ollama_image": "ollama/ollama:0.40.16@sha256:910d0d8107b538fb0894e63163eb195de0cc7aefcbc666dc62d3b18f71124592",
+    "llama_cpp_image": "ghcr.io/ggml-org/llama.cpp@sha256:9222db8bf58b508a36df219e16c9c9d6e2e15c6e0b80df03896bba09a14b8ccf",
+    "models": [
+        {
+            "model": "granite4:350m",
+            "volume": "iotesc-models-heldout",
+            "manifest_sha256": "85481644e1c9a2f596c392b1f58f4dc81eb7d497590191c5749b0eca46f1b482",
+            "layers": [
+                {
+                    "mediaType": "application/vnd.ollama.image.model",
+                    "digest": "sha256:431e956cac90a7e4d36a9b37bb086c413491c598bb51f90ada8e0c75d0219645",
+                    "size": 708439456
+                },
+                {
+                    "mediaType": "application/vnd.ollama.image.template",
+                    "digest": "sha256:0f6ec9740c765c3fb0dc38fe25f4d283c3bc1ede32b76f81c3a971daef20f76c",
+                    "size": 7082
+                },
+                {
+                    "mediaType": "application/vnd.ollama.image.license",
+                    "digest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+                    "size": 11358
+                },
+                {
+                    "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+                    "digest": "sha256:5eee845b49c4b72ef9e385463a1e2ea9f6f937e08b019f3bbecec12bc1927221",
+                    "size": 828
+                }
+            ],
+            "total_bytes": 708458724
+        },
+        {
+            "model": "smollm2:135m",
+            "volume": "iotesc-models-extra",
+            "manifest_sha256": "bd88ef9f857014a7821d1a781c6ad6675c23b75f86dccfa868c510c170b80d32",
+            "layers": [
+                {
+                    "mediaType": "application/vnd.ollama.image.model",
+                    "digest": "sha256:f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57",
+                    "size": 270885952
+                },
+                {
+                    "mediaType": "application/vnd.ollama.image.system",
+                    "digest": "sha256:fbacade46b4da804e0398c339c64b944d4b954452adf77cf050b49420116129e",
+                    "size": 68
+                },
+                {
+                    "mediaType": "application/vnd.ollama.image.template",
+                    "digest": "sha256:d502d55c1d609104ae6127aee92eb940e51e15c56dfb26dbd067e2771ee746f1",
+                    "size": 675
+                },
+                {
+                    "mediaType": "application/vnd.ollama.image.license",
+                    "digest": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+                    "size": 11357
+                },
+                {
+                    "mediaType": "application/vnd.ollama.image.params",
+                    "digest": "sha256:f02dd72bb2423204352eabc5637b44d79d17f109fdb510a7c51455892aa2d216",
+                    "size": 59
+                },
+                {
+                    "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+                    "digest": "sha256:9077fe9d2ae1a4a41a868836b56b8163731a8fe16621397028c2c76f838c6907",
+                    "size": 1124
+                }
+            ],
+            "total_bytes": 270899235
+        },
+        {
+            "model": "tinyllama:1.1b",
+            "volume": "iotesc-models-extra",
+            "manifest_sha256": "53882fb3a8147a6388661cf50dd3ed9b12aac515020865bbe2ed30ed6f61fe5b",
+            "layers": [
+                {
+                    "mediaType": "application/vnd.ollama.image.model",
+                    "digest": "sha256:2af3b81862c6be03c769683af18efdadb2c33f60ff32ab6f83e42c043d6c7816",
+                    "size": 637699456
+                },
+                {
+                    "mediaType": "application/vnd.ollama.image.template",
+                    "digest": "sha256:af0ddbdaaa26f30d54d727f9dd944b76bdb926fdaf9a58f63f78c532f57c191f",
+                    "size": 70
+                },
+                {
+                    "mediaType": "application/vnd.ollama.image.system",
+                    "digest": "sha256:c8472cd9daed5e7c20aa53689e441e10620a002aacd58686aeac2cb188addb5c",
+                    "size": 31
+                },
+                {
+                    "mediaType": "application/vnd.ollama.image.params",
+                    "digest": "sha256:fa956ab37b8c21152f975a7fcdd095c4fee8754674b21d9b44d710435697a00d",
+                    "size": 98
+                },
+                {
+                    "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+                    "digest": "sha256:2644915ede352ea7bdfaff0bfac0be74c719d5d5202acb63a6fb095b52f394a4",
+                    "size": 851
+                }
+            ],
+            "total_bytes": 637700506
+        }
+    ]
+}

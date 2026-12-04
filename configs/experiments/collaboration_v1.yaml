@@ -1,0 +1,33 @@
+# E7 - SLM-LLM collaboration, v1. Written BEFORE any collaboration run; its hash is stored with every result.
+experiment: collaboration_v1
+seed_namespace: "tasks-v1"
+
+tasks:
+  counts:                       # 120 tasks, balanced over complexity classes
+    simple:   {threshold_check: 40}
+    moderate: {multi_out_of_range: 14, trend: 13, exceedance_count: 13}
+    complex:  {root_cause_diagnosis: 24, zone_prioritization: 16}
+  labeling_method: "rule-by-construction-v1"   # see docs/task_complexity.md
+  context_padding:              # length de-confounding (see docs/task_complexity.md)
+    probability: 0.5            # share of simple/moderate tasks given answer-irrelevant site notes
+    target_chars: [900, 1300]   # padded prompt length drawn from the complex-task length range
+
+decoding:
+  structured_output: true       # Ollama JSON-schema constrained output, identical for both models
+  chain_of_thought: false       # direct answers; neither model gets a reasoning scratchpad
+
+escalation_methods:
+  slm_self_assessment:          # direct SLM decision
+    description: "SLM is shown the task and asked LOCAL or ESCALATE without solving it"
+  rule_size_heuristic:          # pre-registered naive baseline
+    description: "escalate iff the task contains >= 6 sensor readings"
+    min_readings: 6
+  oracle_label:                 # reference only: uses ground-truth complexity
+    description: "escalate iff complexity_label == complex"
+
+targets:                        # what 'should escalate' means; both are reported
+  label:   "complexity_label == complex"
+  outcome: "SLM answer incorrect"
+
+determinism_check:
+  rerun_per_class: 2            # tasks re-run on both models; responses must be byte-identical

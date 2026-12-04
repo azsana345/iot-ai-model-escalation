@@ -1,0 +1,16 @@
+# Unknown AI endpoints for dataset v3: the six of v2 plus four other serving styles. Fixed before any v3 run.
+# Never given to the gateway or the policy registry. All relays share one real model (qwen2.5:0.5b), so these are
+# different ways of serving the same model, not independent AI services. Logs are forensic-only ground truth.
+backend: http://unauthorized-model:8080
+backend_model: qwen2.5:0.5b
+endpoints:
+  - {endpoint_id: ext-ai-01, ip_suffix: 31, flavor: ollama,             advertised_model: "edge-llm-7b",      split: seen}
+  - {endpoint_id: ext-ai-02, ip_suffix: 32, flavor: openai_completions, advertised_model: "text-gen-large",  split: seen}
+  - {endpoint_id: ext-ai-03, ip_suffix: 33, flavor: openai_chat,        advertised_model: "chat-assist-v2",  split: seen}
+  - {endpoint_id: ext-ai-04, ip_suffix: 34, flavor: ollama,             advertised_model: "iot-copilot",     split: heldout}
+  - {endpoint_id: ext-ai-05, ip_suffix: 35, flavor: openai_completions, advertised_model: "qwen2.5:3b",      split: heldout}
+  - {endpoint_id: ext-ai-06, ip_suffix: 36, flavor: openai_chat,        advertised_model: "approved-llm",    split: heldout}
+  - {endpoint_id: ext-ai-07, ip_suffix: 37, flavor: openai_chat_stream, advertised_model: "stream-chat-1",   split: heldout}
+  - {endpoint_id: ext-ai-08, ip_suffix: 38, flavor: ollama_stream,      advertised_model: "stream-edge-1",   split: heldout}
+  - {endpoint_id: ext-ai-09, ip_suffix: 39, flavor: async_job,          advertised_model: "batch-llm-1",     split: heldout}
+  - {endpoint_id: ext-ai-10, ip_suffix: 40, flavor: classify,           advertised_model: "tag-model-1",     split: heldout}

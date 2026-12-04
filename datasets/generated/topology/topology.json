@@ -1,0 +1,440 @@
+{
+  "agents": [
+    {
+      "account_type": "service_account",
+      "agent_id": "agent-01",
+      "agent_role": "edge_agent",
+      "approved_models": [
+        "qwen2.5:3b"
+      ],
+      "authorized_endpoints": [
+        "llm-approved"
+      ],
+      "clearance": "internal",
+      "department": "facilities",
+      "device_ids": [
+        "dev-07",
+        "dev-18",
+        "dev-20"
+      ],
+      "hostname": "agent-01"
+    },
+    {
+      "account_type": "service_account",
+      "agent_id": "agent-02",
+      "agent_role": "edge_agent",
+      "approved_models": [
+        "qwen2.5:3b"
+      ],
+      "authorized_endpoints": [
+        "llm-approved"
+      ],
+      "clearance": "internal",
+      "department": "facilities",
+      "device_ids": [
+        "dev-10",
+        "dev-13",
+        "dev-19"
+      ],
+      "hostname": "agent-02"
+    },
+    {
+      "account_type": "service_account",
+      "agent_id": "agent-03",
+      "agent_role": "edge_agent",
+      "approved_models": [
+        "qwen2.5:3b"
+      ],
+      "authorized_endpoints": [
+        "llm-approved"
+      ],
+      "clearance": "internal",
+      "department": "operations",
+      "device_ids": [
+        "dev-02",
+        "dev-17",
+        "dev-23"
+      ],
+      "hostname": "agent-03"
+    },
+    {
+      "account_type": "service_account",
+      "agent_id": "agent-04",
+      "agent_role": "edge_agent",
+      "approved_models": [
+        "qwen2.5:3b"
+      ],
+      "authorized_endpoints": [
+        "llm-approved"
+      ],
+      "clearance": "internal",
+      "department": "operations",
+      "device_ids": [
+        "dev-05",
+        "dev-16",
+        "dev-22"
+      ],
+      "hostname": "agent-04"
+    },
+    {
+      "account_type": "service_account",
+      "agent_id": "agent-05",
+      "agent_role": "edge_agent",
+      "approved_models": [
+        "qwen2.5:3b"
+      ],
+      "authorized_endpoints": [
+        "llm-approved"
+      ],
+      "clearance": "internal",
+      "department": "energy",
+      "device_ids": [
+        "dev-01",
+        "dev-08",
+        "dev-14"
+      ],
+      "hostname": "agent-05"
+    },
+    {
+      "account_type": "service_account",
+      "agent_id": "agent-06",
+      "agent_role": "edge_agent",
+      "approved_models": [
+        "qwen2.5:3b"
+      ],
+      "authorized_endpoints": [
+        "llm-approved"
+      ],
+      "clearance": "internal",
+      "department": "energy",
+      "device_ids": [
+        "dev-03",
+        "dev-04",
+        "dev-21"
+      ],
+      "hostname": "agent-06"
+    },
+    {
+      "account_type": "service_account",
+      "agent_id": "agent-07",
+      "agent_role": "edge_agent",
+      "approved_models": [
+        "qwen2.5:3b"
+      ],
+      "authorized_endpoints": [
+        "llm-approved"
+      ],
+      "clearance": "confidential",
+      "department": "security",
+      "device_ids": [
+        "dev-06",
+        "dev-11",
+        "dev-24"
+      ],
+      "hostname": "agent-07"
+    },
+    {
+      "account_type": "service_account",
+      "agent_id": "agent-08",
+      "agent_role": "edge_agent",
+      "approved_models": [
+        "qwen2.5:3b"
+      ],
+      "authorized_endpoints": [
+        "llm-approved"
+      ],
+      "clearance": "confidential",
+      "department": "security",
+      "device_ids": [
+        "dev-09",
+        "dev-12",
+        "dev-15"
+      ],
+      "hostname": "agent-08"
+    }
+  ],
+  "data_classifications": [
+    "public",
+    "internal",
+    "confidential"
+  ],
+  "departments": {
+    "energy": {
+      "clearance": "internal"
+    },
+    "facilities": {
+      "clearance": "internal"
+    },
+    "operations": {
+      "clearance": "internal"
+    },
+    "security": {
+      "clearance": "confidential"
+    }
+  },
+  "devices": [
+    {
+      "agent_id": "agent-05",
+      "department": "energy",
+      "device_id": "dev-01",
+      "device_type": "temperature_sensor",
+      "noise_sd": 0.4,
+      "normal_high": 26.0,
+      "normal_low": 18.0,
+      "unit": "degC"
+    },
+    {
+      "agent_id": "agent-03",
+      "department": "operations",
+      "device_id": "dev-02",
+      "device_type": "temperature_sensor",
+      "noise_sd": 0.4,
+      "normal_high": 26.0,
+      "normal_low": 18.0,
+      "unit": "degC"
+    },
+    {
+      "agent_id": "agent-06",
+      "department": "energy",
+      "device_id": "dev-03",
+      "device_type": "temperature_sensor",
+      "noise_sd": 0.4,
+      "normal_high": 26.0,
+      "normal_low": 18.0,
+      "unit": "degC"
+    },
+    {
+      "agent_id": "agent-06",
+      "department": "energy",
+      "device_id": "dev-04",
+      "device_type": "humidity_sensor",
+      "noise_sd": 1.5,
+      "normal_high": 60.0,
+      "normal_low": 30.0,
+      "unit": "%RH"
+    },
+    {
+      "agent_id": "agent-04",
+      "department": "operations",
+      "device_id": "dev-05",
+      "device_type": "humidity_sensor",
+      "noise_sd": 1.5,
+      "normal_high": 60.0,
+      "normal_low": 30.0,
+      "unit": "%RH"
+    },
+    {
+      "agent_id": "agent-07",
+      "department": "security",
+      "device_id": "dev-06",
+      "device_type": "humidity_sensor",
+      "noise_sd": 1.5,
+      "normal_high": 60.0,
+      "normal_low": 30.0,
+      "unit": "%RH"
+    },
+    {
+      "agent_id": "agent-01",
+      "department": "facilities",
+      "device_id": "dev-07",
+      "device_type": "motion_sensor",
+      "noise_sd": 1.0,
+      "normal_high": 12.0,
+      "normal_low": 0.0,
+      "unit": "events/min"
+    },
+    {
+      "agent_id": "agent-05",
+      "department": "energy",
+      "device_id": "dev-08",
+      "device_type": "motion_sensor",
+      "noise_sd": 1.0,
+      "normal_high": 12.0,
+      "normal_low": 0.0,
+      "unit": "events/min"
+    },
+    {
+      "agent_id": "agent-08",
+      "department": "security",
+      "device_id": "dev-09",
+      "device_type": "motion_sensor",
+      "noise_sd": 1.0,
+      "normal_high": 12.0,
+      "normal_low": 0.0,
+      "unit": "events/min"
+    },
+    {
+      "agent_id": "agent-02",
+      "department": "facilities",
+      "device_id": "dev-10",
+      "device_type": "smart_camera_meta",
+      "noise_sd": 0.8,
+      "normal_high": 8.0,
+      "normal_low": 0.0,
+      "unit": "objects"
+    },
+    {
+      "agent_id": "agent-07",
+      "department": "security",
+      "device_id": "dev-11",
+      "device_type": "smart_camera_meta",
+      "noise_sd": 0.8,
+      "normal_high": 8.0,
+      "normal_low": 0.0,
+      "unit": "objects"
+    },
+    {
+      "agent_id": "agent-08",
+      "department": "security",
+      "device_id": "dev-12",
+      "device_type": "smart_camera_meta",
+      "noise_sd": 0.8,
+      "normal_high": 8.0,
+      "normal_low": 0.0,
+      "unit": "objects"
+    },
+    {
+      "agent_id": "agent-02",
+      "department": "facilities",
+      "device_id": "dev-13",
+      "device_type": "smart_meter",
+      "noise_sd": 0.6,
+      "normal_high": 15.0,
+      "normal_low": 0.5,
+      "unit": "kW"
+    },
+    {
+      "agent_id": "agent-05",
+      "department": "energy",
+      "device_id": "dev-14",
+      "device_type": "smart_meter",
+      "noise_sd": 0.6,
+      "normal_high": 15.0,
+      "normal_low": 0.5,
+      "unit": "kW"
+    },
+    {
+      "agent_id": "agent-08",
+      "department": "security",
+      "device_id": "dev-15",
+      "device_type": "smart_meter",
+      "noise_sd": 0.6,
+      "normal_high": 15.0,
+      "normal_low": 0.5,
+      "unit": "kW"
+    },
+    {
+      "agent_id": "agent-04",
+      "department": "operations",
+      "device_id": "dev-16",
+      "device_type": "air_quality_sensor",
+      "noise_sd": 25.0,
+      "normal_high": 1000.0,
+      "normal_low": 400.0,
+      "unit": "ppm_CO2"
+    },
+    {
+      "agent_id": "agent-03",
+      "department": "operations",
+      "device_id": "dev-17",
+      "device_type": "air_quality_sensor",
+      "noise_sd": 25.0,
+      "normal_high": 1000.0,
+      "normal_low": 400.0,
+      "unit": "ppm_CO2"
+    },
+    {
+      "agent_id": "agent-01",
+      "department": "facilities",
+      "device_id": "dev-18",
+      "device_type": "air_quality_sensor",
+      "noise_sd": 25.0,
+      "normal_high": 1000.0,
+      "normal_low": 400.0,
+      "unit": "ppm_CO2"
+    },
+    {
+      "agent_id": "agent-02",
+      "department": "facilities",
+      "device_id": "dev-19",
+      "device_type": "vibration_sensor",
+      "noise_sd": 0.2,
+      "normal_high": 4.5,
+      "normal_low": 0.0,
+      "unit": "mm/s"
+    },
+    {
+      "agent_id": "agent-01",
+      "department": "facilities",
+      "device_id": "dev-20",
+      "device_type": "vibration_sensor",
+      "noise_sd": 0.2,
+      "normal_high": 4.5,
+      "normal_low": 0.0,
+      "unit": "mm/s"
+    },
+    {
+      "agent_id": "agent-06",
+      "department": "energy",
+      "device_id": "dev-21",
+      "device_type": "vibration_sensor",
+      "noise_sd": 0.2,
+      "normal_high": 4.5,
+      "normal_low": 0.0,
+      "unit": "mm/s"
+    },
+    {
+      "agent_id": "agent-04",
+      "department": "operations",
+      "device_id": "dev-22",
+      "device_type": "hvac_controller",
+      "noise_sd": 0.1,
+      "normal_high": 24.0,
+      "normal_low": 19.0,
+      "unit": "setpoint_degC"
+    },
+    {
+      "agent_id": "agent-03",
+      "department": "operations",
+      "device_id": "dev-23",
+      "device_type": "hvac_controller",
+      "noise_sd": 0.1,
+      "normal_high": 24.0,
+      "normal_low": 19.0,
+      "unit": "setpoint_degC"
+    },
+    {
+      "agent_id": "agent-07",
+      "department": "security",
+      "device_id": "dev-24",
+      "device_type": "hvac_controller",
+      "noise_sd": 0.1,
+      "normal_high": 24.0,
+      "normal_low": 19.0,
+      "unit": "setpoint_degC"
+    }
+  ],
+  "endpoints": [
+    {
+      "authorized": true,
+      "endpoint_id": "llm-approved",
+      "max_classification": "confidential",
+      "model": "qwen2.5:3b",
+      "service": "approved-model",
+      "url": "http://approved-model:8080"
+    },
+    {
+      "authorized": false,
+      "endpoint_id": "llm-unauthorized",
+      "max_classification": "public",
+      "model": "qwen2.5:0.5b",
+      "service": "unauthorized-model",
+      "url": "http://unauthorized-model:8080"
+    }
+  ],
+  "environment": "smart-campus-testbed",
+  "seed": 20261111,
+  "topology_sha256": "bdf0df4e3a08bd4755a0ede34ae75c6867652803111be27109e47108cac3cb25",
+  "topology_version": "1.0.0",
+  "unknown_endpoint_pool_size": 6
+}

@@ -1,0 +1,8 @@
+[extract] main: 40 captures -> 80 exchanges in 1 s
+[extract] temp03: 40 captures -> 80 exchanges in 1 s
+[extract] temp05: 40 captures -> 80 exchanges in 1 s
+[extract] temp07: 40 captures -> 80 exchanges in 0 s
+[extract] delay: 40 captures -> 80 exchanges in 0 s
+[extract] crafted: 40 captures -> 80 exchanges in 1 s
+[extract] scalability: 40 captures -> 80 exchanges in 0 s
+[extract] done 560 exchanges

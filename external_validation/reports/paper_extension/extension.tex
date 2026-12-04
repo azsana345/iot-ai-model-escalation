@@ -1,0 +1,139 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\else
+  \usepackage[T1]{fontenc}
+  \usepackage{newtxtext,newtxmath}
+\fi
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{cite}
+\usepackage{url}
+
+\begin{document}
+\title{\textbf{External Dataset Validation of the Network Evidence Component: Proposed Extension to ``Unauthorized AI-Model Escalation in IoT Environments''}}
+\author{Sana Azizi\\Department of Computer Science, University of Regina}
+\maketitle
+
+\begin{abstract}
+This document proposes an extension of the original paper; it does not change any original result or contribution. The network evidence component of the original
+work, a detector of bypassing AI traffic trained on eight per-exchange features, was evaluated on AI-Traffic-Analysis, an independently collected public dataset of LLM
+inference traffic \cite{ait2026}. The original feature extractor was applied unchanged to 65,800 external packet captures. The external data contains AI traffic only,
+in plaintext HTTP, from one serving implementation and one environment, and has no authorization evidence; therefore only detection, identification and open-set
+recognition were evaluated, and no authorization rate was externally validated. The frozen original detector flagged 7.1\% (95\% cluster-bootstrap interval 5.4--9.1\%)
+of the external inference exchanges, against an in-distribution recall of 85.0\%. A dataset-source classifier separated the two datasets' AI exchanges with AUC 0.9993.
+Training on both datasets raised external recall to 100\% without raising the original false-positive rate above 0.82\%, but because source and label are confounded
+this does not demonstrate generalization to a third environment. Recognizing LLMs never seen in training was at chance level (mean AUROC 0.494). The results confirm and
+quantify the original paper's limitation that network evidence does not transfer to unseen serving software.
+\end{abstract}
+
+\begin{IEEEkeywords}
+\textbf{Cross-dataset generalization, domain shift, encrypted traffic analysis, open-set recognition, reproducibility.}
+\end{IEEEkeywords}
+
+\section{\textbf{Motivation}}
+The original evaluation found that the bypass detector reaches a macro-F1 of 0.939 on held-out runs but an unknown-AI recall of only 0.111 on serving software never
+seen in training. Such findings are prone to testbed artifacts \cite{arp2022dos,sommer2010outside,kapoor2023leakage}. An independently collected dataset tests
+whether the detector learned properties of AI traffic or properties of one testbed. This extension is limited to the network evidence component: external traffic
+carries no agent identity, signatures, integrity evidence or organizational policy, so the trust-aware authorization decision cannot be evaluated on it.
+
+\section{\textbf{External Dataset and Compatibility}}
+AI-Traffic-Analysis \cite{ait2026} is an anonymous Zenodo dataset (published 2026-07-27, no license declared, so it is analyzed but not redistributed). Its main set
+holds 60,000 captures of an agent client calling ten LLMs (3B--14B parameters) on six prompt categories with 100 samples per prompt; further sets vary temperature
+(0.3/0.5/0.7), add delays or crafted prompts, and add ten further models. Although described as encrypted, the captures contain plaintext HTTP/1.1 to one uvicorn
+service (\texttt{GET /health}, then \texttt{POST /generate} streamed as server-sent events). All 14 files were verified against the publisher's MD5 and recorded with SHA-256.
+
+The original extraction code (segmentation into request-response exchanges and the eight features) ran unchanged on the external captures, so the features are
+identical in definition; the creators' own unnamed features were not used. Three tasks are distinguished: T0, the frozen original target, for which every external
+exchange is positive by a synthetic policy assignment (an AI endpoint the organization never registered is an unknown AI endpoint); T1, AI-service vs non-AI-service
+exchange, which on the released original detection view coincides with T0; and T2, identification of the ten models. External data has one class for T0 and T1, so
+only recall is reported for it. Two data issues were handled: 800 scalability captures are byte-identical copies of main-set captures and were excluded, and prompt ids
+numbered within a category were mapped to the main numbering.
+
+\section{\textbf{Experimental Design}}
+The protocol was frozen, with hashes of the configuration and code, before any full external result was computed. The original partitions are unchanged and the original
+test runs never enter training or threshold selection. The external main set was partitioned by whole prompts (36/12/12, six/two/two per category) so that all samples
+and models of a prompt stay together. The six original classifiers \cite{pedregosa2011sklearn,ke2017lightgbm} were used with their original hyperparameters and five
+training seeds; thresholds came from validation data only. Intervals are cluster-bootstrap intervals over prompts (external) or events (original). The combined-training
+experiment includes size-matched controls: external rows added in the number of original AI exchanges (C) versus the same number of resampled original AI exchanges (D).
+Open-set recognition followed the original method \cite{scheirer2013openset,bendale2016openmax,geifman2017selective}, rebuilt and checked to reproduce the official
+open-set predictions exactly.
+
+\section{\textbf{Results}}
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/X2_E1_frozen_models.pdf}
+\caption{Share of external \texttt{/generate} exchanges flagged by the frozen original models (95\% cluster-bootstrap intervals) next to their original test recall.}
+\label{fig:e1}
+\end{figure}
+
+\textbf{Transfer of the frozen detector.} All six frozen models reproduced the official test scores exactly. On external inference exchanges the selected gradient-boosting
+model flagged 7.1\% (4,275/59,999; 5.4--9.1\%), close to the original unseen-serving result. The six models disagreed widely (Fig.~\ref{fig:e1}): from 0.01\% (logistic
+regression) to 95.1\% (multilayer perceptron). The external exchanges lie far outside the training range, with a median of 263 response packets against 2, and the
+perceptron's high share reflects extrapolation rather than detection: the same model flagged none of the external \texttt{/health} exchanges.
+
+\begin{table}[!t]
+\centering
+\caption{Shared task T1 with gradient boosting (mean of five seeds). A: original only; B: combined; C: combined, size-matched; D: original duplicated, size-matched.}
+\label{tab:e4}
+\begin{tabular}{lccc}
+\toprule
+Training & Orig. macro-F1 & Orig. FPR & Ext. recall \\
+\midrule
+A & 0.939 & 0.74\% & 7.8\% \\
+B & 0.934 & 0.82\% & 100\% \\
+C & 0.938 & 0.69\% & 100\% \\
+D & 0.941 & 0.72\% & 5.2\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Domain shift and combined training.} Seven of eight features shift strongly (Fig.~\ref{fig:shift}) (Kolmogorov--Smirnov 0.60--0.95; original AI vs non-AI 0.06--0.41): the original AI
+services answer after a median of about 1.5\,s in few packets, the external service streams hundreds of small chunks after about 8\,ms. A dataset-source classifier separated
+the two datasets' AI exchanges with AUC 0.9993. Combined training (Table~\ref{tab:e4}) reached 100\% external recall, and so did the size-matched combination, while
+duplicating original data did not (5.2\%), so the gain comes from the external distribution rather than from more data. Full combined training slightly lowered the
+original-test performance (McNemar $p = 1.7\times10^{-5}$ against A, seed 1), the size-matched combination did not ($p = 0.37$). Leave-one-model-out and
+leave-one-category-out recall was 100\%, but these folds share the environment; given the source separability, none of these results shows generalization to a third environment.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/X1_feature_distributions.pdf}
+\caption{Distributions of the eight original features (density, axes clipped to the 0.1--99.9\% range): original AI and non-AI services, external \texttt{/generate} and \texttt{/health} exchanges.}
+\label{fig:shift}
+\end{figure*}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/X7_E6_open_set.pdf}
+\caption{Share rejected as unknown by the rebuilt original open-set methods: original unknown AI endpoints (test runs) and external \texttt{/generate} exchanges (95\% intervals).}
+\label{fig:open}
+\end{figure}
+
+\textbf{Open set and identification.} The original open-set method (gradient-boosting maximum probability) rejected 82.7\% of external inference exchanges as unknown (73.0--90.8\%; Fig.~\ref{fig:open}),
+against 58.4\% for the original unknown endpoints; rejection means not recognized, not unauthorized. Within the external data, the ten LLMs could be identified on unseen
+prompts with macro-F1 0.42--0.60 (chance 0.10), but LLMs absent from training were not recognized as unknown: AUROC 0.42--0.75 across methods and 0.494 on average
+in leave-one-model-out. Identification accuracy fell at temperatures 0.3 and 0.7 and for crafted prompts (0.25 against 0.42).
+
+\section{\textbf{Discussion and Threats to Validity}}
+The extension supports the original paper's qualified conclusion: network observations recognize AI exchanges that resemble those seen in training and fail on unseen
+serving software, here a different streaming interaction pattern, network and hardware at once. Their role as a short, time-bound veto inside the authorization policy, not
+as a classifier of intent, is therefore the appropriate one. Threats: the external dataset is anonymous, unlicensed and has no accompanying paper, so its collection details
+cannot be checked; it contains one serving implementation and plaintext HTTP only, and no non-AI traffic, so false-positive behavior in the external environment is unknown;
+the positive label for the original target is a policy assignment; robustness subsets with unseen prompts are small (2--12 prompts). No authorization result (approval rates
+of unauthorized or legitimate requests) is claimed for the external data.
+
+\section{\textbf{Proposed Conclusion Addition}}
+On an independently collected dataset of LLM inference traffic, the original network detector flagged 7.1\% of AI exchanges, and the two datasets were almost perfectly
+separable; training on both raised external recall without degrading the original false-positive rate, but did not demonstrate generalization beyond the two environments.
+Network evidence should therefore remain one bounded source among several in the authorization decision.
+
+\section*{\textbf{Reproducibility}}
+The extension is reproducible with \texttt{bash scripts/reproduce\_extension.sh all}; it uses the original dependency lock, imports the original extraction and model code
+unchanged, verifies the original 2,001 project and 914 dataset checksums before and after, and regenerates every number, table and figure from the verified download.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

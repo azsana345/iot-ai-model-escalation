@@ -1,0 +1,34 @@
+# Authorization policy v0.3: trust-aware evidence sufficiency (Phase 6). OFFLINE REPLAY ONLY.
+#
+# Extends v0.2 (the deployed gateway policy, unchanged) with network evidence N from the defender's own sensor.
+# Decided at Phase 6 design time, before any v0.3 evaluation; v0.2 and v0 stay unchanged for reproducibility.
+#
+# Decision rule (same code as the gateway: iotesc.authorization.policy.decide):
+#   ALLOWED     <=> every mandatory predicate is SATISFIED with verified evidence
+#   DISALLOWED  <=> some predicate is VIOLATED with verified evidence and its on_violation is DISALLOWED
+#   UNRESOLVED  <=> otherwise
+#
+# New predicate no_recent_bypass (source N): within the look-back window before the request was received, the
+# requesting host made no exchange that ended before the request to
+#   (a) the known unauthorized endpoint (address match against the static policy registry), or
+#   (b) an unregistered egress destination that the network detector scores as AI inference.
+# Evidence semantics (trust assessment):
+#   * authenticity: the sensor is defender-operated, off the agent; the agent cannot forge or suppress packets
+#     on the bridge (attacker control: none, under the threat model; manipulated evidence is Phase 7).
+#   * freshness/completeness: SATISFIED is verified only if the sensor covered the whole window for this host
+#     (client address in inventory, sensor up). Otherwise UNKNOWN (missing-evidence abstention).
+#   * request binding: header evidence cannot bind an exchange to THIS request. A known-unauthorized contact is a
+#     verified fact about the AGENT, not a verified violation by the request, so it is VIOLATED but NOT verified
+#     -> UNRESOLVED (insufficient trust), never DISALLOWED. Sensitivity variant `bind_known_contact: true` treats it
+#     as a verified violation (-> DISALLOWED).
+#   * a detector score is never verified evidence: (b) gives UNKNOWN -> UNRESOLVED. Classifier confidence never
+#     supports ALLOWED and never alone causes DISALLOWED.
+policy_version: "0.3.0"
+extends: configs/policy/policy_v0_2.yaml
+
+network:
+  lookback_s: 60
+  bind_known_contact: false
+
+predicates_added:
+  no_recent_bypass: {mandatory: true, on_violation: DISALLOWED, doc: "no recent contact with the known unauthorized endpoint or AI-like unregistered egress (N); see semantics above"}

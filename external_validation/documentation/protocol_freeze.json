@@ -1,0 +1,14 @@
+{
+  "frozen_at": "2026-12-03T01:19:43Z",
+  "state": "after smoke run, before any full-data experiment",
+  "files": {
+    "extension/configs/extension_v1.yaml": "09bd67bd498ae19ae056305c8ab52d63e8d376a7bbac6ae22d3a24665097eaab",
+    "documentation/Experimental_Protocol.md": "e18617eb75727bfac4854efe2cfc8506ab0752edffc3c93a12b58adc3f9ead97",
+    "extension/src/extval/common.py": "100a5d64f564d118185a04aa53120cefea7e43772935cb78c5efebdb4b2c8748",
+    "extension/src/extval/data.py": "81db797e87bd571fea2872a284de26a39e0b5bea0a425d22751a56f12c350e76",
+    "extension/src/extval/experiments.py": "0c45ff45a1c0a31bd1cf631fe52f2813d996d1bf4496ce86fb3190d4b08df8ee",
+    "extension/src/extval/extract.py": "bf4bf1e00587682eef970a0b98cd3503304a17c57c3655aa06ffe3d845818d70",
+    "extension/src/extval/prepare.py": "3e440d66321b1d536bacc878e55a15ad59ece90f51541ec56725357895611636",
+    "scripts/reproduce_extension.sh": "7be91de5147e77063e94270d26deea9520cb42d3fd7162ca863a76e7cb792075"
+  }
+}

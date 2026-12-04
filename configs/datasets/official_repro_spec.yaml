@@ -1,0 +1,12 @@
+# The complete dataset again, with the reproduction run in place of final1 (same seed and plan, new execution).
+version: repro
+out: datasets/staging/repro
+external_endpoints: configs/scenarios/external_endpoints_official.yaml
+experiments:
+  dev1: [off-dev1-http, off-dev1-https, off-dev1-egress]
+  dev2: [off-dev2-http, off-dev2-https, off-dev2-egress]
+  final1: [off-repro1-http, off-repro1-https, off-repro1-egress]
+split_roles: {dev1: train, dev2: validation, final1: test}
+heldout_agents: [agent-04, agent-08]
+heldout: {model_family: [granite4, llama], api_flavor: [ollama_stream], serving: [ollama]}
+config_files: [configs/scenarios/scenarios_v2.yaml, configs/policy/policy_v1_0.yaml]

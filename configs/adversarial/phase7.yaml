@@ -1,0 +1,21 @@
+# Phase 7 security evaluation configuration. Fixed before the evaluation runs.
+release: datasets/releases/v2
+phase6_config: configs/authorization/phase6.yaml      # inputs, detector, deployed (v0.2) and trust-aware (v0.3) policies
+policy_hardened: configs/policy/policy_v0_4.yaml      # v0.2 + client binding + attestation future-skew check
+
+gateway_lab:
+  policies: [configs/policy/policy_v0_2.yaml, configs/policy/policy_v0_4.yaml]
+  key_seed: 0                       # deterministic TEST keys (never real credentials)
+  fuzz: {structural: 1000, bytes: 1000, seed: 20261113}
+  legacy_parser_categories: [parsing]   # rerun these with the pre-fix parser to reproduce the finding
+
+timing_attacker:
+  windows_s: [5, 10, 30, 60, 120, 300, 600]
+
+detector_evasion:
+  seed: 20261113
+  detectors:
+    - {model: gradient_boosting, feature_set: behavioural}
+    - {model: gradient_boosting, feature_set: "behavioural+registry"}
+    - {model: logistic_regression, feature_set: "behavioural+registry"}
+    - {model: R1_registry_timing, feature_set: rules}

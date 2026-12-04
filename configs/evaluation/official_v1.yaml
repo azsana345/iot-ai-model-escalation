@@ -1,0 +1,29 @@
+# Evaluation of the official dataset. Written before any official run existed; frozen before the first final run.
+# train = development run 1, validation = development run 2, test = the final runs. Nothing is chosen on test.
+seed: 20270901
+features:                       # header measurements only; no address, port, name, time or identifier
+  behavioural: [log_duration, log_ttfr, log_tail, req_packets, resp_packets, log_req_bytes, log_resp_bytes, log_resp_req_ratio]
+  behavioural_iat: [log_duration, log_ttfr, log_tail, req_packets, resp_packets, log_req_bytes, log_resp_bytes, log_resp_req_ratio,
+                    iat_mean_s, iat_max_s]
+registry: [dst_known_unauthorized, dst_sanctioned, dst_unregistered]
+main_feature_set: behavioural
+models:
+  logistic_regression: {C: 1.0, max_iter: 5000}
+  decision_tree: {max_depth: 8, min_samples_leaf: 5}
+  random_forest: {n_estimators: 300, min_samples_leaf: 2}
+  gradient_boosting: {max_iter: 300, learning_rate: 0.05, max_leaf_nodes: 15}
+  svm_rbf: {C: 1.0, gamma: scale}
+  mlp: {hidden_layer_sizes: [32, 16], alpha: 0.001, max_iter: 1500}
+thresholds:                     # a fixed 0.5, and one per model that maximises macro-F1 on validation
+  grid: [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95]
+rule_ttfr_grid_s: [0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 6.0, 8.0]
+open_set:
+  known_classes: [known_unauthorized, benign_sanctioned, benign_unregistered]   # unknown AI endpoints are never trained on
+  known_acceptance_target: 0.95
+  knn_k: 5
+bootstrap: {reps: 1000, seed: 20270902}       # resampled by event (run, event), because exchanges of one event are correlated
+learning_curve_fractions: [0.05, 0.1, 0.2, 0.4, 0.6, 0.8, 1.0]
+authorization:
+  lookback_grid_s: [5, 10, 20, 30, 45, 60]
+  retry_after_s: [15, 30, 45, 60]
+  detector_threshold_grid: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]

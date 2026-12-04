@@ -1,0 +1,179 @@
+{
+ "reference": "results/official",
+ "reproduced": "reproduced/exit_check/incomplete",
+ "compared_at": "2026-11-27T04:21:04+00:00",
+ "environment": "not recorded",
+ "tolerance": {
+  "relative": 1e-09,
+  "absolute_floor": 1.0,
+  "rule": "|ref-new| <= 1e-9*max(1,|ref|) (+1e-12 for prediction scores)"
+ },
+ "result": "FAILED",
+ "result_meaning": "invalid or incomplete; required files or records are missing, unreadable or duplicated",
+ "exit_status": 4,
+ "files": {
+  "adversarial.json": {
+   "source": "recalculated (attack lab, no dataset needed)",
+   "values": 1951,
+   "differences": 0,
+   "status": "same"
+  },
+  "authorization.json": {
+   "source": "recalculated from the official dataset",
+   "values": 5512,
+   "differences": 0,
+   "status": "same"
+  },
+  "detection.json": {
+   "source": "recalculated from the official dataset",
+   "values": 40097,
+   "differences": 0,
+   "status": "same"
+  },
+  "identification.json": {
+   "source": "recalculated from the official dataset",
+   "values": 297,
+   "differences": 0,
+   "status": "same"
+  },
+  "leakage_audit.json": {
+   "source": "recalculated from the official dataset",
+   "values": 50,
+   "differences": 0,
+   "status": "same"
+  },
+  "learning_curve.json": {
+   "source": "recalculated from the official dataset",
+   "values": 1893,
+   "differences": 0,
+   "status": "same"
+  },
+  "openset.json": {
+   "source": "recalculated from the official dataset",
+   "status": "FAILED: file not produced"
+  },
+  "reproducibility.json": {
+   "source": "needs the regenerated run set (reproduction_inputs/repro1)",
+   "status": "not reproduced (expected)",
+   "note": "not made by analysis; recalculated by: bash scripts/reproduce.sh repro-comparison"
+  }
+ },
+ "unexpected_metric_files": [],
+ "predictions": {
+  "detection_predictions.csv.gz": {
+   "status": "FAILED: file not produced"
+  },
+  "identification_predictions.csv.gz": {
+   "reference_records": 64002,
+   "reproduced_records": 64002,
+   "problems": [],
+   "missing_in_reproduction": 0,
+   "unexpected_in_reproduction": 0,
+   "aligned_records": 64002,
+   "score_differences": {},
+   "score_max_abs_difference": {},
+   "score_differences_by": {},
+   "label_differences": {
+    "y_true": 0,
+    "y_pred": 0
+   },
+   "final_prediction_differences": 0,
+   "final_columns": [
+    "y_pred"
+   ],
+   "prediction_agreement_percent": 100.0,
+   "status": "same"
+  },
+  "openset_predictions.csv.gz": {
+   "reference_records": 53335,
+   "reproduced_records": 53335,
+   "problems": [],
+   "missing_in_reproduction": 0,
+   "unexpected_in_reproduction": 0,
+   "aligned_records": 53335,
+   "score_differences": {
+    "confidence": 0
+   },
+   "score_max_abs_difference": {},
+   "score_differences_by": {},
+   "label_differences": {
+    "run_id": 0,
+    "y_true": 0,
+    "closed_pred": 0,
+    "y_pred": 0
+   },
+   "final_prediction_differences": 0,
+   "final_columns": [
+    "y_pred"
+   ],
+   "prediction_agreement_percent": 100.0,
+   "status": "same"
+  },
+  "authorization_decisions.csv.gz": {
+   "reference_records": 1938,
+   "reproduced_records": 1938,
+   "problems": [],
+   "missing_in_reproduction": 0,
+   "unexpected_in_reproduction": 0,
+   "aligned_records": 1938,
+   "score_differences": {},
+   "score_max_abs_difference": {},
+   "score_differences_by": {},
+   "label_differences": {
+    "request_id": 0,
+    "ground_truth": 0,
+    "enforced_decision": 0,
+    "actual_execution_outcome": 0,
+    "split": 0,
+    "basic": 0,
+    "destination_allowlist": 0,
+    "rule_based": 0,
+    "agent_only": 0,
+    "network_only": 0,
+    "integrity_only": 0,
+    "signed_provenance": 0,
+    "signed_integrity": 0,
+    "client_binding": 0,
+    "live_network": 0,
+    "combined": 0,
+    "immediate_evidence": 0,
+    "conservative_fail_closed": 0,
+    "offline_replay": 0,
+    "oracle": 0
+   },
+   "final_prediction_differences": 0,
+   "final_columns": [
+    "enforced_decision",
+    "basic",
+    "destination_allowlist",
+    "rule_based",
+    "agent_only",
+    "network_only",
+    "integrity_only",
+    "signed_provenance",
+    "signed_integrity",
+    "client_binding",
+    "live_network",
+    "combined",
+    "immediate_evidence",
+    "conservative_fail_closed",
+    "offline_replay",
+    "oracle"
+   ],
+   "prediction_agreement_percent": 100.0,
+   "status": "same"
+  }
+ },
+ "values_compared": 49800,
+ "metric_differences": 0,
+ "prediction_records_aligned": 119275,
+ "prediction_score_differences": 0,
+ "final_prediction_differences": 0,
+ "other_label_differences": 0,
+ "prediction_agreement_percent": 100.0,
+ "failures": [
+  "openset.json missing",
+  "detection_predictions.csv.gz missing"
+ ],
+ "differences": 2
+}

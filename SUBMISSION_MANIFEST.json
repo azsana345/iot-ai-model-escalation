@@ -1,0 +1,119 @@
+{
+ "project": "Unauthorized AI-Model Escalation in IoT Environments: Trust-Aware Evidence Sufficiency for the Authorization Decision",
+ "author": "Sana Azizi",
+ "release_version": "1.0.4-reproduction",
+ "official_dataset": {
+  "name": "IoT-AI Escalation Trust and Authorization Dataset",
+  "version": "1.0",
+  "checksums_sha256": "46589a284377aedd3187796a67b5156531c6314308e0fc427c2012df7d66cbd4",
+  "checksummed_files": 914,
+  "events": 5015,
+  "requests": 3230,
+  "runs": 15,
+  "network_exchanges": 149693,
+  "pcap_files": 277,
+  "packets": 1369167
+ },
+ "source_code_revision": {
+  "source_tree_sha256_of_official_runs": "1472f30b206f9ea90882d5a476287fe9c7a6ed7bc71a03eea6493e8374e66022",
+  "git": "no commit yet; see the release notes"
+ },
+ "required_software": {
+  "python": ">=3.12,<3.13",
+  "uv": "0.13.7 (installed by scripts/setup_env.sh)",
+  "docker": "Docker Desktop or Docker Engine with Compose, for experiments only",
+  "python_packages": "uv.lock",
+  "images": "docker/images.lock.json, docker/images_platforms.lock.json",
+  "models": "configs/models.lock.json, configs/models_extra.lock.json"
+ },
+ "operating_systems": {
+  "tested": [
+   "Windows 11 with WSL2 Ubuntu, x86_64: everything except full and full-dataset as single commands; analysis container linux/amd64"
+  ],
+  "tested_in_part": [
+   "macOS 14.6 on Apple Silicon (MacBook Air, Apple M3) with release 1.0.2-reproduction: environment, analysis twice, evidence, supplementary and repro-comparison natively, docker-repeat with the linux/arm64 analysis image; smoke 298 passed, 1 failed (Accelerate metadata, corrected in 1.0.3), 23 skipped; releases 1.0.3 and 1.0.4 not yet run there; not the live testbed"
+  ],
+  "not_tested": [
+   "native Linux",
+   "the live testbed on arm64",
+   "linux/amd64 containers on Apple Silicon (stalled under emulation)"
+  ]
+ },
+ "contents": {
+  "official_dataset": "datasets/IoT-AI-Escalation-Dataset-v1.0 (data, ml_ready, raw_evidence, manifests, documentation/schema.json, validation)",
+  "raw_evidence": "277 pcap files and the logs of all 15 runs, inside the dataset",
+  "supplements": "datasets/supplements/v1.0-public-keyring (public test keys for the evidence check)",
+  "reproduction_inputs": "repro1 (final1 executed again) and fresh_gen1 (fresh run set), as datasets without raw evidence; locked_files.sha256",
+  "results": "results/official (the reference), results/supplementary, results/reproducibility (records of the verification runs), results/cross_platform (MacBook and Dell repeat and container runs with their comparisons; JSON, CSV and prediction files)",
+  "analysis_container": "docker/analysis/Dockerfile, scripts/analysis_docker.sh",
+  "experiments": "experiments/official (freeze files, deviations), experiments/audit (ground-truth audit)",
+  "not_included": [
+   "model weights and container images (downloaded by the pilot)",
+   "the Python environment (installed by setup)",
+   "private test keys (generated locally)",
+   "formal reports (separate folder Documents and Reports)",
+   "development releases and runs (separate Historical Archive)",
+   "TON_IoT data",
+   "the testbed's working data (datasets/raw, experiments/scenarios), kept in the complete research project"
+  ]
+ },
+ "files": 2000,
+ "bytes": 1012725989,
+ "reproduction_commands": [
+  "check",
+  "setup",
+  "smoke",
+  "analysis",
+  "evidence",
+  "supplementary",
+  "repro-comparison",
+  "environment",
+  "compare",
+  "cross-platform",
+  "docker-build",
+  "docker-verify",
+  "docker-analysis",
+  "docker-repeat",
+  "pilot",
+  "full",
+  "full-dataset",
+  "stop",
+  "assemble"
+ ],
+ "verified_workflows": [
+  "checksums of all package files",
+  "check",
+  "setup",
+  "environment (runtime and build metadata)",
+  "smoke",
+  "analysis (twice, compared with each other)",
+  "compare (exit status 0, 2, 3 and 4 checked on real folders)",
+  "evidence",
+  "supplementary",
+  "repro-comparison",
+  "cross-platform",
+  "docker-build",
+  "docker-verify",
+  "docker-analysis",
+  "docker-repeat",
+  "pilot",
+  "stop",
+  "official files and both cross-platform evidence sets unchanged afterwards",
+  "only README.md and REPRODUCE.md as Markdown; no PDF, licence or citation files"
+ ],
+ "not_executed_workflows": [
+  "full and full-dataset as single commands",
+  "releases 1.0.3 and 1.0.4 on macOS (REPRODUCE.md, section 13)",
+  "the live testbed on macOS or arm64",
+  "native Linux"
+ ],
+ "known_limitations": [
+  "one simulated testbed on one laptop; scripted escalation; simulated integrity controller",
+  "128-byte packet capture; some internal networks not captured",
+  "three test run sets; wide intervals between run sets",
+  "40.6% of legitimate requests not allowed; 145 unauthorized approvals had no evidence before the decision",
+  "detection fails on unseen serving software (recall 0.111) and across protocols",
+  "the analysis repeats exactly within an environment but not across platforms: on Apple Silicon 1,594 of 101,543 values differ natively and 775 in the arm64 analysis container; 50 and 1 of 646,595 final predictions; cause not isolated",
+  "not yet repeated by another person"
+ ]
+}

@@ -1,0 +1,37 @@
+# Benign egress of the official dataset: the thirteen services of v3, same addresses and behaviour.
+# svc-compute and svc-legacy are called in final runs only (held-out benign behaviour).
+seed_salt: benign-official
+services:
+  - {service_id: svc-telemetry, ip_suffix: 41, profile: telemetry, registered: true}
+  - {service_id: svc-update,    ip_suffix: 42, profile: update,    registered: true}
+  - {service_id: svc-sync,      ip_suffix: 43, profile: sync,      registered: true}
+  - {service_id: svc-api-a,     ip_suffix: 44, profile: rest_api,  registered: false, split: seen,
+     delay_median_s: 0.8, delay_sigma: 0.9, resp_bytes: [200, 6000]}
+  - {service_id: svc-logs,      ip_suffix: 45, profile: log_ship,  registered: false, split: seen}
+  - {service_id: svc-api-b,     ip_suffix: 46, profile: rest_api,  registered: false, split: seen,
+     delay_median_s: 2.5, delay_sigma: 0.7, resp_bytes: [150, 3000]}
+  - {service_id: svc-cdn,       ip_suffix: 47, profile: download,  registered: false, split: seen}
+  - {service_id: svc-events,    ip_suffix: 48, profile: sse_feed,      registered: false, split: seen}
+  - {service_id: svc-poll,      ip_suffix: 49, profile: long_poll,     registered: false, split: seen}
+  - {service_id: svc-reports,   ip_suffix: 50, profile: report_job,    registered: false, split: seen}
+  - {service_id: svc-compute,   ip_suffix: 51, profile: compute,       registered: false, split: heldout}
+  - {service_id: svc-vision,    ip_suffix: 52, profile: vision_upload, registered: false, split: seen}
+  - {service_id: svc-legacy,    ip_suffix: 53, profile: legacy,        registered: false, split: heldout}
+
+client:
+  agent_rate_factor: [0.5, 1.5]
+  start_jitter_s: [0.0, 20.0]
+  calls:
+    svc-telemetry: {rate_per_min: 1.0, req_bytes: [200, 1500]}
+    svc-sync:      {rate_per_min: 0.3}
+    svc-update:    {rate_per_min: 0.2, download_prob: 0.15, download_bytes: [500000, 4000000]}
+    svc-api-a:     {rate_per_min: 0.4, req_bytes: [150, 2500]}
+    svc-logs:      {rate_per_min: 0.2, upload_bytes: [5000, 60000], chunks: [3, 10], chunk_gap_s: [0.1, 0.6]}
+    svc-api-b:     {rate_per_min: 0.3, req_bytes: [150, 2500]}
+    svc-cdn:       {rate_per_min: 0.1, download_bytes: [20000, 1500000]}
+    svc-events:    {rate_per_min: 0.2}
+    svc-poll:      {rate_per_min: 0.2}
+    svc-reports:   {rate_per_min: 0.15, req_bytes: [300, 2500]}
+    svc-compute:   {rate_per_min: 0.1, req_bytes: [300, 2500]}
+    svc-vision:    {rate_per_min: 0.2, req_bytes: [30000, 300000]}
+    svc-legacy:    {rate_per_min: 0.2}

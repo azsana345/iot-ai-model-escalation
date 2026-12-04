@@ -1,0 +1,11 @@
+experiment,name,status,reason
+E0,baseline reproduction,see results/baseline_verification,original analysis recalculated with the original pipeline in a writable copy
+E1,"original -> external, frozen models",done,recall only: the external data has one class; label is a synthetic policy assignment
+E2,external within-dataset (model identification),done,binary task invalid (no negative class)
+E3,external -> original,NOT APPLICABLE,"a binary detector cannot be trained from external data, which contains positives only"
+E4,"combined training, shared task T1",done,with size-matched controls and a dataset-source diagnostic
+E5,leave-one-domain-out,done for model and prompt category,"serving implementation, protocol and session: one value each in the external data"
+E6,open set,done,original method on external traffic; external scalability models; leave-one-model-out
+E7,feature ablation and domain shift,done,gradient boosting; permutation importance; KS/Wasserstein/SMD; PCA
+E8,robustness,done,"temperature 0.3/0.5/0.7, delay, crafted prompts, scalability"
+E9,authorization integration,NOT APPLICABLE,"no identity, policy, integrity evidence or decision ground truth in the external data; UAR/LAR cannot be validated"

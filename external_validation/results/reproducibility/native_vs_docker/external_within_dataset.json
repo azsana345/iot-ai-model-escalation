@@ -1,0 +1,15 @@
+{
+ "a": "<extension root>/results/external_within_dataset",
+ "b": "<extension root>/results_docker/run1/results/external_within_dataset",
+ "files": 3,
+ "values": 1810298,
+ "differences": [],
+ "only_in_a": [],
+ "only_in_b": [],
+ "identical_within_tolerance": true,
+ "tolerance": {
+  "relative": 1e-09,
+  "absolute": 1e-12
+ },
+ "differences_listed": []
+}

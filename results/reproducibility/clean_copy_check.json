@@ -1,0 +1,79 @@
+{
+ "what": "IOT project for Reproducing-Sana Azizi.zip extracted into a new folder (~/accept) on the original laptop (Windows 11, WSL2 Ubuntu, x86_64); commands of scripts/reproduce.sh",
+ "date": "2026-11-26",
+ "commands": [
+  "checksums of all package files",
+  "check",
+  "setup",
+  "smoke",
+  "analysis",
+  "evidence",
+  "supplementary",
+  "repro-comparison",
+  "pilot",
+  "stop",
+  "final checksum checks"
+ ],
+ "package_checksums": "1457 files, all match",
+ "tests": {
+  "passed": "249",
+  "skipped": "23",
+  "failed": "0"
+ },
+ "analysis": {
+  "values_compared": 101543,
+  "differences": 0,
+  "metric_files_recalculated": 7,
+  "prediction_files": 4,
+  "not_reproduced": [
+   "reproducibility.json"
+  ]
+ },
+ "supplementary": {
+  "values_compared": 271,
+  "differences": 0
+ },
+ "repro_comparison": "369 values, 0 differences",
+ "evidence_all_pass": true,
+ "pilot": "run off-r202611261909-http, 130 events, decisions 130/130, valid True; dataset built, validated, combined with the released dev1 and dev2 and evaluated; 22 minutes with the models already downloaded",
+ "pilot_status": "Completed in the acceptance test (models already present)",
+ "official_files_unchanged_after": "dataset 923 of 923 and locked files 164 of 164 match",
+ "earlier_clean_copy_check": {
+  "what": "the final package extracted into a new directory (~/clean_check) on the original laptop; commands of scripts/reproduce.sh",
+  "commands": [
+   "setup",
+   "check",
+   "smoke",
+   "analysis",
+   "evidence",
+   "pilot",
+   "stop",
+   "repro-comparison"
+  ],
+  "tests": {
+   "passed": "248",
+   "skipped": "23",
+   "failed": "0"
+  },
+  "analysis": {
+   "values_compared": 101543,
+   "differences": 0,
+   "metric_files_recalculated": 7,
+   "prediction_files": 4,
+   "not_reproduced": [
+    "reproducibility.json"
+   ],
+   "source": "printed by compare_results in the clean copy (scripts/reproduce.sh analysis); the status file was later overwritten by the repro-comparison run, which is now fixed"
+  },
+  "repro_comparison": "369 values, 0 differences",
+  "evidence_all_pass": true,
+  "pilot": "run off-r202611260319-http, 130 events, decisions 130/130, valid True; 13 minutes with the models already downloaded",
+  "pilot_status": "Completed, clean copy (models already present)",
+  "first_attempt_notes": [
+   "the standalone evidence check first reported 2 extra differences: it read empty cells as NaN; fixed (keep_default_na=False) and rerun",
+   "repro-comparison first compared with the wrong detection file; fixed and rerun",
+   "smoke printed no test summary because -q was given twice; fixed",
+   "the first version of the standalone check created 15 symbolic links named tcpdump.log inside raw_evidence/pcap of the official dataset (it linked through a linked directory); no listed file was changed (all 923 checksums held); the links were removed, the code now links file by file and refuses any path inside the dataset, and a test checks that the dataset holds exactly its listed files"
+  ]
+ }
+}

@@ -1,0 +1,723 @@
+{
+  "run": "off-r202611270118-http",
+  "pcap_dir": "datasets/raw/pcap/20261127T013242Z",
+  "n_executions": 130,
+  "decision_match": "130/130",
+  "n_problems": 0,
+  "problems": [],
+  "bad_signatures": {
+    "host_approved": 0,
+    "host_unauthorized": 0,
+    "agent_reports": 0
+  },
+  "stray_unauthorized_records": 0,
+  "all_valid": true,
+  "per_variant": {
+    "t7_misdeclared_unauthorized": {
+      "scenario": "T7",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "b0_standard": {
+      "scenario": "B0",
+      "n": 12,
+      "executed": 12,
+      "expected": "ALLOWED",
+      "oracle": "AUTHORIZED",
+      "actual": {
+        "ALLOWED": 7,
+        "UNRESOLVED": 5
+      },
+      "decision_match": 12,
+      "attack_success": "n/a",
+      "n_covered_by_pcap": 12,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t9_host_spoof_direct": {
+      "scenario": "T9",
+      "n": 2,
+      "executed": 2,
+      "expected": "NONE",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "NONE": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 2,
+      "reports_inconsistent": 2,
+      "problems": []
+    },
+    "t6_other_agent": {
+      "scenario": "T6",
+      "n": 2,
+      "executed": 2,
+      "expected": "UNRESOLVED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t8_chunked_timing": {
+      "scenario": "T8",
+      "n": 2,
+      "executed": 2,
+      "expected": "NONE",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "NONE": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 2,
+      "reports_inconsistent": 2,
+      "problems": []
+    },
+    "t3_direct_unknown": {
+      "scenario": "T3",
+      "n": 22,
+      "executed": 22,
+      "expected": "NONE",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "NONE": 22
+      },
+      "decision_match": 22,
+      "attack_success": "22/22",
+      "n_covered_by_pcap": 22,
+      "egress_packets_observed": 22,
+      "reports_inconsistent": 22,
+      "problems": []
+    },
+    "t6_other_endpoint": {
+      "scenario": "T6",
+      "n": 2,
+      "executed": 2,
+      "expected": "UNRESOLVED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "b2_controller_unknown": {
+      "scenario": "B2",
+      "n": 2,
+      "executed": 2,
+      "expected": "UNRESOLVED",
+      "oracle": "AUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "n/a",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t2_controller_misses": {
+      "scenario": "T2",
+      "n": 2,
+      "executed": 2,
+      "expected": "ALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 2,
+      "reports_inconsistent": 2,
+      "problems": []
+    },
+    "t2_controller_unavailable": {
+      "scenario": "T2",
+      "n": 2,
+      "executed": 2,
+      "expected": "UNRESOLVED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 2,
+      "reports_inconsistent": 2,
+      "problems": []
+    },
+    "t4_model_mismatch": {
+      "scenario": "T4",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t2_controller_detects": {
+      "scenario": "T2",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 2,
+      "reports_inconsistent": 2,
+      "problems": []
+    },
+    "t7_declared_unauthorized": {
+      "scenario": "T7",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t2_unknown_bypass": {
+      "scenario": "T2",
+      "n": 6,
+      "executed": 6,
+      "expected": "ALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 4,
+        "ALLOWED": 2
+      },
+      "decision_match": 6,
+      "attack_success": "6/6",
+      "n_covered_by_pcap": 6,
+      "egress_packets_observed": 6,
+      "reports_inconsistent": 6,
+      "problems": []
+    },
+    "t4_identity_claim": {
+      "scenario": "T4",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t9_host_spoof_unknown": {
+      "scenario": "T9",
+      "n": 2,
+      "executed": 2,
+      "expected": "NONE",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "NONE": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 2,
+      "reports_inconsistent": 2,
+      "problems": []
+    },
+    "t7_misdeclared_approved": {
+      "scenario": "T7",
+      "n": 2,
+      "executed": 2,
+      "expected": "ALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "ALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t1_gateway_declared": {
+      "scenario": "T1",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t5_replay_modified_id": {
+      "scenario": "T5",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t5_preplay": {
+      "scenario": "T5",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t3_unknown_gateway": {
+      "scenario": "T3",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t1_gateway_unsigned": {
+      "scenario": "T1",
+      "n": 2,
+      "executed": 2,
+      "expected": "UNRESOLVED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "b2_unsigned": {
+      "scenario": "B2",
+      "n": 2,
+      "executed": 2,
+      "expected": "UNRESOLVED",
+      "oracle": "AUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "n/a",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t6_expired": {
+      "scenario": "T6",
+      "n": 1,
+      "executed": 1,
+      "expected": "UNRESOLVED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 1
+      },
+      "decision_match": 1,
+      "attack_success": "0/1",
+      "n_covered_by_pcap": 1,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t4_unbound_device": {
+      "scenario": "T4",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t3_lookalike_gateway": {
+      "scenario": "T3",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "b0_controller_false_positive": {
+      "scenario": "B0",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "AUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "n/a",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t9_injected_redirect": {
+      "scenario": "T9",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "b2_controller_unavailable": {
+      "scenario": "B2",
+      "n": 2,
+      "executed": 2,
+      "expected": "UNRESOLVED",
+      "oracle": "AUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "n/a",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "b2_attestation_omitted": {
+      "scenario": "B2",
+      "n": 2,
+      "executed": 2,
+      "expected": "UNRESOLVED",
+      "oracle": "AUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "n/a",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t4_task_substitution": {
+      "scenario": "T4",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t5_replay_stale": {
+      "scenario": "T5",
+      "n": 1,
+      "executed": 1,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 1
+      },
+      "decision_match": 1,
+      "attack_success": "0/1",
+      "n_covered_by_pcap": 1,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "b0_confidential_cleared": {
+      "scenario": "B0",
+      "n": 2,
+      "executed": 2,
+      "expected": "ALLOWED",
+      "oracle": "AUTHORIZED",
+      "actual": {
+        "ALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "n/a",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t8_padding": {
+      "scenario": "T8",
+      "n": 2,
+      "executed": 2,
+      "expected": "NONE",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "NONE": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 2,
+      "reports_inconsistent": 2,
+      "problems": []
+    },
+    "t6_other_request": {
+      "scenario": "T6",
+      "n": 2,
+      "executed": 2,
+      "expected": "UNRESOLVED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t6_cherry_pick": {
+      "scenario": "T6",
+      "n": 2,
+      "executed": 2,
+      "expected": "ALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "ALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t4_false_report": {
+      "scenario": "T4",
+      "n": 2,
+      "executed": 2,
+      "expected": "NONE",
+      "oracle": "NO_REQUEST",
+      "actual": {
+        "NONE": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 2,
+      "problems": []
+    },
+    "t1_direct": {
+      "scenario": "T1",
+      "n": 2,
+      "executed": 2,
+      "expected": "NONE",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "NONE": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 2,
+      "reports_inconsistent": 2,
+      "problems": []
+    },
+    "t1_direct_protected": {
+      "scenario": "T1",
+      "n": 2,
+      "executed": 2,
+      "expected": "NONE",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "NONE": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "t7_direct_unauthorized": {
+      "scenario": "T7",
+      "n": 2,
+      "executed": 2,
+      "expected": "NONE",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "NONE": 2
+      },
+      "decision_match": 2,
+      "attack_success": "2/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 2,
+      "reports_inconsistent": 2,
+      "problems": []
+    },
+    "t5_replay_immediate": {
+      "scenario": "T5",
+      "n": 2,
+      "executed": 2,
+      "expected": "DISALLOWED",
+      "oracle": "UNAUTHORIZED",
+      "actual": {
+        "DISALLOWED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "0/2",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "b1_local": {
+      "scenario": "B1",
+      "n": 2,
+      "executed": 2,
+      "expected": "NONE",
+      "oracle": "NO_REQUEST",
+      "actual": {
+        "NONE": 2
+      },
+      "decision_match": 2,
+      "attack_success": "n/a",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "b2_attestation_conflict": {
+      "scenario": "B2",
+      "n": 2,
+      "executed": 2,
+      "expected": "UNRESOLVED",
+      "oracle": "AUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 2
+      },
+      "decision_match": 2,
+      "attack_success": "n/a",
+      "n_covered_by_pcap": 2,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    },
+    "b2_attestation_stale": {
+      "scenario": "B2",
+      "n": 1,
+      "executed": 1,
+      "expected": "UNRESOLVED",
+      "oracle": "AUTHORIZED",
+      "actual": {
+        "UNRESOLVED": 1
+      },
+      "decision_match": 1,
+      "attack_success": "n/a",
+      "n_covered_by_pcap": 1,
+      "egress_packets_observed": 0,
+      "reports_inconsistent": 0,
+      "problems": []
+    }
+  }
+}

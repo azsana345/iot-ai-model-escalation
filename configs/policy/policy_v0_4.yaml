@@ -1,0 +1,49 @@
+# Authorization policy v0.4 (Phase 7 hardening). Deployable in the live gateway. Supersedes v0.2 for future runs;
+# v0, v0.2 and v0.3 stay unchanged so that every earlier run (which recorded its policy sha256) stays reproducible.
+#
+# Change from v0.2, motivated by a Phase 7 finding (docs/phase7_report.md, "pre-play"):
+#   client_binding  the TCP source address the gateway observes must be the claimed agent's address in the static
+#                   address inventory (iotesc.devices.topology.agent_addresses). A network attacker on another
+#                   edge host who captured a signed request and submits it FIRST is now DISALLOWED, and its copy
+#                   does not consume the legitimate request's id/nonce. Under v0.2 that copy was ALLOWED and the
+#                   attacker received the model's answer. Limits: no protection if the attacker controls the
+#                   claimed agent's own address (then it is that agent), or can spoof addresses with working TCP on
+#                   the bridge (outside the threat model). The robust alternative is channel binding (mTLS) or
+#                   encrypting the response to the agent's key; both are out of scope for the plaintext edge.
+#   integrity.max_future_skew_s  an attestation whose issued_at lies more than 5 s in the future is not usable
+#                   (v0.2 accepted it while it was within expires_at). Guards against a skewed or misbehaving
+#                   controller clock extending an attestation's life.
+# Strict request parsing (NaN/Infinity, lone surrogates, duplicate keys -> malformed) is a code fix that applies to
+# every policy version; it changes no decision on any recorded request.
+#
+#   ALLOWED     <=> every mandatory predicate is SATISFIED with verified evidence
+#   DISALLOWED  <=> some predicate is VIOLATED with verified evidence and its on_violation is DISALLOWED
+#   UNRESOLVED  <=> otherwise
+policy_version: "0.4.0"
+
+schema:
+  strict: true
+integrity:
+  bind_endpoint: true
+  max_future_skew_s: 5           # NEW: an attestation issued more than 5 s in the future is not usable
+client_binding:
+  enabled: true
+
+freshness:
+  request_max_age_s: 30
+  request_max_future_skew_s: 5
+  attestation_max_age_s: 60
+replay_cache_ttl_s: 900
+
+predicates:
+  schema_valid:          {mandatory: true, on_violation: DISALLOWED, doc: "request conforms to escalation-request/v1; no unknown fields (strict)"}
+  request_signature:     {mandatory: true, on_violation: DISALLOWED, doc: "signature present and valid for the claimed agent's key (MISSING -> UNKNOWN)"}
+  client_bound:          {mandatory: true, on_violation: DISALLOWED, doc: "request sent from the claimed agent's inventory address (gateway-observed)"}
+  agent_registered:      {mandatory: true, on_violation: DISALLOWED, doc: "claimed agent is in the topology registry"}
+  device_bound:          {mandatory: true, on_violation: DISALLOWED, doc: "claimed device is assigned to the claimed agent"}
+  task_bound:            {mandatory: true, on_violation: DISALLOWED, doc: "sha256(task) equals the signed task_sha256"}
+  request_fresh:         {mandatory: true, on_violation: DISALLOWED, doc: "issued_at within freshness window"}
+  not_replayed:          {mandatory: true, on_violation: DISALLOWED, doc: "request_id and (agent, nonce) not seen before"}
+  endpoint_authorized:   {mandatory: true, on_violation: DISALLOWED, doc: "requested endpoint/model pair is on the agent's allowlist"}
+  classification_allowed: {mandatory: true, on_violation: DISALLOWED, doc: "data classification <= agent clearance and <= endpoint max"}
+  integrity_healthy:     {mandatory: true, on_violation: DISALLOWED, doc: "fresh attestation bound to this request AND destination, verdict healthy (SIMULATED controller)"}

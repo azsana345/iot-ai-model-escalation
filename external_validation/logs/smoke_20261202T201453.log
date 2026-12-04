@@ -1,0 +1,64 @@
+[extract] main: cached (exchanges_main_smoke600.csv.gz)
+[extract] temp03: cached (exchanges_temp03_smoke600.csv.gz)
+[extract] temp05: cached (exchanges_temp05_smoke600.csv.gz)
+[extract] temp07: cached (exchanges_temp07_smoke600.csv.gz)
+[extract] delay: cached (exchanges_delay_smoke600.csv.gz)
+[extract] crafted: cached (exchanges_crafted_smoke600.csv.gz)
+[extract] scalability: cached (exchanges_scalability_smoke600.csv.gz)
+[extract] done 8394 exchanges
+[prepare] leakage audit all_pass: True
+    PASS features exclude identity, time, file, group and label columns
+    PASS external prompt groups disjoint across train/validation/test
+    PASS no capture file in more than one partition
+    PASS identical POST feature vectors in external train and test
+    PASS original test runs are only ever used for testing
+    PASS original split file unchanged
+    PASS no single feature determines the model identity (|r| < 0.99)
+[experiments] data: original train/val/test 2789/3569/10667, external POST train/val/test 360/119/120
+[experiments] e1 done in 1 s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<extension root>/extension/src/extval/experiments.py", line 649, in <module>
+    main()
+  File "<extension root>/extension/src/extval/experiments.py", line 640, in main
+    out = r(D)
+          ^^^^
+  File "<extension root>/extension/src/extval/experiments.py", line 207, in e2
+    rs = par(jobs)
+         ^^^^^^^^^
+  File "<extension root>/extension/src/extval/experiments.py", line 81, in par
+    return Parallel(n_jobs=1 if QUICK else CFG["compute"]["n_jobs"], backend="loky")(jobs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<extension root>/extension/env/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 2012, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "<extension root>/extension/env/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1940, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "<extension root>/extension/src/extval/experiments.py", line 181, in _e2_job
+    est, dt, n = fit(name, seed, X(D.etr), D.etr.model_id.astype(str).to_numpy(), (D.etr.model_id.astype(str) + "|" + D.etr.prompt.astype(str)).to_numpy())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<extension root>/extension/src/extval/experiments.py", line 73, in fit
+    est.fit(Xtr, ytr)
+  File "<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/ensemble/_forest.py", line 393, in fit
+    y, expanded_class_weight = self._validate_y_class_weight(y, sample_weight)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/ensemble/_forest.py", line 879, in _validate_y_class_weight
+    expanded_class_weight = compute_sample_weight(class_weight, y_original)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/utils/_param_validation.py", line 191, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/utils/class_weight.py", line 236, in compute_sample_weight
+    weight_k = compute_class_weight(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/utils/_param_validation.py", line 191, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<extension root>/extension/env/.venv/lib/python3.12/site-packages/sklearn/utils/class_weight.py", line 117, in compute_class_weight
+    raise ValueError(
+ValueError: The classes, [1, 10, 2, 3, 4, 5, 6, 7, 8, 9], are not in class_weight

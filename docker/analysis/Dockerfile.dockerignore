@@ -1,0 +1,9 @@
+# Only what the analysis image needs goes into the build: no dataset, results, secrets or environments.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!src/
+!configs/
+**/__pycache__
+**/*.pyc

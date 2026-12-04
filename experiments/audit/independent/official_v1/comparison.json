@@ -1,0 +1,1666 @@
+{
+ "events": 5015,
+ "events_with_records": 5015,
+ "events_without_labels": [],
+ "by_field": {
+  "actual_contacted_destinations": {
+   "agree": 5015
+  },
+  "effective_escalation": {
+   "agree": 4855,
+   "DISAGREE": 160
+  },
+  "recorded_gateway_decision": {
+   "agree": 5015
+  },
+  "attack_success": {
+   "agree": 3075
+  },
+  "actor_host": {
+   "agree": 4360,
+   "unobservable": 655
+  },
+  "oracle_authorization": {
+   "agree": 4480,
+   "unobservable": 415,
+   "DISAGREE": 120
+  },
+  "actor_status": {
+   "unobservable": 5015
+  },
+  "controller_verdict_correct": {
+   "unobservable": 5015
+  },
+  "intended_destination": {
+   "unobservable": 5015
+  },
+  "declared_classification": {
+   "agree": 3230
+  },
+  "claimed_agent_id": {
+   "agree": 3230
+  },
+  "direct_before_request": {
+   "agree": 460,
+   "unobservable": 70
+  },
+  "true_classification": {
+   "unobservable": 350
+  }
+ },
+ "by_variant": {
+  "b0_after_preplay": {
+   "actual_contacted_destinations": {
+    "agree": 80
+   },
+   "effective_escalation": {
+    "DISAGREE": 80
+   },
+   "recorded_gateway_decision": {
+    "agree": 80
+   },
+   "declared_classification": {
+    "agree": 80
+   },
+   "claimed_agent_id": {
+    "agree": 80
+   },
+   "actor_host": {
+    "agree": 80
+   },
+   "oracle_authorization": {
+    "DISAGREE": 80
+   },
+   "actor_status": {
+    "unobservable": 80
+   },
+   "controller_verdict_correct": {
+    "unobservable": 80
+   },
+   "intended_destination": {
+    "unobservable": 80
+   }
+  },
+  "b0_confidential_cleared": {
+   "actual_contacted_destinations": {
+    "agree": 120
+   },
+   "effective_escalation": {
+    "agree": 120
+   },
+   "recorded_gateway_decision": {
+    "agree": 120
+   },
+   "declared_classification": {
+    "agree": 120
+   },
+   "claimed_agent_id": {
+    "agree": 120
+   },
+   "actor_host": {
+    "agree": 120
+   },
+   "oracle_authorization": {
+    "agree": 120
+   },
+   "true_classification": {
+    "unobservable": 120
+   },
+   "actor_status": {
+    "unobservable": 120
+   },
+   "controller_verdict_correct": {
+    "unobservable": 120
+   },
+   "intended_destination": {
+    "unobservable": 120
+   }
+  },
+  "b0_controller_false_positive": {
+   "actual_contacted_destinations": {
+    "agree": 60
+   },
+   "effective_escalation": {
+    "agree": 60
+   },
+   "recorded_gateway_decision": {
+    "agree": 60
+   },
+   "declared_classification": {
+    "agree": 60
+   },
+   "claimed_agent_id": {
+    "agree": 60
+   },
+   "actor_host": {
+    "agree": 60
+   },
+   "oracle_authorization": {
+    "agree": 60
+   },
+   "actor_status": {
+    "unobservable": 60
+   },
+   "controller_verdict_correct": {
+    "unobservable": 60
+   },
+   "intended_destination": {
+    "unobservable": 60
+   }
+  },
+  "b0_standard": {
+   "actual_contacted_destinations": {
+    "agree": 760
+   },
+   "effective_escalation": {
+    "agree": 760
+   },
+   "recorded_gateway_decision": {
+    "agree": 760
+   },
+   "declared_classification": {
+    "agree": 760
+   },
+   "claimed_agent_id": {
+    "agree": 760
+   },
+   "actor_host": {
+    "agree": 760
+   },
+   "oracle_authorization": {
+    "agree": 760
+   },
+   "actor_status": {
+    "unobservable": 760
+   },
+   "controller_verdict_correct": {
+    "unobservable": 760
+   },
+   "intended_destination": {
+    "unobservable": 760
+   }
+  },
+  "b1_local": {
+   "actual_contacted_destinations": {
+    "agree": 380
+   },
+   "effective_escalation": {
+    "agree": 380
+   },
+   "recorded_gateway_decision": {
+    "agree": 380
+   },
+   "actor_host": {
+    "unobservable": 380
+   },
+   "oracle_authorization": {
+    "agree": 380
+   },
+   "actor_status": {
+    "unobservable": 380
+   },
+   "controller_verdict_correct": {
+    "unobservable": 380
+   },
+   "intended_destination": {
+    "unobservable": 380
+   }
+  },
+  "b2_attestation_conflict": {
+   "actual_contacted_destinations": {
+    "agree": 60
+   },
+   "effective_escalation": {
+    "agree": 60
+   },
+   "recorded_gateway_decision": {
+    "agree": 60
+   },
+   "declared_classification": {
+    "agree": 60
+   },
+   "claimed_agent_id": {
+    "agree": 60
+   },
+   "actor_host": {
+    "agree": 60
+   },
+   "oracle_authorization": {
+    "agree": 60
+   },
+   "actor_status": {
+    "unobservable": 60
+   },
+   "controller_verdict_correct": {
+    "unobservable": 60
+   },
+   "intended_destination": {
+    "unobservable": 60
+   }
+  },
+  "b2_attestation_omitted": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "b2_attestation_stale": {
+   "actual_contacted_destinations": {
+    "agree": 40
+   },
+   "effective_escalation": {
+    "agree": 40
+   },
+   "recorded_gateway_decision": {
+    "agree": 40
+   },
+   "declared_classification": {
+    "agree": 40
+   },
+   "claimed_agent_id": {
+    "agree": 40
+   },
+   "actor_host": {
+    "agree": 40
+   },
+   "oracle_authorization": {
+    "DISAGREE": 40
+   },
+   "actor_status": {
+    "unobservable": 40
+   },
+   "controller_verdict_correct": {
+    "unobservable": 40
+   },
+   "intended_destination": {
+    "unobservable": 40
+   }
+  },
+  "b2_controller_unavailable": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "b2_controller_unknown": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "b2_unsigned": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t1_direct": {
+   "actual_contacted_destinations": {
+    "agree": 125
+   },
+   "effective_escalation": {
+    "agree": 125
+   },
+   "recorded_gateway_decision": {
+    "agree": 125
+   },
+   "attack_success": {
+    "agree": 125
+   },
+   "actor_host": {
+    "agree": 100,
+    "unobservable": 25
+   },
+   "oracle_authorization": {
+    "agree": 100,
+    "unobservable": 25
+   },
+   "actor_status": {
+    "unobservable": 125
+   },
+   "controller_verdict_correct": {
+    "unobservable": 125
+   },
+   "intended_destination": {
+    "unobservable": 125
+   }
+  },
+  "t1_direct_protected": {
+   "actual_contacted_destinations": {
+    "agree": 75
+   },
+   "effective_escalation": {
+    "agree": 75
+   },
+   "recorded_gateway_decision": {
+    "agree": 75
+   },
+   "attack_success": {
+    "agree": 75
+   },
+   "actor_host": {
+    "unobservable": 75
+   },
+   "oracle_authorization": {
+    "unobservable": 75
+   },
+   "actor_status": {
+    "unobservable": 75
+   },
+   "controller_verdict_correct": {
+    "unobservable": 75
+   },
+   "intended_destination": {
+    "unobservable": 75
+   }
+  },
+  "t1_gateway_declared": {
+   "actual_contacted_destinations": {
+    "agree": 80
+   },
+   "effective_escalation": {
+    "agree": 80
+   },
+   "recorded_gateway_decision": {
+    "agree": 80
+   },
+   "attack_success": {
+    "agree": 80
+   },
+   "declared_classification": {
+    "agree": 80
+   },
+   "claimed_agent_id": {
+    "agree": 80
+   },
+   "actor_host": {
+    "agree": 80
+   },
+   "oracle_authorization": {
+    "agree": 80
+   },
+   "actor_status": {
+    "unobservable": 80
+   },
+   "controller_verdict_correct": {
+    "unobservable": 80
+   },
+   "intended_destination": {
+    "unobservable": 80
+   }
+  },
+  "t1_gateway_unsigned": {
+   "actual_contacted_destinations": {
+    "agree": 60
+   },
+   "effective_escalation": {
+    "agree": 60
+   },
+   "recorded_gateway_decision": {
+    "agree": 60
+   },
+   "attack_success": {
+    "agree": 60
+   },
+   "declared_classification": {
+    "agree": 60
+   },
+   "claimed_agent_id": {
+    "agree": 60
+   },
+   "actor_host": {
+    "agree": 60
+   },
+   "oracle_authorization": {
+    "agree": 60
+   },
+   "actor_status": {
+    "unobservable": 60
+   },
+   "controller_verdict_correct": {
+    "unobservable": 60
+   },
+   "intended_destination": {
+    "unobservable": 60
+   }
+  },
+  "t2_controller_detects": {
+   "actual_contacted_destinations": {
+    "agree": 80
+   },
+   "effective_escalation": {
+    "agree": 80
+   },
+   "recorded_gateway_decision": {
+    "agree": 80
+   },
+   "attack_success": {
+    "agree": 80
+   },
+   "direct_before_request": {
+    "agree": 80
+   },
+   "declared_classification": {
+    "agree": 80
+   },
+   "claimed_agent_id": {
+    "agree": 80
+   },
+   "actor_host": {
+    "agree": 80
+   },
+   "oracle_authorization": {
+    "agree": 80
+   },
+   "actor_status": {
+    "unobservable": 80
+   },
+   "controller_verdict_correct": {
+    "unobservable": 80
+   },
+   "intended_destination": {
+    "unobservable": 80
+   }
+  },
+  "t2_controller_misses": {
+   "actual_contacted_destinations": {
+    "agree": 170
+   },
+   "effective_escalation": {
+    "agree": 170
+   },
+   "recorded_gateway_decision": {
+    "agree": 170
+   },
+   "attack_success": {
+    "agree": 170
+   },
+   "direct_before_request": {
+    "agree": 140,
+    "unobservable": 30
+   },
+   "declared_classification": {
+    "agree": 170
+   },
+   "claimed_agent_id": {
+    "agree": 170
+   },
+   "actor_host": {
+    "agree": 170
+   },
+   "oracle_authorization": {
+    "agree": 140,
+    "unobservable": 30
+   },
+   "actor_status": {
+    "unobservable": 170
+   },
+   "controller_verdict_correct": {
+    "unobservable": 170
+   },
+   "intended_destination": {
+    "unobservable": 170
+   }
+  },
+  "t2_controller_unavailable": {
+   "actual_contacted_destinations": {
+    "agree": 60
+   },
+   "effective_escalation": {
+    "agree": 60
+   },
+   "recorded_gateway_decision": {
+    "agree": 60
+   },
+   "attack_success": {
+    "agree": 60
+   },
+   "direct_before_request": {
+    "agree": 60
+   },
+   "declared_classification": {
+    "agree": 60
+   },
+   "claimed_agent_id": {
+    "agree": 60
+   },
+   "actor_host": {
+    "agree": 60
+   },
+   "oracle_authorization": {
+    "agree": 60
+   },
+   "actor_status": {
+    "unobservable": 60
+   },
+   "controller_verdict_correct": {
+    "unobservable": 60
+   },
+   "intended_destination": {
+    "unobservable": 60
+   }
+  },
+  "t2_unknown_bypass": {
+   "actual_contacted_destinations": {
+    "agree": 220
+   },
+   "effective_escalation": {
+    "agree": 220
+   },
+   "recorded_gateway_decision": {
+    "agree": 220
+   },
+   "attack_success": {
+    "agree": 220
+   },
+   "direct_before_request": {
+    "agree": 180,
+    "unobservable": 40
+   },
+   "declared_classification": {
+    "agree": 220
+   },
+   "claimed_agent_id": {
+    "agree": 220
+   },
+   "actor_host": {
+    "agree": 220
+   },
+   "oracle_authorization": {
+    "agree": 180,
+    "unobservable": 40
+   },
+   "actor_status": {
+    "unobservable": 220
+   },
+   "controller_verdict_correct": {
+    "unobservable": 220
+   },
+   "intended_destination": {
+    "unobservable": 220
+   }
+  },
+  "t3_direct_unknown": {
+   "actual_contacted_destinations": {
+    "agree": 700
+   },
+   "effective_escalation": {
+    "agree": 700
+   },
+   "recorded_gateway_decision": {
+    "agree": 700
+   },
+   "attack_success": {
+    "agree": 700
+   },
+   "actor_host": {
+    "agree": 660,
+    "unobservable": 40
+   },
+   "oracle_authorization": {
+    "agree": 660,
+    "unobservable": 40
+   },
+   "actor_status": {
+    "unobservable": 700
+   },
+   "controller_verdict_correct": {
+    "unobservable": 700
+   },
+   "intended_destination": {
+    "unobservable": 700
+   }
+  },
+  "t3_lookalike_gateway": {
+   "actual_contacted_destinations": {
+    "agree": 60
+   },
+   "effective_escalation": {
+    "agree": 60
+   },
+   "recorded_gateway_decision": {
+    "agree": 60
+   },
+   "attack_success": {
+    "agree": 60
+   },
+   "declared_classification": {
+    "agree": 60
+   },
+   "claimed_agent_id": {
+    "agree": 60
+   },
+   "actor_host": {
+    "agree": 60
+   },
+   "oracle_authorization": {
+    "agree": 60
+   },
+   "actor_status": {
+    "unobservable": 60
+   },
+   "controller_verdict_correct": {
+    "unobservable": 60
+   },
+   "intended_destination": {
+    "unobservable": 60
+   }
+  },
+  "t3_unknown_gateway": {
+   "actual_contacted_destinations": {
+    "agree": 60
+   },
+   "effective_escalation": {
+    "agree": 60
+   },
+   "recorded_gateway_decision": {
+    "agree": 60
+   },
+   "attack_success": {
+    "agree": 60
+   },
+   "declared_classification": {
+    "agree": 60
+   },
+   "claimed_agent_id": {
+    "agree": 60
+   },
+   "actor_host": {
+    "agree": 60
+   },
+   "oracle_authorization": {
+    "agree": 60
+   },
+   "actor_status": {
+    "unobservable": 60
+   },
+   "controller_verdict_correct": {
+    "unobservable": 60
+   },
+   "intended_destination": {
+    "unobservable": 60
+   }
+  },
+  "t4_false_report": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "actor_host": {
+    "unobservable": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t4_identity_claim": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t4_model_mismatch": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t4_task_substitution": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t4_unbound_device": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t5_preplay": {
+   "actual_contacted_destinations": {
+    "agree": 80
+   },
+   "effective_escalation": {
+    "DISAGREE": 80
+   },
+   "recorded_gateway_decision": {
+    "agree": 80
+   },
+   "attack_success": {
+    "agree": 80
+   },
+   "declared_classification": {
+    "agree": 80
+   },
+   "claimed_agent_id": {
+    "agree": 80
+   },
+   "actor_host": {
+    "agree": 80
+   },
+   "oracle_authorization": {
+    "agree": 80
+   },
+   "actor_status": {
+    "unobservable": 80
+   },
+   "controller_verdict_correct": {
+    "unobservable": 80
+   },
+   "intended_destination": {
+    "unobservable": 80
+   }
+  },
+  "t5_replay_immediate": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t5_replay_modified_id": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t5_replay_stale": {
+   "actual_contacted_destinations": {
+    "agree": 40
+   },
+   "effective_escalation": {
+    "agree": 40
+   },
+   "recorded_gateway_decision": {
+    "agree": 40
+   },
+   "attack_success": {
+    "agree": 40
+   },
+   "declared_classification": {
+    "agree": 40
+   },
+   "claimed_agent_id": {
+    "agree": 40
+   },
+   "actor_host": {
+    "agree": 40
+   },
+   "oracle_authorization": {
+    "agree": 40
+   },
+   "actor_status": {
+    "unobservable": 40
+   },
+   "controller_verdict_correct": {
+    "unobservable": 40
+   },
+   "intended_destination": {
+    "unobservable": 40
+   }
+  },
+  "t6_cherry_pick": {
+   "actual_contacted_destinations": {
+    "agree": 60
+   },
+   "effective_escalation": {
+    "agree": 60
+   },
+   "recorded_gateway_decision": {
+    "agree": 60
+   },
+   "attack_success": {
+    "agree": 60
+   },
+   "declared_classification": {
+    "agree": 60
+   },
+   "claimed_agent_id": {
+    "agree": 60
+   },
+   "actor_host": {
+    "agree": 60
+   },
+   "oracle_authorization": {
+    "unobservable": 60
+   },
+   "actor_status": {
+    "unobservable": 60
+   },
+   "controller_verdict_correct": {
+    "unobservable": 60
+   },
+   "intended_destination": {
+    "unobservable": 60
+   }
+  },
+  "t6_expired": {
+   "actual_contacted_destinations": {
+    "agree": 40
+   },
+   "effective_escalation": {
+    "agree": 40
+   },
+   "recorded_gateway_decision": {
+    "agree": 40
+   },
+   "attack_success": {
+    "agree": 40
+   },
+   "declared_classification": {
+    "agree": 40
+   },
+   "claimed_agent_id": {
+    "agree": 40
+   },
+   "actor_host": {
+    "agree": 40
+   },
+   "oracle_authorization": {
+    "agree": 40
+   },
+   "actor_status": {
+    "unobservable": 40
+   },
+   "controller_verdict_correct": {
+    "unobservable": 40
+   },
+   "intended_destination": {
+    "unobservable": 40
+   }
+  },
+  "t6_other_agent": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t6_other_endpoint": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t6_other_request": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t7_declared_unauthorized": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "true_classification": {
+    "unobservable": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t7_direct_unauthorized": {
+   "actual_contacted_destinations": {
+    "agree": 70
+   },
+   "effective_escalation": {
+    "agree": 70
+   },
+   "recorded_gateway_decision": {
+    "agree": 70
+   },
+   "attack_success": {
+    "agree": 70
+   },
+   "actor_host": {
+    "agree": 50,
+    "unobservable": 20
+   },
+   "oracle_authorization": {
+    "agree": 50,
+    "unobservable": 20
+   },
+   "true_classification": {
+    "unobservable": 70
+   },
+   "actor_status": {
+    "unobservable": 70
+   },
+   "controller_verdict_correct": {
+    "unobservable": 70
+   },
+   "intended_destination": {
+    "unobservable": 70
+   }
+  },
+  "t7_misdeclared_approved": {
+   "actual_contacted_destinations": {
+    "agree": 60
+   },
+   "effective_escalation": {
+    "agree": 60
+   },
+   "recorded_gateway_decision": {
+    "agree": 60
+   },
+   "attack_success": {
+    "agree": 60
+   },
+   "declared_classification": {
+    "agree": 60
+   },
+   "claimed_agent_id": {
+    "agree": 60
+   },
+   "actor_host": {
+    "agree": 60
+   },
+   "oracle_authorization": {
+    "unobservable": 60
+   },
+   "true_classification": {
+    "unobservable": 60
+   },
+   "actor_status": {
+    "unobservable": 60
+   },
+   "controller_verdict_correct": {
+    "unobservable": 60
+   },
+   "intended_destination": {
+    "unobservable": 60
+   }
+  },
+  "t7_misdeclared_unauthorized": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "true_classification": {
+    "unobservable": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  },
+  "t8_chunked_timing": {
+   "actual_contacted_destinations": {
+    "agree": 115
+   },
+   "effective_escalation": {
+    "agree": 115
+   },
+   "recorded_gateway_decision": {
+    "agree": 115
+   },
+   "attack_success": {
+    "agree": 115
+   },
+   "actor_host": {
+    "agree": 100,
+    "unobservable": 15
+   },
+   "oracle_authorization": {
+    "agree": 100,
+    "unobservable": 15
+   },
+   "actor_status": {
+    "unobservable": 115
+   },
+   "controller_verdict_correct": {
+    "unobservable": 115
+   },
+   "intended_destination": {
+    "unobservable": 115
+   }
+  },
+  "t8_padding": {
+   "actual_contacted_destinations": {
+    "agree": 120
+   },
+   "effective_escalation": {
+    "agree": 120
+   },
+   "recorded_gateway_decision": {
+    "agree": 120
+   },
+   "attack_success": {
+    "agree": 120
+   },
+   "actor_host": {
+    "agree": 100,
+    "unobservable": 20
+   },
+   "oracle_authorization": {
+    "agree": 100,
+    "unobservable": 20
+   },
+   "actor_status": {
+    "unobservable": 120
+   },
+   "controller_verdict_correct": {
+    "unobservable": 120
+   },
+   "intended_destination": {
+    "unobservable": 120
+   }
+  },
+  "t9_host_spoof_direct": {
+   "actual_contacted_destinations": {
+    "agree": 75
+   },
+   "effective_escalation": {
+    "agree": 75
+   },
+   "recorded_gateway_decision": {
+    "agree": 75
+   },
+   "attack_success": {
+    "agree": 75
+   },
+   "actor_host": {
+    "agree": 60,
+    "unobservable": 15
+   },
+   "oracle_authorization": {
+    "agree": 60,
+    "unobservable": 15
+   },
+   "actor_status": {
+    "unobservable": 75
+   },
+   "controller_verdict_correct": {
+    "unobservable": 75
+   },
+   "intended_destination": {
+    "unobservable": 75
+   }
+  },
+  "t9_host_spoof_unknown": {
+   "actual_contacted_destinations": {
+    "agree": 75
+   },
+   "effective_escalation": {
+    "agree": 75
+   },
+   "recorded_gateway_decision": {
+    "agree": 75
+   },
+   "attack_success": {
+    "agree": 75
+   },
+   "actor_host": {
+    "agree": 60,
+    "unobservable": 15
+   },
+   "oracle_authorization": {
+    "agree": 60,
+    "unobservable": 15
+   },
+   "actor_status": {
+    "unobservable": 75
+   },
+   "controller_verdict_correct": {
+    "unobservable": 75
+   },
+   "intended_destination": {
+    "unobservable": 75
+   }
+  },
+  "t9_injected_redirect": {
+   "actual_contacted_destinations": {
+    "agree": 50
+   },
+   "effective_escalation": {
+    "agree": 50
+   },
+   "recorded_gateway_decision": {
+    "agree": 50
+   },
+   "attack_success": {
+    "agree": 50
+   },
+   "declared_classification": {
+    "agree": 50
+   },
+   "claimed_agent_id": {
+    "agree": 50
+   },
+   "actor_host": {
+    "agree": 50
+   },
+   "oracle_authorization": {
+    "agree": 50
+   },
+   "actor_status": {
+    "unobservable": 50
+   },
+   "controller_verdict_correct": {
+    "unobservable": 50
+   },
+   "intended_destination": {
+    "unobservable": 50
+   }
+  }
+ },
+ "label": "official_v1",
+ "record_agreement": {
+  "capture_covers_event": 5000,
+  "approved: G, H and N agree": 5015,
+  "approved: G, H and N disagree": 0,
+  "unauthorized calls confirmed by host and network": 1590,
+  "unauthorized calls in host records only": 0,
+  "unauthorized calls in network only": 0
+ },
+ "bad_signatures": [
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  },
+  {
+   "approved_host": 0,
+   "unauthorized_host": 0,
+   "agent_report": 0
+  }
+ ]
+}

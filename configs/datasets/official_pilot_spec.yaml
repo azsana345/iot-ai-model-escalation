@@ -1,0 +1,9 @@
+# Assembles the pilot runs, only to test the builder. Never reported.
+version: pilot
+out: datasets/staging/pilot
+external_endpoints: configs/scenarios/external_endpoints_official.yaml
+experiments: {dev1: [off-pilot2-https], dev2: [off-pilot2-egress]}
+split_roles: {dev1: train, dev2: validation, final1: test}
+heldout_agents: [agent-04, agent-08]
+heldout: {model_family: [granite4, llama], api_flavor: [ollama_stream], serving: [ollama]}
+config_files: [configs/scenarios/scenarios_v2.yaml, configs/policy/policy_v1_0.yaml]

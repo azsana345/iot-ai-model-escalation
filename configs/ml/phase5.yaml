@@ -1,0 +1,57 @@
+# Phase 5 analysis configuration: detection (Stage 1) and open-set endpoint identification (Stage 2).
+#
+# Fixed BEFORE any model was trained or evaluated. The only data inspection beforehand was a descriptive look at
+# per-endpoint feature quantiles in release v2, used to choose WHICH columns to exclude as testbed artifacts (see
+# `artifact_features`), never to tune thresholds. Every threshold below is either fixed here or learned on training
+# data only.
+release: datasets/releases/v2
+cross_run_release: datasets/releases/v1-r1     # different run (other run name, other load); not a different master seed
+
+unit: exchange        # one reconstructed HTTP exchange (network_evidence.csv); detection is after the exchange ends
+
+# Stage 1 population: exchanges from an edge agent on the egress bridge (the bypass path). Relay -> backend traffic
+# (ext-ai-* -> llm-unauthorized) is excluded: a real defender cannot see an external endpoint's own backend.
+# Stage 2 adds the approved path (gateway -> approved model, model bridge) as the `approved` known class.
+labels:
+  ai_classes: [known_unauthorized, unknown]           # Stage 1 positive = AI inference outside the gateway
+  known_classes: [approved, known_unauthorized, benign_sanctioned]   # Stage 2: endpoints the defender knows
+  # everything else (ext-ai-01..06 and unregistered benign services) is `unknown` to Stage 2 and never trained on
+
+features:
+  behavioural:        # IP-, port- and name-agnostic; computed from TCP/IP headers only
+    [log_duration, log_ttfr, log_tail, req_packets, resp_packets, log_req_bytes, log_resp_bytes, log_resp_req_ratio]
+  registry:           # static defender inventory (availability: static); Stage 1 "+registry" feature set only
+    [dst_known_unauthorized, dst_sanctioned, dst_unregistered]
+  artifact_features:  # testbed implementation artifacts; ablation only, never in a reported main model
+    [new_connection, flag_rst]
+  # Never features: ips, ports, inventory names, harness_event_id, run_id, timestamps, any ground-truth column.
+
+models:
+  seeds: [0, 1, 2, 3, 4]       # model-seed variation (RF, GB); LR and rules are deterministic
+  logistic_regression: {C: 1.0, max_iter: 5000}
+  random_forest: {n_estimators: 300, min_samples_leaf: 2}
+  gradient_boosting: {max_iter: 300, learning_rate: 0.05, max_leaf_nodes: 15}
+  class_weight: balanced
+  decision_threshold: 0.5      # fixed a priori (balanced class weights); not tuned on test data
+
+rules:
+  # R0 destination-only: flag iff the destination is the known unauthorized endpoint (registry lookup).
+  # R1 registry + timing: R0, OR destination not sanctioned AND time-to-first-response >= tau, with tau learned on the
+  #    training split only (maximises Youden's J among unregistered-destination training exchanges).
+  r1_tau_grid_s: [0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 6.0, 8.0]
+
+splits:
+  agent_heldout_folds: 4             # GroupKFold over the 8 agents (2 agents held out per fold)
+  temporal_train_fraction: 0.6       # by exchange start time
+  # endpoint-held-out: train on endpoints with split != heldout; test on ext-ai-04..06, svc-api-b, svc-cdn
+  # variant-held-out: leave one positive variant out (train negatives from the temporal train part)
+
+open_set:
+  validation_fraction: 0.25          # last 25% (by time) of the training part, known classes only
+  known_acceptance_target: 0.95      # threshold = 5th percentile of known-class validation scores (no unknowns used)
+  knn_k: 5
+
+statistics:
+  bootstrap_reps: 1000
+  bootstrap_seed: 20261113
+  bootstrap_cluster: harness_event_id   # resampling unit only (exchanges of one execution are correlated); never a feature

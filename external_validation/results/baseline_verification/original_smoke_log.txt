@@ -1,0 +1,29 @@
+== 1 checksums
+914 files checked, 0 problems: all files match
+== 2 validation (the stored report is not touched)
+PASS identifier uniqueness {} []
+PASS no identical rows {} []
+PASS row counts equal the manifest {} []
+PASS referential integrity {} []
+PASS labels and scenario consistency {'variants': 44} []
+PASS timestamp ordering {'clock_step_tolerance_s': 0.005, 'small_clock_steps_accepted': 0} []
+PASS pre-execution evidence eligibility {'items': 16758, 'used': 15597, 'post_execution_items': 1161} []
+PASS ground truth separated from evidence {} []
+PASS decisions and actual model invocation agree {'allowed': 1161, 'completed_approved_inferences': 1161} []
+PASS raw captures present and unchanged {'files': 277, 'packets': 1369167, 'bytes': 147732340} []
+PASS capture completeness {} []
+PASS network features reconstructed from the captures {'documented_exceptions': {'nx-63aa17f47f412ee2': 'the VM clock stepped back by about 5 ms during the TLS handshake, so the packet times put the request before the handshake and the two extractors split the exchange differently (a call to a sanctioned service)'}, 'exchanges': 149693, 'identical': 149692} []
+PASS splits follow the run roles {} []
+PASS held-out model families never in training {} []
+PASS no private keys, personal paths or addresses {} []
+PASS independent ground-truth audit {'compared': 34000, 'agree': 33720, 'differ_by_definition': 280, 'unobservable': 16535} []
+all pass: True
+84 files checked, 0 problems: all files match
+331 files checked, 0 problems: all files match
+265 files checked, 0 problems: all files match
+...........................sssssss...............s...................... [ 21%]
+...............................................s........................ [ 42%]
+..............s..............................s.......................... [ 63%]
+......................................................ss................ [ 84%]
+............................................ssssssssss                   [100%]
+319 passed, 23 skipped in 60.30s (0:01:00)

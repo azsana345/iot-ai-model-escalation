@@ -1,0 +1,15 @@
+dataset_version,split,policy_version,policy,allowed_only_this,allowed_only_combined,mcnemar_p_unauthorized
+1.0,test (final1-3),1.0.0,basic,901,0,2.91341e-157
+1.0,test (final1-3),1.0.0,destination_allowlist,961,0,2.52698e-175
+1.0,test (final1-3),1.0.0,rule_based,817,0,5.63536e-132
+1.0,test (final1-3),1.0.0,agent_only,961,0,2.52698e-175
+1.0,test (final1-3),1.0.0,network_only,616,0,2.20131e-134
+1.0,test (final1-3),1.0.0,integrity_only,697,0,7.11283e-161
+1.0,test (final1-3),1.0.0,signed_provenance,757,0,6.05092e-123
+1.0,test (final1-3),1.0.0,signed_integrity,373,0,2.43087e-63
+1.0,test (final1-3),1.0.0,client_binding,325,0,6.84228e-49
+1.0,test (final1-3),1.0.0,live_network,32,0,4.65661e-10
+1.0,test (final1-3),1.0.0,immediate_evidence,76,0,2.64698e-23
+1.0,test (final1-3),1.0.0,conservative_fail_closed,0,399,4.23516e-22
+1.0,test (final1-3),1.0.0,offline_replay,0,1,1
+1.0,test (final1-3),1.0.0,oracle,380,145,4.48416e-44

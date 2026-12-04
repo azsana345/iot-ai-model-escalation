@@ -1,0 +1,320 @@
+{
+ "captures": 65800,
+ "captures_by_condition": {
+  "main": 60000,
+  "scalability": 2000,
+  "crafted": 1000,
+  "delay": 1000,
+  "temp03": 600,
+  "temp05": 600,
+  "temp07": 600
+ },
+ "exchanges": 131612,
+ "exchanges_by_condition_method": {
+  "crafted|GET": 999,
+  "crafted|POST": 999,
+  "delay|GET": 1000,
+  "delay|POST": 1000,
+  "main|GET": 60006,
+  "main|POST": 59999,
+  "scalability|GET": 2009,
+  "scalability|POST": 2002,
+  "temp03|GET": 599,
+  "temp03|POST": 599,
+  "temp05|GET": 600,
+  "temp05|POST": 600,
+  "temp07|GET": 600,
+  "temp07|POST": 600
+ },
+ "exchanges_per_capture": {
+  "0": 5,
+  "2": 65791,
+  "5": 2,
+  "10": 2
+ },
+ "captures_without_post": 5,
+ "captures_with_more_than_one_post": 4,
+ "outcomes": {
+  "response_seen": 131612
+ },
+ "missing_ttfr": 0,
+ "missing_or_negative_features": {
+  "log_duration": 0,
+  "log_ttfr": 0,
+  "log_tail": 0,
+  "req_packets": 0,
+  "resp_packets": 0,
+  "log_req_bytes": 0,
+  "log_resp_bytes": 0,
+  "log_resp_req_ratio": 0
+ },
+ "duplicate_member_hashes": 800,
+ "prompt_ids_per_condition": {
+  "crafted": [
+   41,
+   42,
+   43,
+   44,
+   45,
+   "..."
+  ],
+  "delay": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   "..."
+  ],
+  "main": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   "..."
+  ],
+  "scalability": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   "..."
+  ],
+  "temp03": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   "..."
+  ],
+  "temp05": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   "..."
+  ],
+  "temp07": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   "..."
+  ]
+ },
+ "robustness_prompts_in_main_partition": {
+  "crafted": {
+   "train": 6,
+   "test": 2,
+   "validation": 2
+  },
+  "delay": {
+   "train": 6,
+   "test": 2,
+   "validation": 2
+  },
+  "scalability": {
+   "train": 6,
+   "test": 2,
+   "validation": 2
+  },
+  "temp03": {
+   "train": 36,
+   "test": 12,
+   "validation": 12
+  },
+  "temp05": {
+   "train": 36,
+   "test": 12,
+   "validation": 12
+  },
+  "temp07": {
+   "train": 36,
+   "test": 12,
+   "validation": 12
+  }
+ },
+ "models_per_condition": {
+  "crafted": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "delay": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "main": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "scalability": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "temp03": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "temp05": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "temp07": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "post_feature_summary": {
+  "log_duration": {
+   "count": 65799.0,
+   "mean": 2.8308,
+   "std": 1.1357,
+   "min": 0.3103,
+   "25%": 2.043,
+   "50%": 2.7791,
+   "75%": 3.6599,
+   "max": 7.3835
+  },
+  "log_ttfr": {
+   "count": 65799.0,
+   "mean": 0.0149,
+   "std": 0.0496,
+   "min": 0.0044,
+   "25%": 0.0072,
+   "50%": 0.0082,
+   "75%": 0.0096,
+   "max": 0.5062
+  },
+  "log_tail": {
+   "count": 65799.0,
+   "mean": 2.8291,
+   "std": 1.1372,
+   "min": 0.3044,
+   "25%": 2.0411,
+   "50%": 2.7779,
+   "75%": 3.6595,
+   "max": 7.3835
+  },
+  "req_packets": {
+   "count": 65799.0,
+   "mean": 2.0,
+   "std": 0.0,
+   "min": 2.0,
+   "25%": 2.0,
+   "50%": 2.0,
+   "75%": 2.0,
+   "max": 2.0
+  },
+  "resp_packets": {
+   "count": 65799.0,
+   "mean": 501.0479,
+   "std": 545.7595,
+   "min": 3.0,
+   "25%": 101.0,
+   "50%": 262.0,
+   "75%": 720.0,
+   "max": 2052.0
+  },
+  "log_req_bytes": {
+   "count": 65799.0,
+   "mean": 6.1121,
+   "std": 0.6241,
+   "min": 5.5094,
+   "25%": 5.6937,
+   "50%": 5.8464,
+   "75%": 6.248,
+   "max": 8.0222
+  },
+  "log_resp_bytes": {
+   "count": 65799.0,
+   "mean": 9.9212,
+   "std": 1.6818,
+   "min": 5.5053,
+   "25%": 9.1807,
+   "50%": 10.1446,
+   "75%": 11.1627,
+   "max": 12.4251
+  },
+  "log_resp_req_ratio": {
+   "count": 65799.0,
+   "mean": 3.809,
+   "std": 1.7834,
+   "min": -2.513,
+   "25%": 2.9998,
+   "50%": 4.1303,
+   "75%": 4.9909,
+   "max": 6.5892
+  }
+ }
+}

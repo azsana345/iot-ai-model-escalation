@@ -1,0 +1,262 @@
+{
+ "reference": "results/official",
+ "reproduced": "results/cross_platform/macbook_release_1.0.2/reproduced/analysis/20261127T031640Z",
+ "compared_at": "2026-11-27T04:20:55+00:00",
+ "environment": {
+  "source": "run_record.json",
+  "os": {
+   "system": "Darwin",
+   "release": "23.6.0",
+   "platform": "macOS-14.6-arm64-arm-64bit",
+   "macos": "14.6",
+   "wsl2": false
+  },
+  "machine": "arm64",
+  "python": "3.12.16",
+  "blas_lapack": [],
+  "openmp": [
+   {
+    "internal_api": "openmp",
+    "num_threads": 8,
+    "library": "libomp.dylib"
+   }
+  ],
+  "threads": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null,
+   "VECLIB_MAXIMUM_THREADS": null,
+   "NUMEXPR_NUM_THREADS": null,
+   "BLIS_NUM_THREADS": null,
+   "LOKY_MAX_CPU_COUNT": null,
+   "PYTHONHASHSEED": null
+  },
+  "docker_image": null
+ },
+ "tolerance": {
+  "relative": 1e-09,
+  "absolute_floor": 1.0,
+  "rule": "|ref-new| <= 1e-9*max(1,|ref|) (+1e-12 for prediction scores)"
+ },
+ "result": "DIFFERENT",
+ "result_meaning": "complete and valid; some values or predictions differ",
+ "exit_status": 3,
+ "files": {
+  "adversarial.json": {
+   "source": "recalculated (attack lab, no dataset needed)",
+   "values": 1951,
+   "differences": 0,
+   "status": "same"
+  },
+  "authorization.json": {
+   "source": "recalculated from the official dataset",
+   "values": 5512,
+   "differences": 0,
+   "status": "same"
+  },
+  "detection.json": {
+   "source": "recalculated from the official dataset",
+   "values": 40097,
+   "differences": 1480,
+   "status": "DIFFERENT"
+  },
+  "identification.json": {
+   "source": "recalculated from the official dataset",
+   "values": 297,
+   "differences": 30,
+   "status": "DIFFERENT"
+  },
+  "leakage_audit.json": {
+   "source": "recalculated from the official dataset",
+   "values": 50,
+   "differences": 0,
+   "status": "same"
+  },
+  "learning_curve.json": {
+   "source": "recalculated from the official dataset",
+   "values": 1893,
+   "differences": 0,
+   "status": "same"
+  },
+  "openset.json": {
+   "source": "recalculated from the official dataset",
+   "values": 51743,
+   "differences": 84,
+   "status": "DIFFERENT"
+  },
+  "reproducibility.json": {
+   "source": "needs the regenerated run set (reproduction_inputs/repro1)",
+   "status": "not reproduced (expected)",
+   "note": "not made by analysis; recalculated by: bash scripts/reproduce.sh repro-comparison"
+  }
+ },
+ "unexpected_metric_files": [],
+ "predictions": {
+  "detection_predictions.csv.gz": {
+   "reference_records": 527320,
+   "reproduced_records": 527320,
+   "problems": [],
+   "missing_in_reproduction": 0,
+   "unexpected_in_reproduction": 0,
+   "aligned_records": 527320,
+   "score_differences": {
+    "score": 51462
+   },
+   "score_max_abs_difference": {
+    "score": 0.915958
+   },
+   "score_differences_by": {
+    "score": {
+     "cross_run / random_forest": 48,
+     "cross_run / svm_rbf": 10334,
+     "cross_run_http_to_other / random_forest": 6,
+     "cross_run_http_to_other / svm_rbf": 5146,
+     "cross_run_https_to_other / random_forest": 117,
+     "cross_run_https_to_other / svm_rbf": 5270,
+     "heldout_agents / decision_tree": 92,
+     "heldout_agents / random_forest": 32,
+     "heldout_agents / svm_rbf": 2694,
+     "heldout_endpoint_family / random_forest": 34,
+     "heldout_endpoint_family / svm_rbf": 9140,
+     "heldout_model_family / random_forest": 35,
+     "heldout_model_family / svm_rbf": 9334,
+     "heldout_serving / random_forest": 35,
+     "heldout_serving / svm_rbf": 9145
+    }
+   },
+   "label_differences": {
+    "run_id": 0,
+    "y_true": 0,
+    "y_pred": 48
+   },
+   "final_prediction_differences": 48,
+   "final_columns": [
+    "y_pred"
+   ],
+   "prediction_agreement_percent": 99.990897,
+   "final_differences_by": {
+    "heldout_agents / decision_tree": 48
+   },
+   "status": "DIFFERENT"
+  },
+  "identification_predictions.csv.gz": {
+   "reference_records": 64002,
+   "reproduced_records": 64002,
+   "problems": [],
+   "missing_in_reproduction": 0,
+   "unexpected_in_reproduction": 0,
+   "aligned_records": 64002,
+   "score_differences": {},
+   "score_max_abs_difference": {},
+   "score_differences_by": {},
+   "label_differences": {
+    "y_true": 0,
+    "y_pred": 2
+   },
+   "final_prediction_differences": 2,
+   "final_columns": [
+    "y_pred"
+   ],
+   "prediction_agreement_percent": 99.996875,
+   "final_differences_by": {
+    "random_forest": 1,
+    "svm_rbf": 1
+   },
+   "status": "DIFFERENT"
+  },
+  "openset_predictions.csv.gz": {
+   "reference_records": 53335,
+   "reproduced_records": 53335,
+   "problems": [],
+   "missing_in_reproduction": 0,
+   "unexpected_in_reproduction": 0,
+   "aligned_records": 53335,
+   "score_differences": {
+    "confidence": 42
+   },
+   "score_max_abs_difference": {
+    "confidence": 0.002667000000000086
+   },
+   "score_differences_by": {
+    "confidence": {
+     "random_forest_msp": 42
+    }
+   },
+   "label_differences": {
+    "run_id": 0,
+    "y_true": 0,
+    "closed_pred": 1,
+    "y_pred": 0
+   },
+   "final_prediction_differences": 0,
+   "final_columns": [
+    "y_pred"
+   ],
+   "prediction_agreement_percent": 100.0,
+   "status": "DIFFERENT"
+  },
+  "authorization_decisions.csv.gz": {
+   "reference_records": 1938,
+   "reproduced_records": 1938,
+   "problems": [],
+   "missing_in_reproduction": 0,
+   "unexpected_in_reproduction": 0,
+   "aligned_records": 1938,
+   "score_differences": {},
+   "score_max_abs_difference": {},
+   "score_differences_by": {},
+   "label_differences": {
+    "request_id": 0,
+    "ground_truth": 0,
+    "enforced_decision": 0,
+    "actual_execution_outcome": 0,
+    "split": 0,
+    "basic": 0,
+    "destination_allowlist": 0,
+    "rule_based": 0,
+    "agent_only": 0,
+    "network_only": 0,
+    "integrity_only": 0,
+    "signed_provenance": 0,
+    "signed_integrity": 0,
+    "client_binding": 0,
+    "live_network": 0,
+    "combined": 0,
+    "immediate_evidence": 0,
+    "conservative_fail_closed": 0,
+    "offline_replay": 0,
+    "oracle": 0
+   },
+   "final_prediction_differences": 0,
+   "final_columns": [
+    "enforced_decision",
+    "basic",
+    "destination_allowlist",
+    "rule_based",
+    "agent_only",
+    "network_only",
+    "integrity_only",
+    "signed_provenance",
+    "signed_integrity",
+    "client_binding",
+    "live_network",
+    "combined",
+    "immediate_evidence",
+    "conservative_fail_closed",
+    "offline_replay",
+    "oracle"
+   ],
+   "prediction_agreement_percent": 100.0,
+   "status": "same"
+  }
+ },
+ "values_compared": 101543,
+ "metric_differences": 1594,
+ "prediction_records_aligned": 646595,
+ "prediction_score_differences": 51504,
+ "final_prediction_differences": 50,
+ "other_label_differences": 1,
+ "prediction_agreement_percent": 99.992267,
+ "failures": [],
+ "differences": 53149
+}

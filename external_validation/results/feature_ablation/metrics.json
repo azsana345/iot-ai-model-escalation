@@ -1,0 +1,790 @@
+{
+ "note": "gradient boosting only; T0/T1 five seeds, T2 first seed; T0 uses threshold 0.5 as the original ablation; T1 thresholds from development data",
+ "summary": [
+  {
+   "task": "T0",
+   "set": "all_eight",
+   "original_macro_f1": 0.9501984680354187,
+   "external_recall": 0.08691666666666667,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "counts_only",
+   "original_macro_f1": 0.5168774647303901,
+   "external_recall": 0.161,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "sizes_and_counts",
+   "original_macro_f1": 0.9626122723383859,
+   "external_recall": 0.017,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "sizes_only",
+   "original_macro_f1": 0.9247744281703572,
+   "external_recall": 0.007000000000000001,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "timing_only",
+   "original_macro_f1": 0.7371563262085941,
+   "external_recall": 0.06825,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "without_log_duration",
+   "original_macro_f1": 0.9511796504207201,
+   "external_recall": 0.07808333333333334,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "without_log_req_bytes",
+   "original_macro_f1": 0.9373480302140125,
+   "external_recall": 0.09241666666666666,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "without_log_resp_bytes",
+   "original_macro_f1": 0.9239992625344083,
+   "external_recall": 0.008833333333333334,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "without_log_resp_req_ratio",
+   "original_macro_f1": 0.9380308677461755,
+   "external_recall": 0.08708333333333333,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "without_log_tail",
+   "original_macro_f1": 0.9506226019024531,
+   "external_recall": 0.008166666666666666,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "without_log_ttfr",
+   "original_macro_f1": 0.9537226289788203,
+   "external_recall": 0.19658333333333333,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "without_req_packets",
+   "original_macro_f1": 0.9496343741522528,
+   "external_recall": 0.08675,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T0",
+   "set": "without_resp_packets",
+   "original_macro_f1": 0.9501984680354187,
+   "external_recall": 0.08691666666666667,
+   "original_fpr": NaN,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "all_eight",
+   "original_macro_f1": 0.9392419303018734,
+   "external_recall": 0.07825,
+   "original_fpr": 0.007427843803056026,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "counts_only",
+   "original_macro_f1": 0.6055000931477665,
+   "external_recall": 0.15875,
+   "original_fpr": 0.009443972835314092,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "sizes_and_counts",
+   "original_macro_f1": 0.9676730864317257,
+   "external_recall": 0.014833333333333334,
+   "original_fpr": 0.007533955857385399,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "sizes_only",
+   "original_macro_f1": 0.9365561870024359,
+   "external_recall": 0.007000000000000001,
+   "original_fpr": 0.011990662139219016,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "timing_only",
+   "original_macro_f1": 0.755156473078,
+   "external_recall": 0.06825,
+   "original_fpr": 0.05019100169779287,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "without_log_duration",
+   "original_macro_f1": 0.9449786232623228,
+   "external_recall": 0.007583333333333333,
+   "original_fpr": 0.006260611205432936,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "without_log_req_bytes",
+   "original_macro_f1": 0.9364083650333814,
+   "external_recall": 0.09125,
+   "original_fpr": 0.009868421052631578,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "without_log_resp_bytes",
+   "original_macro_f1": 0.9175212662114983,
+   "external_recall": 0.007416666666666667,
+   "original_fpr": 0.006472835314091681,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "without_log_resp_req_ratio",
+   "original_macro_f1": 0.921300677678973,
+   "external_recall": 0.007583333333333333,
+   "original_fpr": 0.006791171477079796,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "without_log_tail",
+   "original_macro_f1": 0.9402741868990272,
+   "external_recall": 0.007416666666666667,
+   "original_fpr": 0.006791171477079796,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "without_log_ttfr",
+   "original_macro_f1": 0.9409633410609637,
+   "external_recall": 0.043333333333333335,
+   "original_fpr": 0.005942275042444821,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "without_req_packets",
+   "original_macro_f1": 0.9414430415611552,
+   "external_recall": 0.078,
+   "original_fpr": 0.007746179966044142,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_A",
+   "set": "without_resp_packets",
+   "original_macro_f1": 0.9392419303018734,
+   "external_recall": 0.07825,
+   "original_fpr": 0.007427843803056026,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "all_eight",
+   "original_macro_f1": 0.9335340735097711,
+   "external_recall": 1.0,
+   "original_fpr": 0.008234295415959252,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "counts_only",
+   "original_macro_f1": 0.5291614982645879,
+   "external_recall": 1.0,
+   "original_fpr": 0.00116723259762309,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "sizes_and_counts",
+   "original_macro_f1": 0.9449051358201391,
+   "external_recall": 1.0,
+   "original_fpr": 0.012945670628183362,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "sizes_only",
+   "original_macro_f1": 0.8490640365232022,
+   "external_recall": 0.9913333333333334,
+   "original_fpr": 0.07158319185059422,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "timing_only",
+   "original_macro_f1": 0.6924893692811094,
+   "external_recall": 0.9999166666666668,
+   "original_fpr": 0.05021222410865874,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "without_log_duration",
+   "original_macro_f1": 0.9334831452778053,
+   "external_recall": 1.0,
+   "original_fpr": 0.007109507640067911,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "without_log_req_bytes",
+   "original_macro_f1": 0.9323179790609813,
+   "external_recall": 1.0,
+   "original_fpr": 0.009571307300509337,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "without_log_resp_bytes",
+   "original_macro_f1": 0.9208790701231813,
+   "external_recall": 1.0,
+   "original_fpr": 0.010144312393887946,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "without_log_resp_req_ratio",
+   "original_macro_f1": 0.9260693773365402,
+   "external_recall": 1.0,
+   "original_fpr": 0.009125636672325976,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "without_log_tail",
+   "original_macro_f1": 0.9281480768375949,
+   "external_recall": 1.0,
+   "original_fpr": 0.011863327674023769,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "without_log_ttfr",
+   "original_macro_f1": 0.9376351868853267,
+   "external_recall": 1.0,
+   "original_fpr": 0.008191850594227505,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "without_req_packets",
+   "original_macro_f1": 0.9348791225949926,
+   "external_recall": 1.0,
+   "original_fpr": 0.008255517826825128,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T1_B",
+   "set": "without_resp_packets",
+   "original_macro_f1": 0.9338133256043291,
+   "external_recall": 1.0,
+   "original_fpr": 0.007958404074702887,
+   "external_id_macro_f1": NaN
+  },
+  {
+   "task": "T2",
+   "set": "all_eight",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.42684425643059354
+  },
+  {
+   "task": "T2",
+   "set": "counts_only",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.27691571518189373
+  },
+  {
+   "task": "T2",
+   "set": "sizes_and_counts",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.16054106770438467
+  },
+  {
+   "task": "T2",
+   "set": "sizes_only",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.16340083206996117
+  },
+  {
+   "task": "T2",
+   "set": "timing_only",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.3805595679607805
+  },
+  {
+   "task": "T2",
+   "set": "without_log_duration",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.42199811542537125
+  },
+  {
+   "task": "T2",
+   "set": "without_log_req_bytes",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.607243519289543
+  },
+  {
+   "task": "T2",
+   "set": "without_log_resp_bytes",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.4175274381627874
+  },
+  {
+   "task": "T2",
+   "set": "without_log_resp_req_ratio",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.4114342153374409
+  },
+  {
+   "task": "T2",
+   "set": "without_log_tail",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.4145074414495412
+  },
+  {
+   "task": "T2",
+   "set": "without_log_ttfr",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.347107419683354
+  },
+  {
+   "task": "T2",
+   "set": "without_req_packets",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.42684425643059354
+  },
+  {
+   "task": "T2",
+   "set": "without_resp_packets",
+   "original_macro_f1": NaN,
+   "external_recall": NaN,
+   "original_fpr": NaN,
+   "external_id_macro_f1": 0.41360722875998357
+  }
+ ],
+ "permutation_importance": {
+  "T0_frozen_original_test_macro_f1": {
+   "log_duration": 0.11266527659609508,
+   "log_ttfr": 0.021282180769444138,
+   "log_tail": 0.027131609766523436,
+   "req_packets": 0.0033971441570318727,
+   "resp_packets": 0.0,
+   "log_req_bytes": 0.16753840510815965,
+   "log_resp_bytes": 0.099679101160268,
+   "log_resp_req_ratio": 0.10617593665054921
+  },
+  "T0_frozen_external_test_recall": {
+   "log_duration": 0.05874999999999999,
+   "log_ttfr": -5.000000000000004e-05,
+   "log_tail": 0.0,
+   "req_packets": 0.0,
+   "resp_packets": 0.0,
+   "log_req_bytes": 0.005774999999999991,
+   "log_resp_bytes": 0.071875,
+   "log_resp_req_ratio": 0.069825
+  },
+  "T1_B_original_test_macro_f1": {
+   "log_duration": 0.1739042159289908,
+   "log_ttfr": 0.0505820054255257,
+   "log_tail": 0.11617931578667325,
+   "req_packets": 0.07595843935459493,
+   "resp_packets": 0.0,
+   "log_req_bytes": 0.1012340101777937,
+   "log_resp_bytes": 0.13273351950823717,
+   "log_resp_req_ratio": 0.14670265414992184
+  },
+  "T1_B_external_test_recall": {
+   "log_duration": 0.0,
+   "log_ttfr": 0.0,
+   "log_tail": 0.0,
+   "req_packets": 0.0,
+   "resp_packets": 0.0,
+   "log_req_bytes": 0.0,
+   "log_resp_bytes": 0.0,
+   "log_resp_req_ratio": 0.0
+  }
+ },
+ "permutation_importance_note": "threshold 0.5 (predict); external test subsampled to 4,000 rows with a fixed seed",
+ "domain_shift": [
+  {
+   "a": "original_AI",
+   "b": "external_POST",
+   "feature": "log_duration",
+   "ks": 0.7464878092334638,
+   "wasserstein": 1.8957462259437732,
+   "smd": 2.042747502138984,
+   "median_a": 1.0305831842778117,
+   "median_b": 2.74801544
+  },
+  {
+   "a": "original_AI",
+   "b": "external_POST",
+   "feature": "log_ttfr",
+   "ks": 0.738721924201913,
+   "wasserstein": 0.8393774638308533,
+   "smd": -1.7076085146387638,
+   "median_a": 0.9137314078251939,
+   "median_b": 0.00808621824
+  },
+  {
+   "a": "original_AI",
+   "b": "external_POST",
+   "feature": "log_tail",
+   "ks": 0.9531630692674701,
+   "wasserstein": 2.7390482161693748,
+   "smd": 3.3452334209692065,
+   "median_a": 0.00011399350249375326,
+   "median_b": 2.74748262
+  },
+  {
+   "a": "original_AI",
+   "b": "external_POST",
+   "feature": "req_packets",
+   "ks": 0.20260782347041123,
+   "wasserstein": 0.5060180541624872,
+   "smd": -0.10076779520462249,
+   "median_a": 2.0,
+   "median_b": 2.0
+  },
+  {
+   "a": "original_AI",
+   "b": "external_POST",
+   "feature": "resp_packets",
+   "ks": 0.940320962888666,
+   "wasserstein": 496.7597677029155,
+   "smd": 1.289866835688983,
+   "median_a": 2.0,
+   "median_b": 263.0
+  },
+  {
+   "a": "original_AI",
+   "b": "external_POST",
+   "feature": "log_req_bytes",
+   "ks": 0.5974055100851481,
+   "wasserstein": 0.825072017778994,
+   "smd": -0.8481060835911322,
+   "median_a": 7.2196420401307355,
+   "median_b": 5.84354442
+  },
+  {
+   "a": "original_AI",
+   "b": "external_POST",
+   "feature": "log_resp_bytes",
+   "ks": 0.8483773626250508,
+   "wasserstein": 3.3306656391601,
+   "smd": 2.349554360149905,
+   "median_a": 6.941670577135518,
+   "median_b": 10.1387968
+  },
+  {
+   "a": "original_AI",
+   "b": "external_POST",
+   "feature": "log_resp_req_ratio",
+   "ks": 0.8975970060885167,
+   "wasserstein": 3.982943142476122,
+   "smd": 2.855541470203581,
+   "median_a": 0.15189509055641182,
+   "median_b": 4.1224363
+  },
+  {
+   "a": "original_nonAI",
+   "b": "external_POST",
+   "feature": "log_duration",
+   "ks": 0.7855124709355671,
+   "wasserstein": 2.364221153920731,
+   "smd": 2.5797606144739844,
+   "median_a": 0.04885111469286349,
+   "median_b": 2.74801544
+  },
+  {
+   "a": "original_nonAI",
+   "b": "external_POST",
+   "feature": "log_ttfr",
+   "ks": 0.7951786090187748,
+   "wasserstein": 0.3620590883291715,
+   "smd": -0.8640211529166987,
+   "median_a": 0.04302979553299664,
+   "median_b": 0.00808621824
+  },
+  {
+   "a": "original_nonAI",
+   "b": "external_POST",
+   "feature": "log_tail",
+   "ks": 0.9588184418867672,
+   "wasserstein": 2.7330252862969995,
+   "smd": 3.292292447951884,
+   "median_a": 0.00014798904908047624,
+   "median_b": 2.74748262
+  },
+  {
+   "a": "original_nonAI",
+   "b": "external_POST",
+   "feature": "req_packets",
+   "ks": 0.5064865943716319,
+   "wasserstein": 1.2279954760162335,
+   "smd": -0.11311624228608126,
+   "median_a": 1.0,
+   "median_b": 2.0
+  },
+  {
+   "a": "original_nonAI",
+   "b": "external_POST",
+   "feature": "resp_packets",
+   "ks": 0.9227596300977978,
+   "wasserstein": 495.8799415102132,
+   "smd": 1.2874103409925426,
+   "median_a": 2.0,
+   "median_b": 263.0
+  },
+  {
+   "a": "original_nonAI",
+   "b": "external_POST",
+   "feature": "log_req_bytes",
+   "ks": 0.5064865943716319,
+   "wasserstein": 0.8917883219756036,
+   "smd": -0.2448669301764299,
+   "median_a": 5.247024072160486,
+   "median_b": 5.84354442
+  },
+  {
+   "a": "original_nonAI",
+   "b": "external_POST",
+   "feature": "log_resp_bytes",
+   "ks": 0.7989449536974684,
+   "wasserstein": 3.775818442559045,
+   "smd": 2.174511783274096,
+   "median_a": 5.3471075307174685,
+   "median_b": 10.1387968
+  },
+  {
+   "a": "original_nonAI",
+   "b": "external_POST",
+   "feature": "log_resp_req_ratio",
+   "ks": 0.749792403620982,
+   "wasserstein": 4.129706371166208,
+   "smd": 1.804077953908591,
+   "median_a": -0.011976191046715101,
+   "median_b": 4.1224363
+  },
+  {
+   "a": "original_AI",
+   "b": "original_nonAI",
+   "feature": "log_duration",
+   "ks": 0.38544296985160786,
+   "wasserstein": 0.48166595281362545,
+   "smd": -0.7149366123436854,
+   "median_a": 1.0305831842778117,
+   "median_b": 0.04885111469286349
+  },
+  {
+   "a": "original_AI",
+   "b": "original_nonAI",
+   "feature": "log_ttfr",
+   "ks": 0.3754710675836971,
+   "wasserstein": 0.487479564765696,
+   "smd": -0.736841074005707,
+   "median_a": 0.9137314078251939,
+   "median_b": 0.04302979553299664
+  },
+  {
+   "a": "original_AI",
+   "b": "original_nonAI",
+   "feature": "log_tail",
+   "ks": 0.3280312963372855,
+   "wasserstein": 0.022576534094605766,
+   "smd": 0.02060790106587275,
+   "median_a": 0.00011399350249375326,
+   "median_b": 0.00014798904908047624
+  },
+  {
+   "a": "original_AI",
+   "b": "original_nonAI",
+   "feature": "req_packets",
+   "ks": 0.3038787709012207,
+   "wasserstein": 0.7219774218537462,
+   "smd": 0.0531738889632463,
+   "median_a": 2.0,
+   "median_b": 1.0
+  },
+  {
+   "a": "original_AI",
+   "b": "original_nonAI",
+   "feature": "resp_packets",
+   "ks": 0.056035447170464894,
+   "wasserstein": 1.0905778008631826,
+   "smd": 0.07531690123553689,
+   "median_a": 2.0,
+   "median_b": 2.0
+  },
+  {
+   "a": "original_AI",
+   "b": "original_nonAI",
+   "feature": "log_req_bytes",
+   "ks": 0.34681574495290807,
+   "wasserstein": 0.9325379593014822,
+   "smd": -0.23862768669919357,
+   "median_a": 7.2196420401307355,
+   "median_b": 5.247024072160486
+  },
+  {
+   "a": "original_AI",
+   "b": "original_nonAI",
+   "feature": "log_resp_bytes",
+   "ks": 0.4115041552039526,
+   "wasserstein": 0.7262642932332652,
+   "smd": -0.24481562213958305,
+   "median_a": 6.941670577135518,
+   "median_b": 5.3471075307174685
+  },
+  {
+   "a": "original_AI",
+   "b": "original_nonAI",
+   "feature": "log_resp_req_ratio",
+   "ks": 0.2543637165237981,
+   "wasserstein": 1.1636468282899486,
+   "smd": -0.01239694150139624,
+   "median_a": 0.15189509055641182,
+   "median_b": -0.011976191046715101
+  },
+  {
+   "a": "original_AI",
+   "b": "external_GET",
+   "feature": "log_duration",
+   "ks": 0.8012608802643642,
+   "wasserstein": 0.901094413198518,
+   "smd": -1.8942680650486283,
+   "median_a": 1.0305831842778117,
+   "median_b": 0.00234824072
+  },
+  {
+   "a": "original_AI",
+   "b": "external_GET",
+   "feature": "log_ttfr",
+   "ks": 0.7742978460428782,
+   "wasserstein": 0.8432616289128579,
+   "smd": -1.7168219482140896,
+   "median_a": 0.9137314078251939,
+   "median_b": 0.00228937737
+  },
+  {
+   "a": "original_AI",
+   "b": "external_GET",
+   "feature": "log_tail",
+   "ks": 0.761352433797075,
+   "wasserstein": 0.0593503706346339,
+   "smd": -0.32490750563144327,
+   "median_a": 0.00011399350249375326,
+   "median_b": 5.89982596e-05
+  },
+  {
+   "a": "original_AI",
+   "b": "external_GET",
+   "feature": "req_packets",
+   "ks": 0.7973921765295888,
+   "wasserstein": 1.1008024072216651,
+   "smd": -1.1004244302196327,
+   "median_a": 2.0,
+   "median_b": 1.0
+  },
+  {
+   "a": "original_AI",
+   "b": "external_GET",
+   "feature": "resp_packets",
+   "ks": 0.05967903711133404,
+   "wasserstein": 1.9652795335645297,
+   "smd": -0.2663298970292919,
+   "median_a": 2.0,
+   "median_b": 2.0
+  },
+  {
+   "a": "original_AI",
+   "b": "external_GET",
+   "feature": "log_req_bytes",
+   "ks": 1.0,
+   "wasserstein": 2.205812378371151,
+   "smd": -3.5352011024830077,
+   "median_a": 7.2196420401307355,
+   "median_b": 4.54329478
+  },
+  {
+   "a": "original_AI",
+   "b": "external_GET",
+   "feature": "log_resp_bytes",
+   "ks": 0.8821464393179539,
+   "wasserstein": 1.3802771431983492,
+   "smd": -1.7539525565395448,
+   "median_a": 6.941670577135518,
+   "median_b": 5.20400669
+  },
+  {
+   "a": "original_AI",
+   "b": "external_GET",
+   "feature": "log_resp_req_ratio",
+   "ks": 0.9542464342666369,
+   "wasserstein": 0.8641804603625791,
+   "smd": 1.3723250718079412,
+   "median_a": 0.15189509055641182,
+   "median_b": 0.645644847
+  }
+ ],
+ "pca_explained_variance": [
+  0.5268001947803995,
+  0.2905141545673932
+ ]
+}

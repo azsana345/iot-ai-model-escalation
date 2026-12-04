@@ -1,0 +1,7 @@
+ARG ALPINE_IMAGE
+FROM ${ALPINE_IMAGE}
+RUN apk add --no-cache tcpdump \
+ && adduser -S -D -H -u 1001 -s /sbin/nologin tcpdump \
+ && install -d -o tcpdump -g root -m 0770 /data
+COPY docker/netobs-entrypoint.sh /entrypoint.sh
+ENTRYPOINT ["/bin/sh", "/entrypoint.sh"]

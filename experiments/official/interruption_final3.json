@@ -1,0 +1,11 @@
+{
+ "run": "off-final3-http",
+ "stopped_at_utc": "2026-11-25T06:48:13Z",
+ "reason": "The PC was powered off on request in the middle of the run. A run cannot be continued after a restart because the gateway state, sensor and captures start over.",
+ "executions_started": 246,
+ "used": false,
+ "kept": "the partial run and its capture volume are kept and never used",
+ "replacement": "off-final3b-*: same seed (20270103), same plan (pair key off-final3), all three environments run again from the start",
+ "results_seen_before_replacement": "none (validation status only)",
+ "environment_after_restart": "29.7.2 / 6.18.33.2-microsoft-standard-WSL2; Windows installed pending updates between final2 and final3b"
+}

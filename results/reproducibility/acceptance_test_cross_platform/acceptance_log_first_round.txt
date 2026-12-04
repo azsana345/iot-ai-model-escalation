@@ -1,0 +1,120 @@
+
+######## checksums (00:35:28)
+1945 files checked, 0 problems: all files match
+
+######## check (00:35:29)
+system   Linux x86_64 (WSL2)
+curl     yes
+tar      yes
+python3  yes
+docker   yes
+python   not set up yet (bash scripts/reproduce.sh setup)
+docker   29.7.2 on linux/x86_64, 7941 MB for containers
+disk     939 GB free here
+needs    4 GB memory and 3 GB disk without Docker; pilot, full and full-dataset need Docker with 8 GB memory and 30 GB disk
+
+######## setup (00:35:31)
+ + tzdata==2026.6
+ + uvicorn==0.54.0
+[setup] environment ready: Python 3.12.16
+
+######## environment (00:35:32)
+~/accept3/IOT project for Reproducing-Sana Azizi/reproduced/environment/20261127T003532Z.json
+
+######## smoke (00:35:44)
+923 files checked, 0 problems: all files match
+all pass: True
+164 files checked, 0 problems: all files match
+470 files checked, 0 problems: all files match
+=================================== FAILURES ===================================
+FAILED tests/test_paths.py::test_non_editable_install_run_from_the_project - ...
+FAILED tests/test_paths.py::test_non_editable_install_with_env_variable - Ass...
+2 failed, 295 passed, 23 skipped in 30.08s
+
+######## analysis (00:36:27)
+openset_predictions.csv.gz: 53335 records, 0 score differences, 0 final predictions changed (100.0% agree)
+authorization_decisions.csv.gz: 1938 records, 0 score differences, 0 final predictions changed (100.0% agree)
+101543 values compared, 0 metric differences; 0 final predictions changed of 646595; 0 score differences; result same
+report: ~/accept3/IOT project for Reproducing-Sana Azizi/reproduced/analysis/20261127T003627Z/comparison_vs_results_official.md
+
+######## analysis-again (00:43:20)
+101543 values compared, 0 metric differences; 0 final predictions changed of 646595; 0 score differences; result same
+report: ~/accept3/IOT project for Reproducing-Sana Azizi/reproduced/analysis/20261127T004320Z/comparison_vs_results_official.md
+first 20261127T003627Z second 20261127T004320Z
+
+######## compare-two-analyses (00:49:13)
+101543 values compared, 0 metric differences; 0 final predictions changed of 646595; 0 score differences; result same
+report: ~/accept3/IOT project for Reproducing-Sana Azizi/reproduced/analysis/20261127T004320Z/comparison_vs_first_analysis.md
+
+######## evidence (00:49:16)
+6_ground_truth PASS {'label_values_compared': 34000, 'agree': 33720, 'differ_by_definition': 280, 'unexplained': 0, 'unobservable': 16535}
+all pass: True (dataset untouched: 963 entries, no links)
+evidence all_pass True
+
+######## supplementary (00:49:35)
+271 values compared, 0 metric differences; 0 final predictions changed of 0; 0 score differences; result same
+report: ~/accept3/IOT project for Reproducing-Sana Azizi/reproduced/supplementary/20261127T004935Z/comparison_vs_results_supplementary.md
+
+######## repro-comparison (00:50:13)
+369 values compared, 0 metric differences; 0 final predictions changed of 0; 0 score differences; result same
+report: ~/accept3/IOT project for Reproducing-Sana Azizi/reproduced/repro-comparison/20261127T005013Z/comparison_vs_results_official_reproducibility.md
+
+######## cross-platform (00:53:52)
+result same
+result same
+result same
+result same
+result DIFFERENT
+result DIFFERENT
+result DIFFERENT
+result DIFFERENT
+result same
+result DIFFERENT
+result DIFFERENT
+result same
+
+######## docker-build (00:54:32)
+image iotesc-analysis:1.0-amd64 sha256:825a2c2c661cb131761678dedb4df8ce78df3e14085cbfd874d15e2cd25534f7
+
+######## docker-verify (00:55:00)
+uv 0.13.7 (x86_64-unknown-linux-musl)
+PASS python 3.12.16 3.12.16
+PASS installed as a normal package /app/.venv/lib/python3.12/site-packages/iotesc/__init__.py
+PASS project folder found /app
+PASS default config found without --config 
+PASS one thread for BLAS and OpenMP [["openblas", 1], ["openblas", 1], ["openmp", 1]]
+PASS locked package versions {"numpy": "2.5.4", "scipy": "1.18.1", "scikit-learn": "1.9.1", "pandas": "3.1.1", "joblib": "1.6.0", "threadpoolctl": "3.8.0", "matplotlib": "3.11.2", "pyyaml": "6.0.3"}
+PASS dataset read-only 
+PASS dataset checksums 923 files checked, 0 problems: all files match
+all pass: True
+
+######## docker-analysis (00:55:12)
+101543 values compared, 0 metric differences; 0 final predictions changed of 646595; 0 score differences; result same
+report: /output/comparison_vs_official.md
+done: reproduced/docker-analysis/20261127T005512Z
+
+######## pilot (01:00:34)
+ Container iotesc-ai-gateway-1 Error dependency ai-gateway failed to start
+ Container iotesc-ai-gateway-1 Error dependency ai-gateway failed to start
+ Container iotesc-ai-gateway-1 Error dependency ai-gateway failed to start
+ Container iotesc-ai-gateway-1 Error dependency ai-gateway failed to start
+ Container iotesc-ai-gateway-1 Error dependency ai-gateway failed to start
+dependency failed to start: container iotesc-ai-gateway-1 exited (1)
+
+######## stop (01:01:30)
+stopped; 0 testbed containers still running; captures and logs are kept
+
+######## final-checks (01:01:39)
+923 files checked, 0 problems: all files match
+164 files checked, 0 problems: all files match
+470 files checked, 0 problems: all files match
+1945 files checked, 0 problems: all files match
+reproduced/docker-analysis/20261127T005512Z/run_record.json 0 True
+reproduced/evidence/20261127T004916Z/run_record.json 0 True
+reproduced/supplementary/20261127T004935Z/run_record.json 0 True
+reproduced/analysis/20261127T003627Z/run_record.json 0 True
+reproduced/analysis/20261127T004320Z/run_record.json 0 True
+reproduced/pilot/r202611270101/run_record.json 1 True
+reproduced/repro-comparison/20261127T005013Z/run_record.json 0 True
+
+######## done (01:01:44)

@@ -1,0 +1,14 @@
+# SMOKE profile for the dataset v2 benign-egress pipeline (not a release): ~40 executions, ~8 minutes.
+# Verifies on the live testbed that benign services, the agents' background loop, captures, run validation and the
+# export all work together before the full v2 run. Its run is named ds-v2-smoke and is never exported.
+profile: benign_smoke
+catalog: configs/scenarios/scenarios_v1.yaml
+options:
+  slm_first: true
+  background_emit_rounds: 1
+  t2_random_order: true
+  benign_egress: configs/scenarios/benign_services.yaml
+runs:
+  default:
+    reps: {b0_standard: 10, b1_local: 5, t1_direct: 5, t2_controller_misses: 4, t3_direct_unknown: 12,
+           t8_chunked_timing: 4}

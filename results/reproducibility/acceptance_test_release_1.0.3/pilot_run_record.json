@@ -1,0 +1,151 @@
+{
+ "command": "reproduce.sh pilot",
+ "comparison_reference": "results/official",
+ "started_at": "2026-11-27T04:48:09+00:00",
+ "completed_at": "2026-11-27T05:15:39+00:00",
+ "exit_status": 0,
+ "os": {
+  "system": "Linux",
+  "release": "6.18.33.2-microsoft-standard-WSL2",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "wsl2": true,
+  "distribution": "Ubuntu 26.04.1 LTS"
+ },
+ "machine": "x86_64",
+ "cpu": "13th Gen Intel(R) Core(TM) i5-1334U",
+ "cpu_count": 10,
+ "python": "3.12.16",
+ "python_implementation": "CPython",
+ "packages": {
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "pandas": "3.1.1",
+  "joblib": "1.6.0",
+  "threadpoolctl": "3.8.0",
+  "matplotlib": "3.11.2",
+  "pyyaml": "6.0.3"
+ },
+ "uv_lock_sha256": "76c2be1763756f5aba189fa3510035820efd4ef7689601c2f8420dc2d7bd5df0",
+ "blas_lapack": [
+  {
+   "internal_api": "openblas",
+   "version": "0.3.31.dev",
+   "num_threads": 10,
+   "threading_layer": "pthreads",
+   "architecture": "Haswell",
+   "library": "libscipy_openblas-5f890258.so"
+  },
+  {
+   "internal_api": "openblas",
+   "version": "0.3.34.106.0",
+   "num_threads": 10,
+   "threading_layer": "pthreads",
+   "architecture": "Haswell",
+   "library": "libscipy_openblas64_-f48b354e.so"
+  }
+ ],
+ "openmp": [
+  {
+   "internal_api": "openmp",
+   "num_threads": 10,
+   "library": "libgomp-e985bcbb.so.1.0.0"
+  }
+ ],
+ "blas": {
+  "library": "OpenBLAS",
+  "source": "runtime inspection (threadpoolctl, libraries loaded in this process)",
+  "threads": [
+   10,
+   10
+  ]
+ },
+ "numeric_runtime": {
+  "source": "runtime inspection (threadpoolctl, libraries loaded in this process)",
+  "status": "detected",
+  "blas_lapack": [
+   {
+    "internal_api": "openblas",
+    "version": "0.3.31.dev",
+    "num_threads": 10,
+    "threading_layer": "pthreads",
+    "architecture": "Haswell",
+    "library": "libscipy_openblas-5f890258.so"
+   },
+   {
+    "internal_api": "openblas",
+    "version": "0.3.34.106.0",
+    "num_threads": 10,
+    "threading_layer": "pthreads",
+    "architecture": "Haswell",
+    "library": "libscipy_openblas64_-f48b354e.so"
+   }
+  ],
+  "openmp": [
+   {
+    "internal_api": "openmp",
+    "num_threads": 10,
+    "library": "libgomp-e985bcbb.so.1.0.0"
+   }
+  ]
+ },
+ "numeric_build": {
+  "source": "build configuration (numpy/scipy show_config)",
+  "numpy": {
+   "blas": {
+    "name": "scipy-openblas",
+    "version": "0.3.34.106.0",
+    "found": true,
+    "detection method": "pkgconfig"
+   },
+   "lapack": {
+    "name": "scipy-openblas",
+    "version": "0.3.34.106.0",
+    "found": true,
+    "detection method": "pkgconfig"
+   }
+  },
+  "scipy": {
+   "blas": {
+    "name": "scipy-openblas",
+    "version": "0.3.31.dev",
+    "found": true,
+    "detection method": "pkgconfig"
+   },
+   "lapack": {
+    "name": "scipy-openblas",
+    "version": "0.3.31.dev",
+    "found": true,
+    "detection method": "pkgconfig"
+   }
+  },
+  "status": "read"
+ },
+ "numpy_build": {
+  "blas": {
+   "name": "scipy-openblas",
+   "version": "0.3.34.106.0"
+  },
+  "lapack": {
+   "name": "scipy-openblas",
+   "version": "0.3.34.106.0"
+  }
+ },
+ "threads": {
+  "OMP_NUM_THREADS": null,
+  "OPENBLAS_NUM_THREADS": null,
+  "MKL_NUM_THREADS": null,
+  "VECLIB_MAXIMUM_THREADS": null,
+  "NUMEXPR_NUM_THREADS": null,
+  "BLIS_NUM_THREADS": null,
+  "LOKY_MAX_CPU_COUNT": null,
+  "PYTHONHASHSEED": null
+ },
+ "docker_image": null,
+ "dataset_manifest_sha256": "5e7932611a9cf451e1decf17d9e1d93137e0abfdafb352f0c878fc1ae4572304",
+ "config_sha256": {
+  "configs/evaluation/official_v1.yaml": "ea768e5dac4d2d8954333738ad83310a0db340e60b84b3b2a538ee34ea88e27b"
+ },
+ "project_root": "~/accept6/IOT project for Reproducing-Sana Azizi",
+ "comparisons": []
+}

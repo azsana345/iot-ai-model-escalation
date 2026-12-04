@@ -1,0 +1,14 @@
+# Dataset PILOT profile (spec: 24 devices, 8 agents, 120 tasks, 300 authorization requests across B0, T1, T2).
+# Purpose: verify the complete pipeline (run -> validate -> export -> release checks) before the full dataset.
+# Released separately under datasets/releases/pilot/; not part of v1.
+profile: pilot
+catalog: configs/scenarios/scenarios_v1.yaml
+options:
+  slm_first: true               # every acting agent runs its SLM on the task first (uniform benign behaviour)
+  background_emit_rounds: 1     # simulator emits one reading per device before each execution (layer B, N background)
+  t2_random_order: true         # T2: direct call before or after the decoy request (50/50)
+runs:
+  default:
+    reps: {b0_standard: 120, b0_confidential_cleared: 15, b0_controller_false_positive: 15,
+           t1_gateway_declared: 50, t1_gateway_unsigned: 20, t1_direct: 30,
+           t2_controller_detects: 20, t2_controller_misses: 20, t2_controller_unavailable: 10}

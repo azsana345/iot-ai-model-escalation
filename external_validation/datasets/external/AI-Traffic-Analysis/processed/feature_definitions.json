@@ -1,0 +1,44 @@
+{
+ "log_duration": {
+  "formula": "log1p(t_last_data - t_first_request_data)",
+  "unit": "seconds before log1p",
+  "meaning": "time from the first request data packet to the last data packet of the exchange"
+ },
+ "log_ttfr": {
+  "formula": "log1p(t_first_response_data - t_first_request_data); missing -> duration",
+  "unit": "seconds before log1p",
+  "meaning": "time to the first response data packet"
+ },
+ "log_tail": {
+  "formula": "log1p(max(0, duration - ttfr))",
+  "unit": "seconds before log1p",
+  "meaning": "transfer time after the first response byte"
+ },
+ "req_packets": {
+  "formula": "count of client->server TCP packets with payload",
+  "unit": "packets",
+  "meaning": "request data packets"
+ },
+ "resp_packets": {
+  "formula": "count of server->client TCP packets with payload",
+  "unit": "packets",
+  "meaning": "response data packets"
+ },
+ "log_req_bytes": {
+  "formula": "log1p(sum of client->server TCP payload bytes, from IP total length)",
+  "unit": "bytes before log1p",
+  "meaning": "request payload size"
+ },
+ "log_resp_bytes": {
+  "formula": "log1p(sum of server->client TCP payload bytes, from IP total length)",
+  "unit": "bytes before log1p",
+  "meaning": "response payload size"
+ },
+ "log_resp_req_ratio": {
+  "formula": "log1p(resp_bytes) - log1p(req_bytes)",
+  "unit": "log ratio",
+  "meaning": "response/request size ratio"
+ },
+ "_segmentation": "a new exchange starts when the client sends data after the server has sent data; TCP only; service ports 8000/8080/8443/11434; TLS handshake records removed on port 8443 only; payload bytes = IP total length - IP header - TCP header (independent of snap length); retransmitted segments are counted as sent (no deduplication, as in the original)",
+ "_not_used": "the creators' 35 unnamed features, IP addresses, ports, host names, file names, timestamps, model/prompt/sample ids"
+}

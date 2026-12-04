@@ -1,0 +1,99 @@
+{
+ "extension_config": {
+  "version": "extension-1.0",
+  "external": {
+   "record": "https://zenodo.org/records/21620136",
+   "doi": "10.5281/zenodo.21620136",
+   "archives": {
+    "captures-complete-data.zip": "main",
+    "captures-temp03.zip": "temp03",
+    "captures-temp05.zip": "temp05",
+    "captures-temp07.zip": "temp07",
+    "captures-delay.zip": "delay",
+    "captures-crafted.zip": "crafted",
+    "captures-scalability.zip": "scalability"
+   },
+   "service_port": 8000,
+   "primary_unit": "POST"
+  },
+  "split": {
+   "seed": 20270201,
+   "per_category": {
+    "train": 6,
+    "validation": 2,
+    "test": 2
+   }
+  },
+  "seeds": [
+   20270201,
+   20270202,
+   20270203,
+   20270204,
+   20270205
+  ],
+  "bootstrap": {
+   "reps": 2000,
+   "seed": 20270202
+  },
+  "t1_ai_classes": [
+   "approved",
+   "known_unauthorized",
+   "unknown"
+  ],
+  "known_acceptance_target": 0.95,
+  "knn_k": 5,
+  "feature_groups": {
+   "timing_only": [
+    "log_duration",
+    "log_ttfr",
+    "log_tail"
+   ],
+   "counts_only": [
+    "req_packets",
+    "resp_packets"
+   ],
+   "sizes_only": [
+    "log_req_bytes",
+    "log_resp_bytes",
+    "log_resp_req_ratio"
+   ],
+   "sizes_and_counts": [
+    "req_packets",
+    "resp_packets",
+    "log_req_bytes",
+    "log_resp_bytes",
+    "log_resp_req_ratio"
+   ]
+  },
+  "domain_shift": {
+   "max_rows_per_source": 20000
+  },
+  "compute": {
+   "svm_max_train_rows": 12000,
+   "n_jobs": 5,
+   "lomo_openset_seeds": 1
+  }
+ },
+ "extension_config_sha256": "09bd67bd498ae19ae056305c8ab52d63e8d376a7bbac6ae22d3a24665097eaab",
+ "original_config_sha256": "ea768e5dac4d2d8954333738ad83310a0db340e60b84b3b2a538ee34ea88e27b",
+ "split_manifest_sha256": "0191d64f3bbde730cfb8d99e0c491bf06a09683113d45ead704bcc7b49e79ae4",
+ "features": [
+  "log_duration",
+  "log_ttfr",
+  "log_tail",
+  "req_packets",
+  "resp_packets",
+  "log_req_bytes",
+  "log_resp_bytes",
+  "log_resp_req_ratio"
+ ],
+ "seeds": [
+  20270201,
+  20270202,
+  20270203,
+  20270204,
+  20270205
+ ],
+ "bootstrap_reps": 2000,
+ "quick": false
+}

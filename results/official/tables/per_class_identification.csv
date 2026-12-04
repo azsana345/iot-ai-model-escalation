@@ -1,0 +1,25 @@
+dataset_version,split,model,class,precision,recall,f1,support
+1.0,test (final1-3),logistic_regression,benign_sanctioned,0.545936,0.736215,0.626957,2938
+1.0,test (final1-3),logistic_regression,benign_unregistered,0.708861,0.276287,0.397604,6486
+1.0,test (final1-3),logistic_regression,known_unauthorized,0.195495,0.831418,0.316557,522
+1.0,test (final1-3),logistic_regression,unknown,0.138477,0.375867,0.20239,721
+1.0,test (final1-3),decision_tree,benign_sanctioned,0.912848,0.969707,0.940419,2938
+1.0,test (final1-3),decision_tree,benign_unregistered,0.971061,0.895005,0.931483,6486
+1.0,test (final1-3),decision_tree,known_unauthorized,0.808777,0.988506,0.889655,522
+1.0,test (final1-3),decision_tree,unknown,0.533333,0.687933,0.600848,721
+1.0,test (final1-3),random_forest,benign_sanctioned,0.941732,0.984683,0.962729,2938
+1.0,test (final1-3),random_forest,benign_unregistered,0.977645,0.957447,0.96744,6486
+1.0,test (final1-3),random_forest,known_unauthorized,0.835484,0.992337,0.90718,522
+1.0,test (final1-3),random_forest,unknown,0.886035,0.765603,0.821429,721
+1.0,test (final1-3),gradient_boosting,benign_sanctioned,0.999314,0.99115,0.995215,2938
+1.0,test (final1-3),gradient_boosting,benign_unregistered,0.980539,0.986586,0.983554,6486
+1.0,test (final1-3),gradient_boosting,known_unauthorized,0.894366,0.97318,0.93211,522
+1.0,test (final1-3),gradient_boosting,unknown,0.945372,0.864078,0.902899,721
+1.0,test (final1-3),svm_rbf,benign_sanctioned,0.790733,0.8887,0.836859,2938
+1.0,test (final1-3),svm_rbf,benign_unregistered,0.885824,0.74761,0.81087,6486
+1.0,test (final1-3),svm_rbf,known_unauthorized,0.422477,0.98659,0.591614,522
+1.0,test (final1-3),svm_rbf,unknown,0.407738,0.380028,0.393396,721
+1.0,test (final1-3),mlp,benign_sanctioned,0.906524,0.983662,0.943519,2938
+1.0,test (final1-3),mlp,benign_unregistered,0.96629,0.936941,0.951389,6486
+1.0,test (final1-3),mlp,known_unauthorized,0.849829,0.954023,0.898917,522
+1.0,test (final1-3),mlp,unknown,0.779801,0.653259,0.710943,721

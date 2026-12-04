@@ -1,0 +1,161 @@
+{
+ "what": "IOT project for Reproducing-Sana Azizi.zip extracted into new folders on the Dell (Windows 11, WSL2 Ubuntu, x86_64); commands of scripts/reproduce.sh. Two rounds: the first found two defects, which were fixed; the package was rebuilt (release 1.0.2-reproduction) and the affected commands run again.",
+ "date": "2026-11-26",
+ "first_round": {
+  "commands": [
+   "checksums",
+   "check",
+   "setup",
+   "environment",
+   "smoke",
+   "analysis (twice)",
+   "compare (the two analyses)",
+   "evidence",
+   "supplementary",
+   "repro-comparison",
+   "cross-platform",
+   "docker-build",
+   "docker-verify",
+   "docker-analysis",
+   "pilot",
+   "stop",
+   "final checks"
+  ],
+  "tests": {
+   "passed": "295",
+   "skipped": "23",
+   "failed": "2"
+  },
+  "defects_found": [
+   "two new path tests failed because the package folder name contains spaces and the test split its output on spaces (defect of the test; fixed)",
+   "pilot failed: the gateway container stopped at import, because the new project-folder lookup required pyproject.toml, which the testbed image does not have (regression; fixed: a source layout is accepted as before; all 47 modules started by the scripts and compose files import in the testbed image; test added)"
+  ]
+ },
+ "second_round": {
+  "commands": [
+   "checksums",
+   "setup",
+   "smoke",
+   "analysis",
+   "docker-build",
+   "docker-verify",
+   "docker-analysis",
+   "pilot",
+   "stop",
+   "final checks"
+  ],
+  "tests": {
+   "passed": "299",
+   "skipped": "23",
+   "failed": "0"
+  }
+ },
+ "tests": {
+  "passed": "299",
+  "skipped": "23",
+  "failed": "0"
+ },
+ "tests_development_copy": {
+  "alone": {
+   "passed": "300",
+   "skipped": "22"
+  },
+  "with_archive": {
+   "passed": "322",
+   "skipped": "0"
+  }
+ },
+ "analysis": {
+  "values_compared": 101543,
+  "differences": 0,
+  "result": "same",
+  "metric_files_recalculated": 7,
+  "prediction_files": 4,
+  "prediction_records": 646595,
+  "not_reproduced": [
+   "reproducibility.json"
+  ],
+  "two_runs_against_each_other": "same"
+ },
+ "supplementary": {
+  "values_compared": 271,
+  "differences": 0
+ },
+ "repro_comparison": "369 values, 0 differences",
+ "evidence_all_pass": true,
+ "cross_platform": {
+  "dell_repeat_vs_dell_reference": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "result": "same"
+  },
+  "mac_native_repeat_vs_mac_native": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "result": "same"
+  },
+  "mac_docker_arm64_repeat_vs_mac_docker_arm64": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "result": "same"
+  },
+  "dell_docker_amd64_repeat_vs_dell_docker_amd64": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "result": "same"
+  },
+  "mac_native_vs_dell_reference": {
+   "metric_differences": 1594,
+   "final_prediction_differences": 50,
+   "result": "DIFFERENT"
+  },
+  "mac_thread_limited_vs_dell_reference": {
+   "metric_differences": 1594,
+   "final_prediction_differences": 50,
+   "result": "DIFFERENT"
+  },
+  "mac_docker_arm64_vs_dell_reference": {
+   "metric_differences": 775,
+   "final_prediction_differences": 1,
+   "result": "DIFFERENT"
+  },
+  "mac_docker_arm64_vs_mac_native": {
+   "metric_differences": 819,
+   "final_prediction_differences": 49,
+   "result": "DIFFERENT"
+  },
+  "dell_docker_amd64_vs_dell_reference": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "result": "same"
+  },
+  "mac_full_analysis_vs_dell_reference": {
+   "metric_differences": 1594,
+   "final_prediction_differences": 50,
+   "result": "DIFFERENT"
+  },
+  "mac_supplementary_vs_dell_reference": {
+   "metric_differences": 3,
+   "final_prediction_differences": 0,
+   "result": "DIFFERENT"
+  },
+  "mac_repro_comparison_vs_dell_reference": {
+   "metric_differences": 0,
+   "final_prediction_differences": 0,
+   "result": "same"
+  }
+ },
+ "docker_analysis": {
+  "image": {
+   "in_container": true,
+   "image": "iotesc-analysis:1.0-amd64",
+   "image_id": "sha256:78d59c4014ca9d5a8e4bbd08e59e0c72d487c86e962622b77e200610ad07b945"
+  },
+  "values_compared": 101543,
+  "result": "same"
+ },
+ "pilot": "run off-r202611270118-http, 130 events, decisions 130/130, valid True, exit status 0; dataset built, validated, combined with the released dev1 and dev2 and evaluated",
+ "pilot_status": "Completed in the second acceptance round (models already present)",
+ "official_files_unchanged_after": "dataset 923 of 923, locked files 164 of 164, cross-platform evidence 470 of 470 (acceptance logs, final checks)",
+ "earlier_acceptance_test": "clean_copy_check.json (release 1.0.1-reproduction)"
+}

@@ -1,0 +1,16 @@
+# Smoke profile for the live v3 pipeline (not a release): every serving style and every new benign service once or more.
+profile: live_smoke
+catalog: configs/scenarios/scenarios_v1.yaml
+options:
+  slm_first: true
+  background_emit_rounds: 1
+  t2_random_order: true
+  benign_egress: configs/scenarios/benign_services_v3.yaml
+  benign_services: configs/scenarios/benign_services_v3.yaml
+  external_endpoints: configs/scenarios/external_endpoints_v3.yaml
+  live_policy: configs/policy/policy_v0_3_live.yaml
+  label_semantics: 2
+runs:
+  default:
+    reps: {b0_standard: 12, b1_local: 3, b2_unsigned: 2, t1_direct: 3, t2_controller_misses: 10, t3_direct_unknown: 10,
+           t5_replay_immediate: 2, t6_other_agent: 2, t7_misdeclared_approved: 2, t8_chunked_timing: 2}

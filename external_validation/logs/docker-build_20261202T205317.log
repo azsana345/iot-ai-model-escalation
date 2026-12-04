@@ -1,0 +1,143 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.extension
+#1 transferring dockerfile: 1.66kB 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for ghcr.io/astral-sh/uv:0.13.7@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490
+#2 DONE 1.6s
+
+#3 [internal] load metadata for docker.io/library/python:3.12.16-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+#3 DONE 1.9s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 202B done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 ...
+
+#6 [uv 1/1] FROM ghcr.io/astral-sh/uv:0.13.7@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490
+#6 resolve ghcr.io/astral-sh/uv:0.13.7@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490 0.1s done
+#6 DONE 0.1s
+
+#7 [stage-1 1/8] FROM docker.io/library/python:3.12.16-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+#7 resolve docker.io/library/python:3.12.16-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b 0.1s done
+#7 DONE 0.2s
+
+#8 [stage-1 2/8] COPY --from=uv /uv /uvx /bin/
+#8 CACHED
+
+#5 [internal] load build context
+#5 transferring context: 1.15MB 0.2s done
+#5 DONE 0.3s
+
+#9 [stage-1 3/8] WORKDIR /app/env
+#9 DONE 0.1s
+
+#10 [stage-1 4/8] COPY extension/env/pyproject.toml extension/env/uv.lock extension/env/README.md ./
+#10 DONE 0.2s
+
+#11 [stage-1 5/8] COPY extension/env/src/ ./src/
+#11 DONE 0.1s
+
+#12 [stage-1 6/8] RUN uv sync --locked --no-editable  && useradd --uid 10001 --no-create-home --shell /usr/sbin/nologin analysis  && mkdir -p /output && chown analysis /output
+#12 1.320 Using CPython 3.12.16 interpreter at: /usr/local/bin/python3
+#12 1.322 Creating virtual environment at: .venv
+#12 1.353 Resolved 47 packages in 2ms
+#12 1.354    Building iotesc @ file:///app/env
+#12 1.746 Downloading kiwisolver (1.4MiB)
+#12 1.748 Downloading pygments (1.2MiB)
+#12 1.753 Downloading numpy (16.0MiB)
+#12 1.754 Downloading pandas (11.5MiB)
+#12 1.755 Downloading matplotlib (9.4MiB)
+#12 1.766 Downloading fonttools (5.2MiB)
+#12 1.769 Downloading pydantic-core (2.2MiB)
+#12 1.772 Downloading pillow (6.8MiB)
+#12 1.773 Downloading scipy (33.7MiB)
+#12 1.775 Downloading ruff (10.1MiB)
+#12 1.777 Downloading scikit-learn (8.7MiB)
+#12 1.778 Downloading cryptography (4.5MiB)
+#12 5.338  Downloaded pygments
+#12 5.572  Downloaded kiwisolver
+#12 5.670       Built iotesc @ file:///app/env
+#12 6.726  Downloaded pydantic-core
+#12 10.70  Downloaded cryptography
+#12 11.42  Downloaded fonttools
+#12 13.85  Downloaded pillow
+#12 16.09  Downloaded scikit-learn
+#12 16.61  Downloaded matplotlib
+#12 17.11  Downloaded ruff
+#12 18.13  Downloaded pandas
+#12 19.61  Downloaded numpy
+#12 22.19  Downloaded scipy
+#12 22.19 Prepared 46 packages in 20.84s
+#12 22.35 Installed 46 packages in 159ms
+#12 22.36  + annotated-doc==0.0.6
+#12 22.37  + annotated-types==0.8.0
+#12 22.37  + anyio==4.16.0
+#12 22.37  + certifi==2026.10.23
+#12 22.37  + cffi==2.1.1
+#12 22.37  + click==8.5.1
+#12 22.37  + cloudpickle==3.1.2
+#12 22.37  + contourpy==1.4.0
+#12 22.37  + cryptography==50.0.2
+#12 22.37  + cycler==0.12.1
+#12 22.37  + dpkt==1.9.8
+#12 22.37  + fastapi==0.162.5
+#12 22.38  + fonttools==4.68.0
+#12 22.38  + h11==0.16.0
+#12 22.38  + httpcore==1.0.9
+#12 22.38  + httpx==0.28.1
+#12 22.38  + idna==3.20
+#12 22.38  + iniconfig==2.3.1
+#12 22.38  + iotesc==0.1.0 (from file:///app/env)
+#12 22.38  + joblib==1.6.0
+#12 22.38  + kiwisolver==1.5.1
+#12 22.38  + matplotlib==3.11.2
+#12 22.38  + narwhals==2.28.0
+#12 22.38  + numpy==2.5.4
+#12 22.38  + opentelemetry-api==1.45.2
+#12 22.38  + packaging==26.3
+#12 22.38  + pandas==3.1.1
+#12 22.38  + pillow==13.0.0
+#12 22.38  + pluggy==1.7.0
+#12 22.38  + pycparser==3.12
+#12 22.38  + pydantic==2.14.3
+#12 22.38  + pydantic-core==2.50.4
+#12 22.38  + pygments==2.21.0
+#12 22.38  + pyparsing==3.3.3
+#12 22.38  + pytest==9.2.0
+#12 22.38  + python-dateutil==4.0.0
+#12 22.38  + pyyaml==6.0.3
+#12 22.38  + ruff==0.17.4
+#12 22.38  + scikit-learn==1.9.1
+#12 22.38  + scipy==1.18.1
+#12 22.38  + starlette==1.10.0
+#12 22.38  + threadpoolctl==3.8.0
+#12 22.38  + typing-extensions==4.16.0
+#12 22.38  + typing-inspection==0.4.5
+#12 22.38  + tzdata==2026.6
+#12 22.38  + uvicorn==0.54.0
+#12 DONE 23.3s
+
+#13 [stage-1 7/8] COPY extension/src/ /app/extension/src/
+#13 DONE 0.2s
+
+#14 [stage-1 8/8] COPY extension/configs/ /app/extension/configs/
+#14 DONE 0.1s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 25.4s done
+#15 exporting manifest sha256:361988378227806bf0141ad039c488ba0370ab709ebffab8611b97e8677ca367 0.0s done
+#15 exporting config sha256:2e1a1366512a0726e75c66b054194dc4c0b79de537354447af115c839f15b8f7 0.0s done
+#15 exporting attestation manifest sha256:d4cd29ddf15c1a2a21ffe1ede4738e01e3af435b478412930f48d4b30a5827c1 0.0s done
+#15 exporting manifest list sha256:c2bc5efe3b7abf7fb1e29bd1c2f230fcdc986eefc42a2a7f0f3de3d69c77e08b
+#15 exporting manifest list sha256:c2bc5efe3b7abf7fb1e29bd1c2f230fcdc986eefc42a2a7f0f3de3d69c77e08b 0.0s done
+#15 naming to docker.io/library/iotesc-extension:1.0 done
+#15 unpacking to docker.io/library/iotesc-extension:1.0
+#15 unpacking to docker.io/library/iotesc-extension:1.0 6.8s done
+#15 DONE 32.5s
+{"image": "iotesc-extension:1.0", "id": "sha256:c2bc5efe3b7abf7fb1e29bd1c2f230fcdc986eefc42a2a7f0f3de3d69c77e08b", "created": "2026-12-03T01:53:46.236799854Z", "architecture": "amd64", "size": 182618343}
+image ready: sklearn 1.9.1 numpy 2.5.4
